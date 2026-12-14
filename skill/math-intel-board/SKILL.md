@@ -22,8 +22,8 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
    - YouTube 以视频页的 uploadDate 为准；二次剪辑不算新访谈。
    - 不抓 X，用户已明确不要。
 3. 打开原文，逐条核对作者、原话和时间，再写成下面的格式，存为 `new_items.json`。
-4. 运行 `python scripts/merge.py <new_items.json>`。它拒绝整批时，修正或删掉不合格的条目，不要改时间来通过校验。
-5. 提交 `data/feed.json` 和 `data/source_status.json` 并推送。告诉用户新增几条、哪些来源没抓到、预览链接。
+4. 运行 `python scripts/merge.py <new_items.json> --candidates <candidates.json>`。它拒绝整批时，修正或删掉不合格的条目，不要改时间来通过校验。
+5. 提交 `data/feed.json`、`read.html`（合并时自动生成的文字版）和 `data/source_status.json` 并推送。推送后打开线上网页确认已更新。告诉用户新增几条、哪些来源没抓到、预览链接。
 
 ## 收录标准
 
@@ -34,10 +34,12 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 
 ## 日期
 
-- `time` 用原文发布时间，带时区。不用转载时间、更新时间或搜索结果里的时间。
+- `time` 是原文发布的时间，带时区。绝不能填抓取时间、转载时间、更新时间或搜索结果里的时间。
+- 网址在 `candidates.json` 里的，`time` 原样照抄；合并脚本会逐条比对，不一致就拒绝。
+- 用浏览器看到的，必须在 `time_evidence` 里抄下页面上的时间原文，例如 `Dec 13, 2026, 3:45 PM EST`，再换算成世界时。页面只写“3 小时前”的，点进原文找到具体时间；找不到就不收。
+- 只有日期的，`time` 只写 `YYYY-MM-DD`，不要编钟点。网页会标“钟点不明”。
 - arXiv 以公告日为准，周末没有公告；在 `time_source` 里注明提交日。
-- 只看到日期、看不到钟点时，除非能确定在 24 小时内，否则不收。
-- 视频的录制时间与发布时间不同时，在摘要里写明录制日期。
+- 事情发生的日期与发布时间不同（视频录制、演讲、信件写作），加 `event`，例如 `{"label": "录制于", "date": "2026-12-10"}`。事情本身超过 24 小时的，摘要里也要说清。
 
 ## 增加来源
 
@@ -64,10 +66,12 @@ Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，
   "text_en": "Short original excerpt",
   "url": "https://原文",
   "time": "2026-12-14T03:15:47Z",
-  "time_source": "RSS pubDate",
+  "time_source": "接口 | 页面",
+  "time_evidence": "页面上的时间原文（不在候选里时必填）",
+  "event": {"label": "录制于", "date": "2026-12-10"},
   "verify": "claimed | lean | expert | refuted（仅 proof 必填）",
   "then": {"date": "2023-06-12", "quote_zh": "当年的话", "quote_en": "Original quote", "url": "https://出处"}
 }
 ```
 
-`then` 仅 echo 填写。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。
+`then` 仅 echo 填写。`event` 可省略。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。

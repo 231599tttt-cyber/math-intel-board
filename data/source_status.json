@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T04:33:45Z",
+ "checked_at": "2026-12-14T05:24:27Z",
  "sources": {
   "博客/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -195,7 +195,7 @@
   },
   "博客评论/Computational Complexity 评论区": {
    "ok": true,
-   "latest": "2026-12-13T05:59:05Z"
+   "latest": "2026-12-14T05:19:34Z"
   },
   "博客评论/Gödel's Lost Letter 评论区": {
    "ok": true,
@@ -335,7 +335,7 @@
   },
   "Mathstodon/话题 #math": {
    "ok": true,
-   "latest": "2026-12-14T04:00:00Z"
+   "latest": "2026-12-14T05:00:00Z"
   },
   "Mathstodon/话题 #AIforMath": {
    "ok": true,
@@ -392,7 +392,7 @@
   },
   "Bluesky/Leah Berman": {
    "ok": true,
-   "latest": "2026-12-14T00:19:23Z"
+   "latest": "2026-12-14T04:58:17Z"
   },
   "Bluesky/Michael Plank": {
    "ok": true,
@@ -420,7 +420,7 @@
   },
   "Bluesky/搜索：Erdős problem": {
    "ok": true,
-   "latest": "2026-12-13T01:30:54Z"
+   "latest": "2026-12-14T05:15:36Z"
   },
   "Bluesky/搜索：conjecture proved AI": {
    "ok": true,
@@ -432,7 +432,7 @@
   },
   "Bluesky/搜索：Terence Tao": {
    "ok": true,
-   "latest": "2026-12-14T04:23:33Z"
+   "latest": "2026-12-14T04:41:53Z"
   },
   "Bluesky/搜索：conjecture GPT": {
    "ok": true,
@@ -492,15 +492,16 @@
   },
   "arXiv/数学全部分类当日公告（筛 AI、Lean）": {
    "ok": true,
-   "latest": null
+   "truncated": true,
+   "latest": "2026-12-14T05:00:00Z"
   },
   "arXiv/计算复杂性 cs.CC 当日公告（筛 AI、Lean）": {
    "ok": true,
-   "latest": null
+   "latest": "2026-12-14T05:00:00Z"
   },
   "arXiv/计算机逻辑 cs.LO 当日公告（筛 AI、Lean）": {
    "ok": true,
-   "latest": null
+   "latest": "2026-12-14T05:00:00Z"
   },
   "arXiv/AI 解决猜想": {
    "ok": true,
@@ -508,7 +509,7 @@
   },
   "arXiv/数学论文用到 AI": {
    "ok": true,
-   "latest": "2026-12-11T02:45:38Z"
+   "latest": "2026-12-11T16:09:08Z"
   },
   "arXiv/Lean 形式化": {
    "ok": true,
@@ -516,11 +517,11 @@
   },
   "arXiv/数学史与评论 math.HO": {
    "ok": true,
-   "latest": "2026-12-11T10:17:35Z"
+   "latest": "2026-12-11T18:39:04Z"
   },
   "Hexagon/全部新论文": {
    "ok": true,
-   "latest": "2026-12-14T03:19:41Z"
+   "latest": "2026-12-14T05:16:06Z"
   },
   "Anonymath/最新论文": {
    "ok": true,
@@ -529,11 +530,12 @@
   "论文库/Zenodo：猜想 + AI/Lean": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-14T04:33:49Z"
+   "latest": "2026-12-14T05:07:38Z"
   },
   "论文库/IACR 密码学预印本（筛 AI、猜想）": {
-   "ok": true,
-   "latest": "2026-12-13T12:54:18Z"
+   "ok": false,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   "GitHub/OpenAI 数学证明": {
    "ok": true,
@@ -545,7 +547,7 @@
   },
   "GitHub/DeepMind 形式化猜想库": {
    "ok": true,
-   "latest": "2026-12-13T19:32:53Z"
+   "latest": "2026-12-14T04:36:49Z"
   },
   "GitHub/陶哲轩：优化常数": {
    "ok": true,
@@ -565,7 +567,7 @@
   },
   "GitHub/新仓库：conjecture lean proof": {
    "ok": true,
-   "latest": "2026-12-14T04:32:21Z"
+   "latest": "2026-12-14T05:22:10Z"
   },
   "GitHub/新仓库：erdos problem proof": {
    "ok": true,
@@ -693,7 +695,7 @@
   },
   "Hacker News/搜索：theorem": {
    "ok": true,
-   "latest": "2026-12-14T04:26:03Z"
+   "latest": "2026-12-14T04:51:30Z"
   },
   "Hacker News/搜索：Terence Tao": {
    "ok": true,

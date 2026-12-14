@@ -12,6 +12,7 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; feed-reader/1.0)"}
 AI = re.compile(r"\bAI\b|language model|\bLLMs?\b|GPT|Claude|Gemini|OpenAI|DeepMind|Lean 4|\bLean\b|AlphaEvolve|AlphaProof|formali[sz]ed|autoformal", re.I)
 MATH = re.compile(r"mathemati|\bmaths?\b|conjecture|theorem|\bproofs?\b|Erd[őo]s|Riemann|Fields medal|\bLean\b", re.I)
 
+DAY = re.compile(r"\d{4}-\d\d-\d\d")
 def get(u, t=40, data=None, h={}): return ur.urlopen(ur.Request(u, data, {**UA, **h}), timeout=t).read()
 def js(u, **k): return json.loads(get(u, **k))
 def clean(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
@@ -22,7 +23,9 @@ def parse(s):
     except ValueError:
         try: d = email.utils.parsedate_to_datetime(s)
         except Exception: return None
-    return d if d.tzinfo else d.replace(tzinfo=UTC)
+    if d.tzinfo: return d
+    # 没写时区的钟点不可信，宁可当作无日期，也不猜；纯日期和标准的 -0000 除外
+    return d.replace(tzinfo=UTC) if DAY.fullmatch(s.strip()) or s.strip().endswith("-0000") else None
 def item(author, title, text, url, time, **k): return dict(author=author, title=title, text=text[:3000], url=(url or "").strip(), time=time, **k)
 
 # 每个函数: (arg, since 时间戳) -> 条目列表
@@ -114,7 +117,7 @@ def sutherland(u, since):
     out = []
     for p in dict.fromkeys(re.findall(r'href="([a-z0-9-]+/)"', get(u).decode("utf-8", "replace"))):
         r = ur.urlopen(ur.Request(u + p, headers=UA), timeout=30)
-        out.append(item("Andrew Sutherland", "核验页 " + p, clean(re.sub(r"<(script|style).*?</\1>", "", r.read().decode("utf-8", "replace"), flags=re.S)), u + p, r.headers.get("Last-Modified"), note="时间是网页最后修改时间"))
+        out.append(item("Andrew Sutherland", "核验页 " + p, clean(re.sub(r"<(script|style).*?</\1>", "", r.read().decode("utf-8", "replace"), flags=re.S)), u + p, None, note="网页最后修改于 " + (r.headers.get("Last-Modified") or "未知") + "，这不是发布时间，要从正文里找"))
     return out
 KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, alignment, sutherland)}
 SERIAL = {"youtube", "arxiv", "arxiv_rss", "stackexchange", "github", "github_search"}  # 同站限速，逐个请求
@@ -141,9 +144,9 @@ def main():
             t = parse(it["time"]); it.update(platform=s["platform"], source=s["name"])
             if s.get("filter") and not MATH.search(it["title"] + " " + it["text"]): t and times.append(t); continue
             if not t: undated.append(it); continue
-            times.append(t); day = bool(re.fullmatch(r"\d{4}-\d\d-\d\d", (it["time"] or "").strip()))
+            times.append(t); day = bool(s.get("day_only") or DAY.fullmatch(it["time"].strip()))
             if it["url"] in seen or t > now or (t.date() < cut.date() if day else t < cut): continue
-            seen.add(it["url"]); n += 1; it["time"] = it["time"].strip() if day else iso(t.timestamp())
+            seen.add(it["url"]); n += 1; it["time"] = t.date().isoformat() if day else iso(t.timestamp())
             if day: it["date_only"] = True
             res.append(it)
         # 抓到的最旧一条仍在窗口内，说明对方没给全，可能有漏

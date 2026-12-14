@@ -1,49 +1,84 @@
 """校验新条目并合并进 data/feed.json；任何一条不合格就整批拒绝。
-用法: python scripts/merge.py new_items.json [--feed data/feed.json] [--hours 24] [--keep-days 7]"""
-import argparse, datetime as dt, hashlib, json, pathlib, sys
+用法: python scripts/merge.py new_items.json --candidates candidates.json [--feed data/feed.json] [--hours 24] [--keep-days 7]
+time 是原文发布时间，不是抓取时间。网址在候选里的，时间必须与接口给的一致；不在候选里的，必须附上页面上看到的时间原文 time_evidence。"""
+import argparse, datetime as dt, hashlib, html, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REQ = ["type", "person", "platform", "title_zh", "summary_zh", "text_en", "url", "time", "time_source"]
 VERIFY = {"claimed", "lean", "expert", "refuted"}
 web = lambda u: isinstance(u, str) and u.startswith(("https://", "http://"))
 
+DAY = re.compile(r"\d{4}-\d\d-\d\d")
 def when(s):
+    if DAY.fullmatch(s): return dt.datetime.fromisoformat(s).replace(tzinfo=dt.timezone.utc)
     d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
     if not d.tzinfo: raise ValueError("缺少时区")
     return d
 
-def check(i, now, hours):
+def check(i, now, hours, cand):
     e = [f"缺少 {k}" for k in REQ if not (isinstance(i.get(k), str) and i[k].strip())]
     if e: return e
     if i["type"] not in ("news", "proof", "echo"): e.append("type 只能是 news/proof/echo")
     if not web(i["url"]): e.append("url 不是网页链接")
     try:
-        a = (now - when(i["time"])).total_seconds() / 3600
+        t = when(i["time"]); a = (now - t).total_seconds() / 3600; day = bool(DAY.fullmatch(i["time"]))
+        if day and a >= 0: a = max(0, a - 24)  # 只有日期：按当天最晚时刻算
+        c = cand.get(i["url"])
+        if c:
+            if day != bool(DAY.fullmatch(c)) or abs((when(c) - t).total_seconds()) > 60: e.append(f"时间与接口不一致，接口是 {c}")
+        elif not re.search(r"\d", i.get("time_evidence") or ""): e.append("不在候选里，必须写 time_evidence（页面上的时间原文）")
         if a < -0.1: e.append("时间在未来")
         if a > hours: e.append(f"已过 {a:.1f} 小时，超出 {hours:g} 小时窗口")
     except ValueError as x: e.append(f"time 无效: {x}")
+    v = i.get("event")
+    if v and not (isinstance(v, dict) and v.get("label") and DAY.fullmatch(v.get("date") or "")): e.append("event 要写 label 和 date（YYYY-MM-DD）")
     if i["type"] == "proof" and i.get("verify") not in VERIFY: e.append("proof 必须写 verify: " + "/".join(sorted(VERIFY)))
     if i["type"] == "echo":
         t = i.get("then") or {}
         if not all(t.get(k) for k in ("date", "quote_zh", "quote_en", "url")) or not web(t.get("url")): e.append("echo 必须写 then.date/quote_zh/quote_en/url")
     return e
 
+def render(feed):
+    """生成 read.html：不用脚本就能读的纯文字版，给只会打开链接的 AI 用。"""
+    h = lambda s: html.escape(str(s or ""))
+    a = lambda u, s: f'<a href="{h(u)}">{h(s)}</a>' if web(u) else h(s)
+    tm = lambda s: s + "（只有日期，钟点不明）" if DAY.fullmatch(s) else when(s).astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    tag = {"claimed": "仅声称", "lean": "Lean 已通过", "expert": "专家已核", "refuted": "有漏洞或已撤回"}
+    out = []
+    for k, name in (("news", "数学家本人"), ("proof", "AI 证明"), ("echo", "旧话印证")):
+        L = [i for i in feed["items"] if i["type"] == k]; out.append(f"<h2>{name}（{len(L)} 条）</h2>")
+        if not L: out.append("<p>暂无内容。</p>")
+        for i in L:
+            m = [i["person"], i["platform"], "原文发布 " + tm(i["time"])]
+            if i.get("event"): m.append(f"{i['event']['label']} {i['event']['date']}")
+            if i.get("verify"): m.append("核实状态：" + tag.get(i["verify"], i["verify"]))
+            out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>")
+            if i.get("then"): t = i["then"]; out.append(f"<p>当年说过（{h(t['date'])}）：{h(t['quote_zh'])}<br>{h(t['quote_en'])}<br>{a(t['url'], '当年出处')}</p>")
+            out.append(f"<blockquote>{h(i['text_en'])}</blockquote><p>原文：{a(i['url'], i['url'])}</p></article>")
+    up = f"抓取时间：{tm(feed['updated_at'])}。" if feed["updated_at"] else "还没有抓取过。"
+    return ('<!DOCTYPE html>\n<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>数学情报：文字版</title>'
+            '<style>body{max-width:720px;margin:24px auto;padding:0 16px;font:16px/1.7 system-ui,sans-serif;overflow-wrap:anywhere}article{border-top:1px solid #ccc}blockquote{margin:0;color:#555}</style></head><body>\n'
+            f'<h1>数学情报：文字版</h1>\n<p>{up}每条写的是原文发布时间，保留最近 7 天。完整数据：<a href="data/feed.json">feed.json</a></p>\n' + "\n".join(out) + "\n</body></html>\n")
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    p = argparse.ArgumentParser(); p.add_argument("new"); p.add_argument("--feed", default=str(ROOT / "data/feed.json"))
+    p = argparse.ArgumentParser(); p.add_argument("new", nargs="?"); p.add_argument("--candidates"); p.add_argument("--feed", default=str(ROOT / "data/feed.json"))
     p.add_argument("--hours", type=float, default=24); p.add_argument("--keep-days", type=float, default=7); a = p.parse_args()
+    f = pathlib.Path(a.feed); feed = json.loads(f.read_text(encoding="utf-8")); page = f.resolve().parent.parent / "read.html"
+    if not a.new: page.write_text(render(feed), encoding="utf-8"); return print("已按现有数据重新生成 read.html")
     now = dt.datetime.now(dt.timezone.utc)
     new = json.loads(pathlib.Path(a.new).read_text(encoding="utf-8")); new = new["items"] if isinstance(new, dict) else new
-    bad = [(n, i.get("title_zh", "?"), e) for n, i in enumerate(new) if (e := check(i, now, a.hours))]
+    cand = {c["url"]: c["time"] for c in json.loads(pathlib.Path(a.candidates).read_text(encoding="utf-8"))["items"]} if a.candidates else {}
+    bad = [(n, i.get("title_zh", "?"), e) for n, i in enumerate(new) if (e := check(i, now, a.hours, cand))]
     if bad:
         for n, t, e in bad: print(f"第 {n} 条《{t}》: {'；'.join(e)}")
         sys.exit("未写入任何内容")
-    f = pathlib.Path(a.feed); feed = json.loads(f.read_text(encoding="utf-8"))
     key = lambda i: (i["type"], i["url"]); d = {key(i): i for i in feed["items"]}; before = len(d)
     for i in new:
         i["id"] = hashlib.sha1("|".join(key(i)).encode()).hexdigest()[:12]; d[key(i)] = i
     keep = [i for i in d.values() if now - when(i["time"]) <= dt.timedelta(days=a.keep_days)]
     keep.sort(key=lambda i: when(i["time"]), reverse=True)
-    f.write_text(json.dumps({"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": keep}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    feed = {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": keep}
+    f.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"); page.write_text(render(feed), encoding="utf-8")
     print(f"合并 {len(new)} 条（新增 {len(d) - before}），现有 {len(keep)} 条")
 if __name__ == "__main__": main()
