@@ -2,7 +2,7 @@
 
 近 24 小时数学家本人的动态，以及 AI 证明猜想的进展，用来挑 X 帖子选题。
 
-网页读取 `data/feed.json`，没有构建步骤。三栏分别是：数学家本人、AI 证明、旧话印证。
+网页读取 `data/feed.json`，没有构建步骤。四栏分别是：数学家本人、AI 证明、旧话印证、来源。
 
 ## 更新数据
 
@@ -11,7 +11,7 @@ python scripts/fetch_candidates.py --hours 24 --out candidates.json
 python scripts/merge.py new_items.json
 ```
 
-第一条只产生候选。筛选、核对原文和写中文摘要由 AI 完成，规则和 JSON 格式见 [SKILL.md](skill/math-intel-board/SKILL.md)。第二条校验时间、链接和必填项，有一条不合格就整批拒绝。
+第一条按 `data/sources.json` 里的来源清单抓取，只产生候选。加 `--check` 只测接口。筛选、核对原文和写中文摘要由 AI 完成，规则和 JSON 格式见 [SKILL.md](skill/math-intel-board/SKILL.md)。第二条校验时间、链接和必填项，有一条不合格就整批拒绝。
 
 超过 24 小时的条目默认不显示，选“全部”可以看到，并会标注。7 天后自动删除。
 

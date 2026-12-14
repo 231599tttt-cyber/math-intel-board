@@ -14,17 +14,16 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 1. 在仓库里 `git pull`，然后运行（Windows 先设 `PYTHONUTF8=1`）：
    `python scripts/fetch_candidates.py --hours 24 --out <临时目录>/candidates.json`
    看清哪些来源报错，最后要告诉用户。
-2. 脚本抓不到的来源，用搜索和浏览器补：
-   - X：数学家本人账号，例如 littmath、ObhishekSaha、BooleanAnalysis、__alpoge__、davidbessis。未登录时个人主页不按时间排序，要打开单条帖子看时间。
-   - YouTube：数学家访谈。以视频页的 uploadDate 为准；二次剪辑不算新访谈。
-   - Nature 新闻、Scientific American、Quanta 中数学家的直接引语。
-   - Anthropic Alignment 博客 alignment.anthropic.com，只收与数学有关的。
-   - Hexagon hexagonmath.org、anonymath.ai、vibemathed.com。
-   - Andrew Sutherland 的 Lean 核验页 math.mit.edu/~drew/。
-   - note.com 等数学家个人专栏。
+2. 来源清单在 `data/sources.json`，抓取只按这份清单跑，不临时凑平台。补上脚本没覆盖的部分：
+   - `kind` 为 `browser` 的来源，逐个用浏览器打开 `arg` 里的链接，按最新排序看 24 小时内的内容。
+   - 标“失败”的来源，用浏览器打开看一次。遇到人机验证就跳过，告诉用户。
+   - 标“可能没抓全”的来源，按主题再搜一次。
+   - `undated` 里的条目没有日期，打开原文核对，核不到就不收。
+   - YouTube 以视频页的 uploadDate 为准；二次剪辑不算新访谈。
+   - 不抓 X，用户已明确不要。
 3. 打开原文，逐条核对作者、原话和时间，再写成下面的格式，存为 `new_items.json`。
 4. 运行 `python scripts/merge.py <new_items.json>`。它拒绝整批时，修正或删掉不合格的条目，不要改时间来通过校验。
-5. 只提交 `data/feed.json` 并推送。告诉用户新增几条、哪些来源没抓到、预览链接。
+5. 提交 `data/feed.json` 和 `data/source_status.json` 并推送。告诉用户新增几条、哪些来源没抓到、预览链接。
 
 ## 收录标准
 
@@ -39,6 +38,12 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 - arXiv 以公告日为准，周末没有公告；在 `time_source` 里注明提交日。
 - 只看到日期、看不到钟点时，除非能确定在 24 小时内，否则不收。
 - 视频的录制时间与发布时间不同时，在摘要里写明录制日期。
+
+## 增加来源
+
+在 `data/sources.json` 加一行：`platform`、`name`、`kind`、`arg`。`kind` 见抓取脚本里的 `KINDS`，脚本抓不了的写 `browser`。`"filter": true` 表示只留与数学有关的。加完运行 `python scripts/fetch_candidates.py --check` 确认能通。账号要先核对是不是本人。
+
+Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，再按猜想的重要性挑。Zenodo 和新 GitHub 仓库大多是未审核的自发布内容，只收能对上具体猜想、且证据清楚的，`verify` 写 `claimed`。
 
 ## 写法
 
@@ -65,4 +70,4 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 }
 ```
 
-`then` 仅 echo 填写。`id` 由脚本生成。平台名统一用：博客、博客评论、X、MathOverflow、Mathstodon、Bluesky、Substack、Hacker News、LessWrong、Proofs and Prompts、Nature、媒体采访、Anthropic Alignment、GitHub、Hexagon、arXiv、YouTube。
+`then` 仅 echo 填写。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。
