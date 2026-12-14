@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T05:24:27Z",
+ "checked_at": "2026-12-14T05:47:32Z",
  "sources": {
   "博客/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -392,7 +392,7 @@
   },
   "Bluesky/Leah Berman": {
    "ok": true,
-   "latest": "2026-12-14T04:58:17Z"
+   "latest": "2026-12-14T05:25:37Z"
   },
   "Bluesky/Michael Plank": {
    "ok": true,
@@ -424,7 +424,7 @@
   },
   "Bluesky/搜索：conjecture proved AI": {
    "ok": true,
-   "latest": "2026-12-13T14:22:29Z"
+   "latest": "2026-12-14T05:26:17Z"
   },
   "Bluesky/搜索：Lean formalized proof": {
    "ok": true,
@@ -444,7 +444,7 @@
   },
   "Bluesky/搜索：Riemann hypothesis AI": {
    "ok": true,
-   "latest": "2026-12-14T04:26:16Z"
+   "latest": "2026-12-14T05:26:38Z"
   },
   "MathOverflow/新问题": {
    "ok": true,
@@ -456,7 +456,7 @@
   },
   "MathOverflow/新评论": {
    "ok": true,
-   "latest": "2026-12-14T02:47:29Z"
+   "latest": "2026-12-14T05:44:54Z"
   },
   "MathOverflow/站务讨论区": {
    "ok": true,
@@ -530,7 +530,7 @@
   "论文库/Zenodo：猜想 + AI/Lean": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-14T05:07:38Z"
+   "latest": "2026-12-14T05:43:19Z"
   },
   "论文库/IACR 密码学预印本（筛 AI、猜想）": {
    "ok": false,
@@ -571,7 +571,7 @@
   },
   "GitHub/新仓库：erdos problem proof": {
    "ok": true,
-   "latest": "2026-12-14T01:58:50Z"
+   "latest": "2026-12-14T05:34:28Z"
   },
   "证明核验/Andrew Sutherland 的 Lean 核验页": {
    "ok": true,
@@ -586,24 +586,28 @@
    "latest": "2026-12-12T00:17:50Z"
   },
   "YouTube/World Science Festival": {
-   "ok": true,
-   "latest": "2026-12-12T00:00:07Z"
+   "ok": false,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "YouTube/Simons Foundation": {
-   "ok": true,
-   "latest": "2026-12-13T12:48:29Z"
+   "ok": false,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "YouTube/Fields Institute": {
-   "ok": true,
-   "latest": "2026-12-11T19:27:43Z"
+   "ok": false,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "YouTube/SAIR": {
    "ok": true,
    "latest": "2026-12-01T20:54:26Z"
   },
   "YouTube/Numberphile": {
-   "ok": true,
-   "latest": "2026-12-09T17:52:38Z"
+   "ok": false,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "YouTube/Numberphile2": {
    "ok": true,
@@ -622,16 +626,19 @@
    "latest": "2026-12-01T20:53:53Z"
   },
   "YouTube/Dwarkesh Patel": {
-   "ok": true,
-   "latest": "2026-12-12T20:00:22Z"
+   "ok": false,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "YouTube/Curt Jaimungal（Theories of Everything）": {
-   "ok": true,
-   "latest": "2026-12-13T23:01:03Z"
+   "ok": false,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "YouTube/Machine Learning Street Talk": {
-   "ok": true,
-   "latest": "2026-12-13T13:09:19Z"
+   "ok": false,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "YouTube/Breaking Math": {
    "ok": true,
@@ -711,7 +718,7 @@
   },
   "Hacker News/搜索：AI math": {
    "ok": true,
-   "latest": "2026-12-14T04:26:03Z"
+   "latest": "2026-12-14T05:38:02Z"
   },
   "LessWrong/最新 100 篇（筛数学）": {
    "ok": true,
