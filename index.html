@@ -72,6 +72,12 @@ article p{margin:0}
 .row:last-child{padding-bottom:16px}
 .row a{color:var(--fg);text-decoration-color:var(--line);overflow-wrap:anywhere}
 .row span{font-size:13px;color:var(--mut);text-align:right}.row .bad{color:var(--bad)}.row .manual{color:var(--warn)}
+h3.gh{font-size:17px;margin:0;padding:18px 22px 6px;display:flex;gap:10px;align-items:baseline}.gh .n{font-size:13px;color:var(--mut)}
+.folk{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px 28px;padding:8px 22px 24px}
+.man{font-size:13px;line-height:1.55;color:var(--mut);display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.mt b{font-size:16px;color:var(--fg);font-weight:600;margin-right:8px}
+.man .medal{font-size:12px;border-radius:5px;padding:1px 7px;background:var(--gold);color:var(--onGold);font-weight:600}
+.ml{display:flex;gap:12px}.ml button{padding:0;color:var(--ac);font-weight:600}.ml a{color:var(--mut)}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:var(--card);border-radius:9px;padding:10px 18px;font-size:14px;display:flex;gap:14px;white-space:nowrap}
 #toast button{padding:0;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:800px){
@@ -79,12 +85,12 @@ article p{margin:0}
  aside{position:static;max-height:none;overflow:visible}
  .head{display:flex;align-items:baseline;justify-content:space-between;padding:0 16px;margin-bottom:14px}
  h1{font-size:22px}.upd{margin:0}
- .tabs{display:flex;gap:4px;padding:0 12px;margin-bottom:12px;overflow-x:auto;scrollbar-width:none}
+ .tabs{display:flex;flex-wrap:wrap;gap:4px;padding:0 12px;margin-bottom:12px}
  .tabs button{width:auto;white-space:nowrap;padding:6px 9px;font-size:14px;gap:5px}
  .grp{margin-bottom:8px}.lab{display:none}
  .opts{display:flex;gap:6px;overflow-x:auto;padding:2px 16px;scrollbar-width:none}
  .opts button{width:auto;white-space:nowrap;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 13px}
- .opts button.zero{display:none}
+ .opts button.zero:not(.cat){display:none}
  .bar{padding:0 16px;margin:14px 0 12px}.bar h2{font-size:16px;white-space:nowrap}.bar h2 i{display:none}.seg button{padding:3px 9px}
  .feed{border-radius:0;border-left:0;border-right:0}
  article{display:block;padding:18px 16px 12px}
@@ -111,10 +117,10 @@ article p{margin:0}
 <div id="toast" role="status" hidden></div>
 <script>
 const $=id=>document.getElementById(id), KEY='mib-hidden';
-const TABS=[['news','数学家本人'],['proof','AI 证明'],['echo','旧话印证'],['source','来源']];
+const TABS=[['news','数学家本人'],['proof','AI 证明'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
 const HOURS=[[6,'6 小时'],[12,'12 小时'],[24,'24 小时'],[0,'全部']];
 const VERIFY={claimed:'仅声称',lean:'Lean 已通过',expert:'专家已核',refuted:'有漏洞或已撤回'};
-let items=[],sources=[],status={sources:{}},updated=null,timer,hidden=new Set();
+let roster=[],items=[],sources=[],status={sources:{}},updated=null,timer,hidden=new Set();
 const S={tab:'news',platform:'',person:'',hours:24};
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch{}};
@@ -142,13 +148,16 @@ function card(i){
  const en=el('p','en',i.text_en);en.lang='en';c.append(en);
  const b=el('div','act');b.append(link(i.url,'看原文'),btn('','复制',()=>copy(i)),btn('','不感兴趣',()=>{hidden.add(i.id);save();render();toast('已隐藏',()=>{hidden.delete(i.id);save();render()})}));
  c.append(b);a.append(w,c);return a}
-const MEDAL='菲尔兹奖得主',who=(i,v)=>v===MEDAL?!!i.fields:i.person===v;
+// 分类可以重叠：森重文既是日本名家，也是菲尔兹奖得主。筛内容和看名单用同一套规则
+const CATS={'菲尔兹奖得主':p=>!!p.fields,'诺贝尔奖得主':p=>/诺贝尔/.test(p.title),'日本名家':p=>!!p.jp},names=p=>[p.name,...(p.alias||[])].map(x=>x.toLowerCase());
+const isBy=(i,p)=>i.person.split(/[,，、（）()]/).some(x=>names(p).includes(x.trim().toLowerCase()));
+const who=(i,v)=>CATS[v]?roster.some(p=>CATS[v](p)&&isBy(i,p)):i.person===v;
 const inTime=i=>!S.hours||age(i.time)<=S.hours;
 const pool=(skip)=>items.filter(i=>i.type===S.tab&&!hidden.has(i.id)&&inTime(i)&&(skip==='platform'||!S.platform||i.platform===S.platform)&&(skip==='person'||!S.person||who(i,S.person)));
 function opts(id,all,names){
- const p=pool(id),cnt={};p.forEach(i=>cnt[i[id]]=(cnt[i[id]]||0)+1);if(id==='person')cnt[MEDAL]=p.filter(i=>i.fields).length;
+ const p=pool(id),cnt={};p.forEach(i=>cnt[i[id]]=(cnt[i[id]]||0)+1);if(id==='person')for(const g in CATS)cnt[g]=p.filter(i=>who(i,g)).length;
  if(S[id]&&!names.includes(S[id]))names=[S[id],...names];
- $(id).replaceChildren(...[['',all],...names.map(x=>[x,x])].map(([v,s])=>{const n=v?cnt[v]||0:p.length,b=btn(n||!v||S[id]===v?'':'zero',null,()=>{S[id]=S[id]===v?'':v;render()});b.append(el('span','',s),el('span','n',n));b.setAttribute('aria-pressed',S[id]===v);return b}))}
+ $(id).replaceChildren(...[['',all],...names.map(x=>[x,x])].map(([v,s])=>{const n=v?cnt[v]||0:p.length,b=btn(n||!v||S[id]===v?'':CATS[v]?'zero cat':'zero',null,()=>{S[id]=S[id]===v?'':v;render()});b.append(el('span','',s),el('span','n',n));b.setAttribute('aria-pressed',S[id]===v);return b}))}
 function empty(h,p,act){const d=el('div','empty');d.append(el('b','',h),el('p','',p));if(act)d.append(act);return d}
 const platforms=()=>[...new Set([...sources.map(s=>s.platform),...items.map(i=>i.platform)])];
 const go=t=>{S.tab=t;S.platform=S.person='';render();scrollTo(0,0)};
@@ -165,23 +174,32 @@ function home(s){const a=s.arg;switch(s.kind){
 function sourceList(){return platforms().map(p=>{const L=sources.filter(s=>s.platform===p);if(!L.length)return'';const d=el('details','src'),h=el('summary'),st=L.map(s=>status.sources[p+'/'+s.name]);
  const bad=st.filter(x=>x&&!x.ok).length;h.append(el('b','',p),el('span','',`${L.length} 个来源`+(bad?`，${bad} 个不通`:'')));d.append(h);
  L.forEach((s,k)=>{const r=el('div','row'),x=st[k];r.append(link(home(s),s.name),s.kind==='browser'?el('span','manual','用浏览器看'):!x?el('span','','未测试'):!x.ok?el('span','bad','接口不通'):el('span','',x.latest?`最近内容 ${fmt(x.latest)}${x.truncated?'，量大可能没抓全':''}`:'接口正常，暂无内容'));d.append(r)});return d}).filter(Boolean)}
+const OTHER='其他数学家',inCat=(p,v)=>v===OTHER?!Object.values(CATS).some(f=>f(p)):CATS[v](p);
+function peopleList(){return(S.person?[S.person]:['日本名家','菲尔兹奖得主',OTHER]).map(g=>{const L=roster.filter(p=>inCat(p,g)),d=el('section','src'),h=el('h3','gh',g),q=el('div','folk');h.append(el('span','n',`${L.length} 位`));
+ L.forEach(p=>{const c=el('div','man'),its=items.filter(i=>isBy(i,p)),latin=(p.alias||[]).find(x=>/^[\x00-\x7f]+ /.test(x)&&x.includes(' ')),jn=(p.alias||[]).find(x=>/[^\x00-\x7f]/.test(x))||p.name;
+  const t=el('div','mt');t.append(el('b','',p.name));if(p.jp&&latin)t.append(el('span','',latin));
+  c.append(t,el('span',p.prize||/奖得主/.test(p.title)?'medal':'job',p.title));
+  const b=el('div','ml');if(its.length)b.append(btn('',`看 ${its.length} 条`,()=>{S.tab=its[0].type;S.platform='';S.person=its[0].person;S.hours=0;render();scrollTo(0,0)}));
+  b.append(link('https://news.google.com/search?q='+encodeURIComponent(`"${p.jp?jn:p.name}"`)+(p.jp?'&hl=ja&gl=JP&ceid=JP:ja':'&hl=en-US&gl=US&ceid=US:en'),'搜新闻'));c.append(b);q.append(c)});
+ d.append(h,q);return d})}
 function render(){
- const src=S.tab==='source';
- $('tabs').replaceChildren(...TABS.map(([k,s])=>{const n=k==='source'?sources.length:items.filter(i=>i.type===k&&!hidden.has(i.id)&&inTime(i)).length,b=btn('',null,()=>go(k));b.append(el('span','',s),el('span','n',n));b.setAttribute('role','tab');b.setAttribute('aria-selected',k===S.tab);return b}));
- $('filters').hidden=$('hours').hidden=src;
+ const src=S.tab==='source',ppl=S.tab==='people';
+ $('tabs').replaceChildren(...TABS.map(([k,s])=>{const n=k==='source'?sources.length:k==='people'?roster.length:items.filter(i=>i.type===k&&!hidden.has(i.id)&&inTime(i)).length,b=btn('',null,()=>go(k));b.append(el('span','',s),el('span','n',n));b.setAttribute('role','tab');b.setAttribute('aria-selected',k===S.tab);return b}));
+ $('filters').hidden=src;$('hours').hidden=src||ppl;$('platform').parentNode.hidden=ppl;
+ if(ppl){const C=[...Object.keys(CATS),OTHER];$('person').replaceChildren(...['',...C].map(v=>{const b=btn('',null,()=>{S.person=S.person===v?'':v;render()});b.append(el('span','',v||'全部人物'),el('span','n',v?roster.filter(p=>inCat(p,v)).length:roster.length));b.setAttribute('aria-pressed',S.person===v);return b}));$('title').textContent=S.person?`${S.person}，${roster.filter(p=>inCat(p,S.person)).length} 位`:`盯着 ${roster.length} 位`;$('list').replaceChildren(...peopleList());$('foot').replaceChildren(el('span','','抓取时重点找这些人。他们有了新内容，才会出现在前面几栏。'));return}
  if(src){const auto=sources.filter(s=>s.kind!=='browser'),ok=auto.filter(s=>status.sources[s.platform+'/'+s.name]?.ok).length;
   $('title').textContent=`${platforms().length} 个平台，${sources.length} 个来源`;$('list').replaceChildren(...sourceList());
   $('foot').replaceChildren(el('span','',`接口 ${ok}/${auto.length} 正常，其余 ${sources.length-auto.length} 个用浏览器看。`+(status.checked_at?`测试于 ${fmt(status.checked_at)}`:'')));return}
  opts('platform','全部平台',platforms());
  const people={};items.filter(i=>i.type===S.tab&&inTime(i)).forEach(i=>people[i.person]=(people[i.person]||0)+1);
- opts('person','全部人物',[MEDAL,...Object.keys(people).sort((a,b)=>people[b]-people[a]||a.localeCompare(b))]);
+ opts('person','全部人物',[...Object.keys(CATS),...Object.keys(people).filter(n=>!who({person:n},'日本名家')).sort((a,b)=>people[b]-people[a]||a.localeCompare(b))]);
  $('hours').replaceChildren(...HOURS.map(([v,s])=>{const b=btn('',s,()=>{S.hours=v;render()});b.setAttribute('aria-pressed',S.hours===v);return b}));
  const L=pool();$('title').replaceChildren(el('i','',`${S.platform||S.person||TABS.find(t=>t[0]===S.tab)[1]}，`),`${L.length} 条`);
  $('list').replaceChildren(...(L.length?L.map(card):[!items.length?empty('还没有抓取内容',`已经接好 ${sources.length} 个来源。抓取之后，最近 24 小时的内容会按时间排在这里。`,btn('btn','看看有哪些来源',()=>go('source'))):empty('这个范围里没有内容','换个平台、人物，或者把时间放宽。',btn('btn','清除筛选',()=>{S.platform=S.person='';S.hours=0;render()}))]));
  const f=$('foot');f.replaceChildren();if(L.length)f.append(el('span','','时间是原文发布时间，已换算成你所在的时区。'));if(hidden.size)f.append(el('span','',`已隐藏 ${hidden.size} 条`),btn('','恢复',()=>{hidden.clear();save();render()}));
 }
 const load=f=>fetch(`data/${f}.json?t=${Date.now()}`,{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
-Promise.all([load('feed'),load('sources').catch(()=>[]),load('source_status').catch(()=>({sources:{}}))]).then(([d,s,t])=>{
+Promise.all([load('feed'),load('sources').catch(()=>[]),load('source_status').catch(()=>({sources:{}})),load('people').catch(()=>[])]).then(([d,s,t,m])=>{roster=m;
  items=d.items.sort((a,b)=>new Date(b.time)-new Date(a.time));sources=s;status=t;
  $('upd').textContent=d.updated_at?`${fmt(d.updated_at)} 抓取`:'还没抓取过';render()
 }).catch(()=>{$('upd').textContent='';$('list').replaceChildren(empty('数据没有载入','请刷新页面重试。'))});
