@@ -192,7 +192,7 @@
     {
       "type": "proof",
       "person": "Andrew Sutherland",
-      "platform": "博客",
+      "platform": "证明核验",
       "title_zh": "Sutherland 核验 OpenAI 的 Zilber–Pink 证明：5 项通过，1 项未过，3 项没跑完",
       "summary_zh": "未过的一项是因为题面和答案里一个辅助定理的证明写法不同，不是命题不同。没跑完的至少有一项是检查器自身的容量限制。命题是否与论文一致，要另行判断。",
       "text_en": "The difference is in the proof of an auxiliary proposition, not in any statement or definition.",
