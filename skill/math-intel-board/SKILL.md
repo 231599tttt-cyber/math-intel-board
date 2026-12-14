@@ -27,9 +27,11 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 
 ## 人物头衔
 
-`data/people.json` 是头衔表，在世的菲尔兹奖得主都在里面。合并时按整名匹配，自动写进条目的 `person_title`。`person` 用表里的写法，例如 `Terence Tao`。新人物要先查实再加，查不到就不写头衔。菲尔兹奖得主的条目，`title_zh` 开头直接点名，例如“菲尔兹奖得主陶哲轩：……”。多位作者用逗号分开。
+`data/people.json` 是头衔表，在世的菲尔兹奖得主都在里面，另有一批日本数学家和诺贝尔奖得主（标 `jp`）。有 `prize` 或 `fields` 的在网页上显示金色标签。合并时按整名匹配，自动写进条目的 `person_title`。`person` 用表里的写法，例如 `Terence Tao`。新人物要先查实在世、头衔和账号再加，查不到就不写头衔。菲尔兹奖得主的条目，`title_zh` 开头直接点名，例如“菲尔兹奖得主陶哲轩：……”。多位作者用逗号分开。
 
 常见同名的人（Hong Wang、Yu Deng、James Maynard）要看单位和方向，确认是本人才收。评论区没署名的是匿名网友，不能算成博主。机构把旧演讲剪成短视频重发，不算新料。
+
+诺贝尔奖得主只收本人谈 AI、数学或猜想的话；领奖、回国、出席活动之类不收。望月新一的官方主页只写日期，有更新时打开主页看具体内容，`url` 照抄候选里的。
 
 ## 收录标准
 
@@ -80,4 +82,4 @@ Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，
 }
 ```
 
-`then` 仅 echo 填写。`event` 可省略。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。
+`then` 仅 echo 填写。`event` 可省略。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。`"filter": "ai"` 的来源只留提到 AI 的内容。

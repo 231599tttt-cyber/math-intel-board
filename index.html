@@ -134,7 +134,7 @@ async function copy(i){const s=text(i);try{await navigator.clipboard.writeText(s
 function card(i){
  const a=el('article'),w=el('div','when'),c=el('div'),[n,u]=rel(i.time);
  w.append(el('b',isDay(i.time)?'day':'',n),u);
- const m=el('div','who');const nm=el('b','',i.person),jt=i.person_title&&el('span',i.fields?'medal':'job',i.person_title);m.append(...(i.fields?[jt,nm]:[nm,jt]).filter(Boolean));m.append(el('span','',i.platform));const t=el('time','','原文发布 '+pub(i.time));t.dateTime=i.time;m.append(t);if(i.event)m.append(el('span','',`${i.event.label} ${i.event.date}`));
+ const m=el('div','who');const nm=el('b','',i.person),jt=i.person_title&&el('span',i.fields||i.prize?'medal':'job',i.person_title);m.append(...(i.fields||i.prize?[jt,nm]:[nm,jt]).filter(Boolean));m.append(el('span','',i.platform));const t=el('time','','原文发布 '+pub(i.time));t.dateTime=i.time;m.append(t);if(i.event)m.append(el('span','',`${i.event.label} ${i.event.date}`));
  if(i.verify)m.append(el('span','tag'+(i.verify==='lean'||i.verify==='expert'?' ok':''),VERIFY[i.verify]||i.verify));
  if(age(i.time)>24)m.append(el('span','tag','已过 24 小时'));
  c.append(m,el('h3','',i.title_zh),el('p','',i.summary_zh));
@@ -159,7 +159,8 @@ function home(s){const a=s.arg;switch(s.kind){
  case'arxiv':return'https://arxiv.org/';case'arxiv_rss':return`https://arxiv.org/list/${a}/new`;case'zenodo':return'https://zenodo.org/search?sort=newest&q='+encodeURIComponent(a);
  case'stackexchange':{const x=a.split('/')[0];return x.includes('mathoverflow')?`https://${x.replace('.net','')}.net`:`https://${x}.stackexchange.com`}
  case'youtube':return a.replace('feeds/videos.xml?channel_id=','channel/');case'hexagon':case'lesswrong':return new URL(a).origin;
- case'rss':return/feeds\/|\/api|atom10|index\.xml|rss\/all/.test(a)?new URL(a).origin:a.replace(/\/?(comments\/)?(feed\/?|feed\.xml|rss(\.xml)?|\?feed=rss2)$/,'/');
+ case'rss':if(a.includes('news.google'))return a.replace('/rss/','/');return/feeds\/|\/api|atom10|index\.xml|rss\/all/.test(a)?new URL(a).origin:a.replace(/\/?(comments\/)?(feed\/?|feed\.xml|rss(\.xml)?|\?feed=rss2)$/,'/');
+ case'mo_user':return'https://mathoverflow.net/users/'+a;
  default:return a}}
 function sourceList(){return platforms().map(p=>{const L=sources.filter(s=>s.platform===p);if(!L.length)return'';const d=el('details','src'),h=el('summary'),st=L.map(s=>status.sources[p+'/'+s.name]);
  const bad=st.filter(x=>x&&!x.ok).length;h.append(el('b','',p),el('span','',`${L.length} 个来源`+(bad?`，${bad} 个不通`:'')));d.append(h);

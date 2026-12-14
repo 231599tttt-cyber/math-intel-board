@@ -42,12 +42,13 @@ PEOPLE = {n.lower(): p for p in json.loads((ROOT / "data/people.json").read_text
 def titles(items):
     """按 data/people.json 给人物补头衔。只做整名匹配，多位作者逐个查；查不到就不写。"""
     for i in items:
-        i.pop("person_title", None); i.pop("fields", None); names = [x.strip() for x in re.split(r"[,，、（）()]", i["person"])]
+        i.pop("person_title", None); i.pop("fields", None); i.pop("prize", None); names = [x.strip() for x in re.split(r"[,，、（）()]", i["person"])]
         hit = list({p["name"]: p for n in names if (p := PEOPLE.get(n.lower()))}.values())
         if not hit: continue
         many = len([n for n in re.split(r"[,，、]", i["person"]) if n.strip()]) > 1
         i["person_title"] = "；".join((p["name"] + "：" if many else "") + p["title"] for p in hit)
         if any("fields" in p for p in hit): i["fields"] = True
+        if any("prize" in p for p in hit): i["prize"] = True
 
 def render(feed):
     """生成 read.html：不用脚本就能读的纯文字版，给只会打开链接的 AI 用。"""
