@@ -11,19 +11,25 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 
 ## 步骤
 
+目标是十几分钟做完。接口返回的正文就是原文，不必再打开一遍。
+
 1. 在仓库里 `git pull`，然后运行（Windows 先设 `PYTHONUTF8=1`）：
    `python scripts/fetch_candidates.py --hours 24 --out <临时目录>/candidates.json`
-   看清哪些来源报错，最后要告诉用户。
-2. 来源清单在 `data/sources.json`，抓取只按这份清单跑，不临时凑平台。补上脚本没覆盖的部分：
-   - `kind` 为 `browser` 的来源，逐个用浏览器打开 `arg` 里的链接，按最新排序看 24 小时内的内容。
-   - 标“失败”的来源，用浏览器打开看一次。遇到人机验证就跳过，告诉用户。
-   - 标“可能没抓全”的来源，按主题再搜一次。
-   - `undated` 里的条目没有日期，打开原文核对，核不到就不收。
-   - YouTube 以视频页的 uploadDate 为准；二次剪辑不算新访谈。
-   - 不抓 X，用户已明确不要。
-3. 打开原文，逐条核对作者、原话和时间，再写成下面的格式，存为 `new_items.json`。
-4. 运行 `python scripts/merge.py <new_items.json> --candidates <candidates.json>`。它拒绝整批时，修正或删掉不合格的条目，不要改时间来通过校验。
-5. 提交 `data/feed.json`、`read.html`（合并时自动生成的文字版）和 `data/source_status.json` 并推送。推送后打开线上网页确认已更新。告诉用户新增几条、哪些来源没抓到、预览链接。
+   约两三分钟。它同时写出 `candidates.md`：已去掉收录过的和杂讯，菲尔兹奖得主和重点人物排在最前。
+2. 只读 `candidates.md`，一次读完就挑选，约 30 条为宜。要看某条全文时，再按网址去 `candidates.json` 里取。
+3. 只有这几类需要打开原文：
+   - 准备收录的证明：看摘要页上 AI 的角色、Lean 状态和人类理解程度。一次批量取完。
+   - 新闻搜索的结果：链接是 Google 跳转，要打开报道核对谁说的、哪天说的，`url` 填报道原址。打不开就不收。
+   - `无日期` 的条目，以及 echo 的旧话出处。
+4. `kind` 为 `browser` 的来源，用一次批量操作看完。失败的来源脚本已自动重试，不再逐个手动试，最后告诉用户即可。遇到人机验证或禁止访问就跳过。不抓 X，用户已明确不要。
+5. 写成下面的格式，存为 `new_items.json`，运行 `python scripts/merge.py <new_items.json> --candidates <candidates.json>`。它会自动补头衔。它拒绝整批时，修正或删掉不合格的条目，不要改时间来通过校验。
+6. 提交 `data/feed.json`、`read.html` 和 `data/source_status.json` 并推送，打开线上网页确认。告诉用户新增几条、哪些来源没抓到、预览链接。
+
+## 人物头衔
+
+`data/people.json` 是头衔表，在世的菲尔兹奖得主都在里面。合并时按整名匹配，自动写进条目的 `person_title`。`person` 用表里的写法，例如 `Terence Tao`。新人物要先查实再加，查不到就不写头衔。菲尔兹奖得主的条目，`title_zh` 开头直接点名，例如“菲尔兹奖得主陶哲轩：……”。多位作者用逗号分开。
+
+常见同名的人（Hong Wang、Yu Deng、James Maynard）要看单位和方向，确认是本人才收。评论区没署名的是匿名网友，不能算成博主。机构把旧演讲剪成短视频重发，不算新料。
 
 ## 收录标准
 

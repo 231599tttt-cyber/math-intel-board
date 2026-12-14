@@ -38,6 +38,17 @@ def check(i, now, hours, cand):
         if not all(t.get(k) for k in ("date", "quote_zh", "quote_en", "url")) or not web(t.get("url")): e.append("echo 必须写 then.date/quote_zh/quote_en/url")
     return e
 
+PEOPLE = {n.lower(): p for p in json.loads((ROOT / "data/people.json").read_text(encoding="utf-8")) for n in [p["name"], *p.get("alias", [])]}
+def titles(items):
+    """按 data/people.json 给人物补头衔。只做整名匹配，多位作者逐个查；查不到就不写。"""
+    for i in items:
+        i.pop("person_title", None); i.pop("fields", None); names = [x.strip() for x in re.split(r"[,，、（）()]", i["person"])]
+        hit = list({p["name"]: p for n in names if (p := PEOPLE.get(n.lower()))}.values())
+        if not hit: continue
+        many = len([n for n in re.split(r"[,，、]", i["person"]) if n.strip()]) > 1
+        i["person_title"] = "；".join((p["name"] + "：" if many else "") + p["title"] for p in hit)
+        if any("fields" in p for p in hit): i["fields"] = True
+
 def render(feed):
     """生成 read.html：不用脚本就能读的纯文字版，给只会打开链接的 AI 用。"""
     h = lambda s: html.escape(str(s or ""))
@@ -49,7 +60,7 @@ def render(feed):
         L = [i for i in feed["items"] if i["type"] == k]; out.append(f"<h2>{name}（{len(L)} 条）</h2>")
         if not L: out.append("<p>暂无内容。</p>")
         for i in L:
-            m = [i["person"], i["platform"], "原文发布 " + tm(i["time"])]
+            m = [i["person"] + (f"（{i['person_title']}）" if i.get("person_title") else ""), i["platform"], "原文发布 " + tm(i["time"])]
             if i.get("event"): m.append(f"{i['event']['label']} {i['event']['date']}")
             if i.get("verify"): m.append("核实状态：" + tag.get(i["verify"], i["verify"]))
             out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>")
@@ -65,7 +76,7 @@ def main():
     p = argparse.ArgumentParser(); p.add_argument("new", nargs="?"); p.add_argument("--candidates"); p.add_argument("--feed", default=str(ROOT / "data/feed.json"))
     p.add_argument("--hours", type=float, default=24); p.add_argument("--keep-days", type=float, default=7); a = p.parse_args()
     f = pathlib.Path(a.feed); feed = json.loads(f.read_text(encoding="utf-8")); page = f.resolve().parent.parent / "read.html"
-    if not a.new: page.write_text(render(feed), encoding="utf-8"); return print("已按现有数据重新生成 read.html")
+    if not a.new: titles(feed["items"]); f.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"); page.write_text(render(feed), encoding="utf-8"); return print("已按现有数据重新补头衔、生成 read.html")
     now = dt.datetime.now(dt.timezone.utc)
     new = json.loads(pathlib.Path(a.new).read_text(encoding="utf-8")); new = new["items"] if isinstance(new, dict) else new
     cand = {c["url"]: c["time"] for c in json.loads(pathlib.Path(a.candidates).read_text(encoding="utf-8"))["items"]} if a.candidates else {}
@@ -77,7 +88,7 @@ def main():
     for i in new:
         i["id"] = hashlib.sha1("|".join(key(i)).encode()).hexdigest()[:12]; d[key(i)] = i
     keep = [i for i in d.values() if now - when(i["time"]) <= dt.timedelta(days=a.keep_days)]
-    keep.sort(key=lambda i: when(i["time"]), reverse=True)
+    titles(keep); keep.sort(key=lambda i: when(i["time"]), reverse=True)
     feed = {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": keep}
     f.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"); page.write_text(render(feed), encoding="utf-8")
     print(f"合并 {len(new)} 条（新增 {len(d) - before}），现有 {len(keep)} 条")

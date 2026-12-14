@@ -1,16 +1,22 @@
 """按 data/sources.json 逐个来源抓取近 N 小时的候选内容（仅标准库）。
 用法: python scripts/fetch_candidates.py --hours 24 --out candidates.json
+      同时写出 <out 同名>.md：已去掉旧条目和杂讯、重点人物排最前的精简清单，先读它
       python scripts/fetch_candidates.py --check        只测接口，不输出候选
 只采用平台自带的发布时间。结果是待筛选候选，不改动 data/feed.json。
 每次运行都会更新 data/source_status.json。kind 为 browser 的来源脚本抓不了，需要用浏览器看。"""
-import argparse, concurrent.futures as cf, datetime as dt, email.utils, html, json, pathlib, re, sys, time
+import argparse, concurrent.futures as cf, datetime as dt, email.utils, html, itertools, json, pathlib, re, sys, time
 import urllib.parse as up, urllib.request as ur, xml.etree.ElementTree as ET
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
 UTC = dt.timezone.utc
 UA = {"User-Agent": "Mozilla/5.0 (compatible; feed-reader/1.0)"}
 AI = re.compile(r"\bAI\b|language model|\bLLMs?\b|GPT|Claude|Gemini|OpenAI|DeepMind|Lean 4|\bLean\b|AlphaEvolve|AlphaProof|formali[sz]ed|autoformal", re.I)
-MATH = re.compile(r"mathemati|\bmaths?\b|conjecture|theorem|\bproofs?\b|Erd[őo]s|Riemann|Fields medal|\bLean\b", re.I)
+MATH = re.compile(r"mathemati|\bmaths?\b|conjecture|theorem|\bproofs?\b|Erd[őo]s|Riemann|Fields medal|\bLean\b|Terence Tao|数学|猜想|陶哲|菲尔兹|mathémati|médaille Fields|フィールズ|タオ", re.I)
+
+PEOPLE = json.loads((DATA / "people.json").read_text(encoding="utf-8"))
+NAMES = {n.lower(): p for p in PEOPLE for n in [p["name"], *p.get("alias", [])]}
+FIELDS = re.compile(r"\b(?:" + "|".join(re.escape(n) for n, p in NAMES.items() if "fields" in p and " " in n) + r")\b", re.I)
+def known(s): return next((NAMES[x.strip()] for x in re.split(r"[（(,，]", s.lower().strip()) if x.strip() in NAMES), None)
 
 DAY = re.compile(r"\d{4}-\d\d-\d\d")
 def get(u, t=40, data=None, h={}): return ur.urlopen(ur.Request(u, data, {**UA, **h}), timeout=t).read()
@@ -79,6 +85,12 @@ def stackexchange(arg, since):
     host = {"mathoverflow": "mathoverflow.net"}.get(site, "")
     return [item(html.unescape(q.get("owner", {}).get("display_name", "")), html.unescape(q.get("title", "")), clean(q.get("body")),
                  q.get("link") or (f"https://{host}/a/{q['answer_id']}" if "answer_id" in q else f"https://{host}/posts/comments/{q.get('comment_id')}"), iso(q["creation_date"]), score=q.get("score")) for q in d["items"]]
+def mo_user(uid, since):
+    out = []
+    for kind in ("posts", "comments"):
+        for q in js(f"https://api.stackexchange.com/2.3/users/{uid}/{kind}?site=mathoverflow&pagesize=30&order=desc&sort=creation&filter=withbody")["items"]:
+            out.append(item(html.unescape(q["owner"]["display_name"]), "", clean(q.get("body")), f"https://mathoverflow.net/posts/comments/{q['comment_id']}" if "comment_id" in q else f"https://mathoverflow.net/{'a' if q['post_type'] == 'answer' else 'q'}/{q['post_id']}", iso(q["creation_date"]), score=q.get("score")))
+    return out
 def lesswrong(u, since):
     q = '{posts(input:{terms:{view:"new",limit:100}}){results{title postedAt pageUrl user{displayName} contents{plaintextDescription}}}}'
     d = js(u, data=json.dumps({"query": q}).encode(), h={"Content-Type": "application/json"})["data"]["posts"]["results"]
@@ -88,7 +100,7 @@ def arxiv(q, since):
     root = ET.fromstring(get("https://export.arxiv.org/api/query?sortBy=submittedDate&sortOrder=descending&max_results=60&search_query=" + up.quote(q), 90)); n = {"a": "http://www.w3.org/2005/Atom"}
     return [item(", ".join(x.text for x in e.findall("a:author/a:name", n)), clean(e.find("a:title", n).text), clean(e.find("a:summary", n).text), e.find("a:id", n).text.replace("http:", "https:"), e.find("a:published", n).text) for e in root.findall("a:entry", n)]
 def arxiv_rss(cat, since):  # 公告日；周末为空是正常的
-    time.sleep(3); return [i for i in rss("https://rss.arxiv.org/rss/" + cat, since) if AI.search(i["title"] + i["text"])]
+    time.sleep(3); return [i for i in rss("https://rss.arxiv.org/rss/" + cat, since) if AI.search(i["title"] + i["text"]) or FIELDS.search(i["author"])]
 def github(repo, since):
     d = js(f"https://api.github.com/repos/{repo}/commits?per_page=100")
     if len(d) == 100 and parse(d[-1]["commit"]["committer"]["date"]).timestamp() >= since: d += js(f"https://api.github.com/repos/{repo}/commits?per_page=100&page=2")
@@ -98,7 +110,7 @@ def github_search(q, since):
             for r in js("https://api.github.com/search/repositories?per_page=50&q=" + up.quote(f"{q} created:>={iso(since)[:10]}"))["items"]]
 def zenodo(q, since):
     return [item("; ".join(c["name"] for c in x["metadata"]["creators"]), x["metadata"]["title"], clean(x["metadata"].get("description")), x["links"]["self_html"], x["created"])
-            for n in (1, 2, 3, 4) for x in js(f"https://zenodo.org/api/records?size=25&page={n}&sort=mostrecent&q=" + up.quote(q))["hits"]["hits"]]
+            for page in cf.ThreadPoolExecutor(4).map(lambda n: js(f"https://zenodo.org/api/records?size=25&page={n}&sort=mostrecent&q=" + up.quote(q)), (1, 2, 3, 4)) for x in page["hits"]["hits"]]
 def hexagon(u, since):  # 带上“署名方式”和“人类理解程度”，方便筛选
     out, cur = [], ""
     for _ in range(6):
@@ -114,29 +126,56 @@ def alignment(u, since):  # 页面只写月份，没有日期：交给人核对
     block = re.split(r'class="date">', get(u).decode())[1]
     return [item("", clean(t), clean(d), up.urljoin(u, p), None) for p, t, d in re.findall(r'href="([^"]+)" class="note">\s*<h3>(.*?)</h3>\s*<div class="description">(.*?)</div>', block, re.S)]
 def sutherland(u, since):
-    out = []
-    for p in dict.fromkeys(re.findall(r'href="([a-z0-9-]+/)"', get(u).decode("utf-8", "replace"))):
+    def one(p):
         r = ur.urlopen(ur.Request(u + p, headers=UA), timeout=30)
-        out.append(item("Andrew Sutherland", "核验页 " + p, clean(re.sub(r"<(script|style).*?</\1>", "", r.read().decode("utf-8", "replace"), flags=re.S)), u + p, None, note="网页最后修改于 " + (r.headers.get("Last-Modified") or "未知") + "，这不是发布时间，要从正文里找"))
-    return out
-KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, alignment, sutherland)}
-SERIAL = {"youtube", "arxiv", "arxiv_rss", "stackexchange", "github", "github_search"}  # 同站限速，逐个请求
+        return (item("Andrew Sutherland", "核验页 " + p, clean(re.sub(r"<(script|style).*?</\1>", "", r.read().decode("utf-8", "replace"), flags=re.S)), u + p, None, note="网页最后修改于 " + (r.headers.get("Last-Modified") or "未知") + "，这不是发布时间，要从正文里找"))
+    return list(cf.ThreadPoolExecutor(8).map(one, dict.fromkeys(re.findall(r'href="([a-z0-9-]+/)"', get(u).decode("utf-8", "replace")))))
+KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, mo_user, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, alignment, sutherland)}
+SERIAL = {"youtube": "yt", "arxiv": "ax", "arxiv_rss": "ax", "stackexchange": "se", "mo_user": "se", "github": "gh", "github_search": "gh"}  # 同站限速，逐个请求
+LIMIT = {"bluesky": 4, "bluesky_search": 4, "mastodon": 5, "hn": 3}  # 同站最多几路并发，太多会被断开连接
+
+CONJ = re.compile(r"conjectur|open problem|disprov|counterexample|Erd[őo]s|hypothesis|猜想", re.I)
+def source_person(i):
+    """作者名不全时用来源名补。评论区没署名的是匿名网友，绝不能算成博主。"""
+    a = i["author"].strip()
+    if not a: return "" if i["platform"] == "博客评论" else i["source"]
+    return i["source"].replace(" 评论区", "") if a in i["source"].split() else ""
+def brief(items, undated):
+    """给人（或 AI）先读的精简清单：重点人物在前，论文只留与猜想有关的，已收录的不再列。"""
+    old = {i["url"] for i in json.loads((DATA / "feed.json").read_text(encoding="utf-8"))["items"]}
+    G = {k: [] for k in ("菲尔兹奖得主", "重点人物", "其他具名作者", "AI 与猜想：论文", "AI 与猜想：仓库", "媒体与搜索")}
+    for i in items:
+        if i["url"] in old or "Hamzah Equation" in i["title"]: continue  # 后者是 Zenodo 上批量刷出来的自动论文
+        if i["platform"] == "Bluesky" and (i.get("score") or 0) < 3: continue
+        t = i["title"] + " " + i["text"]; p = known(i["author"]) or known(source_person(i)); pf = i["platform"]
+        line = f"[{i['time'][5:16]}] {i['author'][:60]}" + (f"（{p['title']}）" if p else "") + f" | {i['title'][:130]} | {i['url']}"
+        topic = AI.search(t) or MATH.search(t)
+        if p and pf not in ("GitHub", "arXiv", "Hexagon") and len(t) > 60 and ("fields" in p or topic): G["菲尔兹奖得主" if "fields" in p else "重点人物"].append(line + "\n    " + i["text"][:600])
+        elif pf in ("arXiv", "Hexagon", "Anonymath", "论文库"):
+            if FIELDS.search(i["author"]): G["菲尔兹奖得主"].append(line + "\n    " + i["text"][:300])
+            elif CONJ.search(i["title"]) or pf in ("arXiv", "Anonymath"): G["AI 与猜想：论文"].append(line + (f" | 人类理解：{i['human_understanding']}" if i.get("human_understanding") else "") + "\n    " + i["text"][:220])
+        elif pf == "GitHub":
+            if i["source"].startswith("新仓库") or re.search(r"solved|disprov|prove|counterex", i["title"], re.I): G["AI 与猜想：仓库"].append(line + " " + i["text"][:130].replace("\n", " "))
+        elif "搜索" in i["source"] or "话题" in i["source"] or pf in ("媒体采访", "Nature", "YouTube", "Hacker News", "LessWrong", "AI 公司"):
+            if "Fields" in i["source"] or "菲尔兹" in i["source"] or "フィールズ" in i["source"] or pf not in ("Bluesky", "Mathstodon", "Hacker News") or (i.get("score") or 0) >= 10: G["媒体与搜索"].append(line + (" " + i["text"][:150] if pf != "媒体采访" else ""))
+        elif topic and len(i["text"]) > 80 and " " in i["author"].strip() and "Anonymous" not in i["author"] and (pf != "MathOverflow" or AI.search(t)): G["其他具名作者"].append(line + "\n    " + i["text"][:200])
+    return "\n".join(f"\n# {k}（{len(v)}）\n" + "\n".join(v) for k, v in G.items()) + f"\n\n# 无日期，需打开原文（{len(undated)}）\n" + "\n".join(f"{i['title']} | {i['url']}" for i in undated) + "\n"
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(); ap.add_argument("--hours", type=float, default=24); ap.add_argument("--out", default="candidates.json"); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
-    now = dt.datetime.now(UTC); cut = now - dt.timedelta(hours=a.hours); since = cut.timestamp()
+    t0 = time.time(); now = dt.datetime.now(UTC); cut = now - dt.timedelta(hours=a.hours); since = cut.timestamp()
     src = json.loads((DATA / "sources.json").read_text(encoding="utf-8"))
     def run(s):
-        for again in (True, False):
+        for again in (3, 2, 1, 0):
             try: return s, KINDS[s["kind"]](s["arg"], since), None
             except Exception as e:
-                if not again or isinstance(e, ur.HTTPError): return s, [], f"{type(e).__name__}: {e}"[:120]
-                time.sleep(3)  # 网络抖动重试一次；对方明确拒绝则不重试
-    groups = {}
+                if not again or (isinstance(e, ur.HTTPError) and not (e.code in (429, 503) and s["kind"] in ("youtube", "rss"))) or (not isinstance(e, ur.HTTPError) and again < 3): return s, [], f"{type(e).__name__}: {e}"[:120]
+                time.sleep(2)  # 网络抖动重试一次；YouTube 和新闻搜索的限流会时好时坏，最多重试三次；其余明确拒绝不重试
+    groups, tick = {}, itertools.count()
     for s in src:
-        if s["kind"] != "browser": groups.setdefault(s["kind"] if s["kind"] in SERIAL else id(s), []).append(s)
-    with cf.ThreadPoolExecutor(10) as ex: done = [r for g in ex.map(lambda g: [run(s) for s in g], groups.values()) for r in g]
+        if s["kind"] != "browser": k = s["kind"]; groups.setdefault(SERIAL.get(k) or ((k[:7], next(tick) % LIMIT[k]) if k in LIMIT else id(s)), []).append(s)
+    with cf.ThreadPoolExecutor(24) as ex: done = [r for g in ex.map(lambda g: [run(s) for s in g], groups.values()) for r in g]
     seen, res, undated, status = set(), [], [], {}
     for s, items, err in done:
         key = f"{s['platform']}/{s['name']}"; n = 0; times = []
@@ -154,9 +193,11 @@ def main():
         status[key] = dict(ok=not err, **({"truncated": True} if cutoff else {}), latest=iso(max(times).timestamp()) if times else None, **({"error": err} if err else {}))
         print(f"{'失败' if err else '正常'}  {key}: 共 {len(items)}，窗口内 {n}" + ("  可能没抓全" if cutoff else "") + (f"  {err}" if err else ""))
     (DATA / "source_status.json").write_text(json.dumps(dict(checked_at=iso(now.timestamp()), sources=status), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"\n接口正常 {sum(v['ok'] for v in status.values())}/{len(status)}；另有 {len(src) - len(status)} 个来源要用浏览器看")
+    print(f"\n用时 {time.time() - t0:.0f} 秒")
+    print(f"接口正常 {sum(v['ok'] for v in status.values())}/{len(status)}；另有 {len(src) - len(status)} 个来源要用浏览器看")
     if not a.check:
         res.sort(key=lambda x: x["time"], reverse=True)
         pathlib.Path(a.out).write_text(json.dumps(dict(generated_at=iso(now.timestamp()), hours=a.hours, items=res, undated=undated), ensure_ascii=False, indent=1), encoding="utf-8")
+        md = pathlib.Path(a.out).with_suffix(".md"); md.write_text(brief(res, undated), encoding="utf-8"); print(f"精简清单 {md.stat().st_size // 1024} KB -> {md}")
         print(f"候选 {len(res)} 条，无日期待核对 {len(undated)} 条 -> {a.out}")
 if __name__ == "__main__": main()

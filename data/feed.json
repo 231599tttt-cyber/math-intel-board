@@ -36,7 +36,8 @@
       "url": "https://blog.computationalcomplexity.org/2026/12/updates-needed-on-demaine-gasarch.html",
       "time": "2026-12-14T03:15:47Z",
       "time_source": "接口",
-      "id": "d6309bedd080"
+      "id": "d6309bedd080",
+      "person_title": "马里兰大学教授，计算复杂性"
     },
     {
       "type": "proof",
@@ -61,7 +62,8 @@
       "url": "https://mathoverflow.net/posts/comments/1356888",
       "time": "2026-12-14T02:47:29Z",
       "time_source": "接口",
-      "id": "b4e89bb03d9d"
+      "id": "b4e89bb03d9d",
+      "person_title": "康涅狄格大学，数论"
     },
     {
       "type": "news",
@@ -85,7 +87,8 @@
       "url": "https://www.johndcook.com/blog/2026/12/13/krzyz/",
       "time": "2026-12-14T01:32:00Z",
       "time_source": "接口",
-      "id": "51b8f369f7d8"
+      "id": "51b8f369f7d8",
+      "person_title": "应用数学顾问"
     },
     {
       "type": "news",
@@ -97,7 +100,8 @@
       "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/comment-page-1/#comment-700561",
       "time": "2026-12-14T00:43:28Z",
       "time_source": "接口",
-      "id": "7f43b1fc5f6f"
+      "id": "7f43b1fc5f6f",
+      "person_title": "西澳大学教授，图论"
     },
     {
       "type": "news",
@@ -109,7 +113,8 @@
       "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4lpardke223",
       "time": "2026-12-14T00:41:29Z",
       "time_source": "接口",
-      "id": "195f5dbfc4e4"
+      "id": "195f5dbfc4e4",
+      "person_title": "加州大学河滨分校教授"
     },
     {
       "type": "proof",
@@ -201,7 +206,8 @@
       "time_source": "页面",
       "time_evidence": "Page last updated 2026-12-13 23:58 UTC. All checks have finished.",
       "verify": "claimed",
-      "id": "844d7a5c0d80"
+      "id": "844d7a5c0d80",
+      "person_title": "麻省理工学院高级研究科学家，数论"
     },
     {
       "type": "proof",
@@ -214,7 +220,8 @@
       "time": "2026-12-13T23:31:06Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "0fcdab361efb"
+      "id": "0fcdab361efb",
+      "person_title": "机器学习与矩阵分析学者"
     },
     {
       "type": "proof",
@@ -233,13 +240,15 @@
       "type": "news",
       "person": "Terence Tao",
       "platform": "博客",
-      "title_zh": "陶哲轩新博文：推荐一批谈数学未来和 AI 证明的文章、仓库与访谈",
+      "title_zh": "菲尔兹奖得主陶哲轩新博文：推荐一批谈数学未来和 AI 证明的文章、仓库与访谈",
       "summary_zh": "他列出近期值得看的材料，包括 Calegari 的《The future of math》、Serfaty 对 AI 证明的评注，以及他自己的几场访谈。",
       "text_en": "More posts, repositories, interviews",
       "url": "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/",
       "time": "2026-12-13T22:07:23Z",
       "time_source": "接口",
-      "id": "a38120300d6d"
+      "id": "a38120300d6d",
+      "person_title": "菲尔兹奖得主（2006）",
+      "fields": true
     },
     {
       "type": "proof",
@@ -277,7 +286,8 @@
       "url": "https://galoisrepresentations.org/2026/12/12/the-future-of-math/#comment-29171",
       "time": "2026-12-13T20:07:31Z",
       "time_source": "接口",
-      "id": "0e9b58cdc014"
+      "id": "0e9b58cdc014",
+      "person_title": "芝加哥大学教授，数论"
     },
     {
       "type": "news",
@@ -289,7 +299,8 @@
       "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4l5e732e22t",
       "time": "2026-12-13T19:21:17Z",
       "time_source": "接口",
-      "id": "6f06b5fc6450"
+      "id": "6f06b5fc6450",
+      "person_title": "数论学者"
     },
     {
       "type": "news",
@@ -301,7 +312,8 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046602",
       "time": "2026-12-13T19:18:23Z",
       "time_source": "接口",
-      "id": "233fd1cb4828"
+      "id": "233fd1cb4828",
+      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
       "type": "news",
@@ -313,7 +325,8 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046597",
       "time": "2026-12-13T19:02:58Z",
       "time_source": "接口",
-      "id": "efb247d46788"
+      "id": "efb247d46788",
+      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
       "type": "news",
@@ -325,7 +338,8 @@
       "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
       "time": "2026-12-13T18:26:53Z",
       "time_source": "接口",
-      "id": "3671969769f9"
+      "id": "3671969769f9",
+      "person_title": "加州大学河滨分校教授"
     },
     {
       "type": "echo",
@@ -368,7 +382,8 @@
       "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4kxtt7dyk2a",
       "time": "2026-12-13T17:42:39Z",
       "time_source": "接口",
-      "id": "465889cc6d46"
+      "id": "465889cc6d46",
+      "person_title": "加州大学河滨分校教授"
     },
     {
       "type": "news",
@@ -380,7 +395,8 @@
       "url": "https://blog.tanyakhovanova.com/2026/12/incorrectly/",
       "time": "2026-12-13T16:07:19Z",
       "time_source": "接口",
-      "id": "7e15336b15b0"
+      "id": "7e15336b15b0",
+      "person_title": "麻省理工学院讲师，IMO 金牌"
     },
     {
       "type": "news",
@@ -392,7 +408,8 @@
       "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/comment-page-1/#comment-700551",
       "time": "2026-12-13T15:45:48Z",
       "time_source": "接口",
-      "id": "34e1b185b166"
+      "id": "34e1b185b166",
+      "person_title": "维多利亚大学副教授，组合学"
     },
     {
       "type": "proof",
@@ -417,7 +434,8 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046566",
       "time": "2026-12-13T15:29:45Z",
       "time_source": "接口",
-      "id": "931186c31bd6"
+      "id": "931186c31bd6",
+      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
       "type": "news",
@@ -429,7 +447,8 @@
       "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4kpkpi33c24",
       "time": "2026-12-13T15:14:23Z",
       "time_source": "接口",
-      "id": "0e4d78411e1a"
+      "id": "0e4d78411e1a",
+      "person_title": "数论学者"
     },
     {
       "type": "news",
@@ -441,7 +460,8 @@
       "url": "https://cameroncounts.wordpress.com/2026/12/13/home-again/",
       "time": "2026-12-13T15:10:39Z",
       "time_source": "接口",
-      "id": "b0e9139b3dc4"
+      "id": "b0e9139b3dc4",
+      "person_title": "圣安德鲁斯大学荣休教授，组合与群论"
     },
     {
       "type": "news",
@@ -458,7 +478,8 @@
         "label": "录制于",
         "date": "2026-12-10"
       },
-      "id": "61d4b3f70e95"
+      "id": "61d4b3f70e95",
+      "person_title": "慕尼黑大学 AI 数学基础讲席教授"
     },
     {
       "type": "proof",
@@ -517,7 +538,8 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046556",
       "time": "2026-12-13T14:07:51Z",
       "time_source": "接口",
-      "id": "36341b804599"
+      "id": "36341b804599",
+      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
       "type": "news",
@@ -529,7 +551,8 @@
       "url": "https://bsky.app/profile/barbarafantechi.bsky.social/post/3n4ki2x7mnc2b",
       "time": "2026-12-13T13:00:18Z",
       "time_source": "接口",
-      "id": "ce781492a8fe"
+      "id": "ce781492a8fe",
+      "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
     },
     {
       "type": "news",
@@ -541,7 +564,8 @@
       "url": "https://golem.ph/category/2026/12/vojtas_conjecture.html",
       "time": "2026-12-13T12:53:32Z",
       "time_source": "接口",
-      "id": "c2f2d4c1cfbb"
+      "id": "c2f2d4c1cfbb",
+      "person_title": "算术几何学家"
     },
     {
       "type": "news",
@@ -553,7 +577,8 @@
       "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4khoqtcqc22",
       "time": "2026-12-13T12:53:29Z",
       "time_source": "接口",
-      "id": "41705d58eca8"
+      "id": "41705d58eca8",
+      "person_title": "数论学者"
     },
     {
       "type": "news",
@@ -577,7 +602,8 @@
       "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
       "time": "2026-12-13T11:22:52Z",
       "time_source": "接口",
-      "id": "9e20b0998ea6"
+      "id": "9e20b0998ea6",
+      "person_title": "伦敦玛丽女王大学教授，数论"
     },
     {
       "type": "proof",
@@ -608,7 +634,8 @@
         "quote_en": "I think there is a non-zero chance that some of our great castles are built on sand. But I think it’s small.",
         "url": "https://www.vice.com/en/article/number-theorist-fears-all-published-math-is-wrong-actually/"
       },
-      "id": "aa116751c2e3"
+      "id": "aa116751c2e3",
+      "person_title": "帝国理工学院教授，Lean 推广者"
     },
     {
       "type": "news",
@@ -620,7 +647,8 @@
       "url": "https://mathstodon.xyz/@johncarlosbaez/117778656129988891",
       "time": "2026-12-13T11:01:09Z",
       "time_source": "接口",
-      "id": "5498dc874d5b"
+      "id": "5498dc874d5b",
+      "person_title": "加州大学河滨分校教授"
     },
     {
       "type": "news",
@@ -632,7 +660,8 @@
       "url": "https://mathstodon.xyz/@johncarlosbaez/117778548963139117",
       "time": "2026-12-13T10:33:54Z",
       "time_source": "接口",
-      "id": "fbaf934e8a2e"
+      "id": "fbaf934e8a2e",
+      "person_title": "加州大学河滨分校教授"
     },
     {
       "type": "proof",
@@ -670,7 +699,8 @@
       "url": "https://mathstodon.xyz/@johncarlosbaez/117778396605272062",
       "time": "2026-12-13T09:55:09Z",
       "time_source": "接口",
-      "id": "a5e58a30647b"
+      "id": "a5e58a30647b",
+      "person_title": "加州大学河滨分校教授"
     },
     {
       "type": "proof",
@@ -708,7 +738,8 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046520",
       "time": "2026-12-13T07:58:27Z",
       "time_source": "接口",
-      "id": "c76332aee89d"
+      "id": "c76332aee89d",
+      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
       "type": "news",
@@ -720,7 +751,8 @@
       "url": "https://note.com/katobungen/n/nece0bd45bee5",
       "time": "2026-12-13T07:58:24Z",
       "time_source": "接口",
-      "id": "ce72589c257d"
+      "id": "ce72589c257d",
+      "person_title": "ZEN 大学教授，东京工业大学名誉教授"
     },
     {
       "type": "proof",
@@ -745,7 +777,8 @@
       "url": "https://scottaaronson.blog/?p=10487",
       "time": "2026-12-13T07:12:50Z",
       "time_source": "接口",
-      "id": "dcca256c396e"
+      "id": "dcca256c396e",
+      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
       "type": "proof",
@@ -759,7 +792,8 @@
       "time_source": "页面",
       "time_evidence": "Written by Thomas Bloom (last edited 13 Dec 2026)",
       "verify": "expert",
-      "id": "58c47021ab9d"
+      "id": "58c47021ab9d",
+      "person_title": "曼彻斯特大学，Erdős Problems 网站创办人"
     }
   ]
 }
