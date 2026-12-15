@@ -20,7 +20,8 @@ JP = re.compile(r"\b(?:" + "|".join(re.escape(n) for n, p in NAMES.items() if "j
 def known(s): return next((NAMES[x.strip()] for x in re.split(r"[（(,，]", s.lower().strip()) if x.strip() in NAMES), None)
 
 DAY = re.compile(r"\d{4}-\d\d-\d\d")
-def get(u, t=40, data=None, h={}): return ur.urlopen(ur.Request(u, data, {**UA, **h}), timeout=t).read()
+TOKEN = __import__("os").environ.get("GITHUB_TOKEN")  # 在 GitHub 上自动运行时才有，用来放宽 GitHub 接口的次数限制
+def get(u, t=40, data=None, h={}): return ur.urlopen(ur.Request(u, data, {**UA, **({"Authorization": "Bearer " + TOKEN} if TOKEN and u.startswith("https://api.github.com/") else {}), **h}), timeout=t).read()
 def js(u, **k): return json.loads(get(u, **k))
 def clean(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 def iso(ts): return dt.datetime.fromtimestamp(ts, UTC).strftime("%Y-%m-%dT%H:%M:%SZ")

@@ -1,0 +1,341 @@
+{
+ "checked_at": "2026-12-15T08:16:09Z",
+ "hours": 72,
+ "sources": 22,
+ "errors": [],
+ "items": [
+  {
+   "time": "2026-12-15T07:46:08Z",
+   "platform": "GitHub",
+   "source": "OpenAI 数学证明",
+   "author": "balexeev-oai",
+   "title": "Merge pull request #9 from openai/codex/update-12-14",
+   "url": "https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T07:37:17Z",
+   "platform": "GitHub",
+   "source": "OpenAI 数学证明",
+   "author": "Dan Roberts",
+   "title": "Add December 14 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:54:19Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "teorth",
+   "title": "Merge pull request #750 from karnati-praveen/erdos-433-oeis",
+   "url": "https://github.com/teorth/erdosproblems/commit/f334d0d7e31570af12898892b75ba6ba406e0a5e",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:54:11Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "teorth",
+   "title": "Merge pull request #744 from Twoworldss/fix-windows-console-encoding",
+   "url": "https://github.com/teorth/erdosproblems/commit/9e870dc068e99178ef1645033e426c718f5ee71f",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:47:13Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "maintenance: park #739, #741 and #742 until formal-conjectures or Palomar covers them",
+   "url": "https://github.com/teorth/erdosproblems/commit/3dc35d1b915b8c0228076f2d3c963b1980be242d",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:03:05Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Queue: the batch merged, the 13a dispute, and four numbers waiting",
+   "url": "https://github.com/teorth/optimizationproblems/commit/02bb5580d3a1a1c665e8f9c604a6602bbace81ee",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:02:15Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "The three new-constant merges, whose commits say \"tmp823/827/828\"",
+   "url": "https://github.com/teorth/optimizationproblems/commit/ef4a892fd03b7d68afae0866a9f9c8dfc6669315",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:01:42Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "tmp828-merged",
+   "url": "https://github.com/teorth/optimizationproblems/commit/ed344918c5a41c543a4ad2bdeba87e47a6e6918a",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:01:41Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "tmp827-merged",
+   "url": "https://github.com/teorth/optimizationproblems/commit/4869a4b1416f8b8a3621cca2f3e6b3460499bd72",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:01:39Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "tmp823-merged",
+   "url": "https://github.com/teorth/optimizationproblems/commit/867db140d2bd628c6482e7ae2e1c5ac18ec1603b",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15T06:00:22Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #843: 10c: asterisked improvement [Gu2026]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/3c53511eaf7eae61cabb23b767f744da237caf8a",
+   "first_seen": "2026-12-15T08:15:24Z"
+  },
+  {
+   "time": "2026-12-15",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "A two-point rank-budget interpretation of Holevo’s bound in Arithmetic Tensor Geometry, with an exact wire-restriction case",
+   "url": "https://anonymath.ai/papers/DGBW9MXZ83TP",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14T18:27:22Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Karnati Praveen",
+   "title": "Problem 433: link A047838 and A183859 (rows k = 3, 4 of g(k,n))",
+   "url": "https://github.com/teorth/erdosproblems/commit/17725f1107450f225e955f05b20b1b62f2586e27",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14T15:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "We Need a Platform for AI-Assisted Mathematical Collaboration",
+   "url": "https://proofsandprompts.com/2026/12/14/we-need-a-platform-for-ai-assisted-mathematical-collaboration/",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14T14:50:19Z",
+   "platform": "媒体采访",
+   "source": "Quanta Magazine",
+   "author": "Claire L. Evans",
+   "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14T12:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "Why and how to decouple mathematical careers from research evaluation?",
+   "url": "https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14T08:07:17Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Twoworldss",
+   "title": "fix(scripts): guard validate.py directly as well",
+   "url": "https://github.com/teorth/erdosproblems/commit/a36f634ed71a257e2d44ff71eaf80ee7facbcda5",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14T03:58:57Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "triage: accept Palomar entries whose record names the declaration",
+   "url": "https://github.com/teorth/erdosproblems/commit/44cb5b070a717a893b825e8b673b5ee2945a2eea",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Piercing and packing axis-parallel rectangles via interior depth",
+   "url": "https://anonymath.ai/papers/7VFFEWYRSZ79",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "On the Pucci–Serrin conjecture for polyharmonic operators",
+   "url": "https://anonymath.ai/papers/E7MRRZ59G8AP",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "The technique hull: a graded closure operator for results obtained by combining known methods, with a case study on planted cliques",
+   "url": "https://anonymath.ai/papers/JVM6893G2BQ4",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-14",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Scaling windows for random constraint satisfaction problems",
+   "url": "https://anonymath.ai/papers/K9NVN9T330N3",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13T22:07:23Z",
+   "platform": "博客",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "More posts, repositories, interviews",
+   "url": "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13T15:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "You are an adult, and I cannot keep holding your hand",
+   "url": "https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13T12:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "What Can We Take from a Long AI Proof?",
+   "url": "https://proofsandprompts.com/2026/12/13/what-can-we-take-from-a-long-ai-proof/",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13T07:58:24Z",
+   "platform": "博客",
+   "source": "加藤文元（note）",
+   "author": "",
+   "title": "OpenAIによる\"abc予想の証明\"の検証は現在どこまで進んでいるか",
+   "url": "https://note.com/katobungen/n/nece0bd45bee5",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Fixed-size planted clique detection beyond the cube root: an anti-oscillation inequality and narrow-window averages",
+   "url": "https://anonymath.ai/papers/0VYX9H21PXFR",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Toffoli–Margolus conjecture: is every reversible cellular automaton locally reversible in dimension three?",
+   "url": "https://vibemathed.com/problem/toffoli-margolus-conjecture-is-every-reversible-cellular-automaton-locally-rever",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Qudit codes Q(p,2) of Kulhandjian and Hanzo: the upper bound d_min ≤ p+1 of their Conjecture 25",
+   "url": "https://vibemathed.com/problem/qudit-codes-q-p-2-of-kulhandjian-and-hanzo-the-upper-bound-d-min-p-1-printed-as-",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Scholz conjecture on addition chains: is (2^n-1)≤ n-1+(n) for every n?",
+   "url": "https://vibemathed.com/problem/scholz-conjecture-on-addition-chains-is-ell-2-n-1-le-n-1-ell-n-for-every-n",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Grünbaum–Nash-Williams conjecture: every 4-connected toroidal graph is Hamiltonian",
+   "url": "https://vibemathed.com/problem/grunbaum-nash-williams-conjecture-every-4-connected-toroidal-graph-is-hamiltonia",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "The Skolem problem for integer linear recurrences of arbitrary order",
+   "url": "https://vibemathed.com/problem/the-skolem-problem-decidability-for-linear-recurrences-of-arbitrary-order",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-13",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Graham's pebbling conjecture: is π(G H)≤π(G)π(H) for all connected graphs?",
+   "url": "https://vibemathed.com/problem/graham-s-pebbling-conjecture-is-pi-g-square-h-le-pi-g-pi-h-for-all-connected-gra",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-12T17:28:30Z",
+   "platform": "GitHub",
+   "source": "OpenAI 数学证明",
+   "author": "dr-openai",
+   "title": "Merge pull request #8 from openai/codex/update-12-12",
+   "url": "https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-12T16:59:06Z",
+   "platform": "GitHub",
+   "source": "OpenAI 数学证明",
+   "author": "dr-openai",
+   "title": "Add December 12 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-12T15:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "The Eden’s garden of mathematicians",
+   "url": "https://proofsandprompts.com/2026/12/12/the-edens-garden-of-mathematicians/",
+   "first_seen": "2026-12-15T08:16:09Z"
+  },
+  {
+   "time": "2026-12-12T12:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "An Open Letter to the Leaders of the Artificial Intelligence Industry",
+   "url": "https://proofsandprompts.com/2026/12/12/an-open-letter-to-the-leaders-of-the-artificial-intelligence-industry/",
+   "first_seen": "2026-12-15T08:16:09Z"
+  }
+ ]
+}
