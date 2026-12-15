@@ -2,7 +2,7 @@
   "updated_at": "2026-12-15T09:12:44Z",
   "items": [
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Baez",
       "platform": "Mathstodon",
       "url": "https://mathstodon.xyz/@johncarlosbaez/117789517939817936",
@@ -11,11 +11,11 @@
       "text_en": "But if the first proof of a hard theorem had to be readily understandable, a lot of mathematicians should be fired.",
       "time": "2026-12-15T09:03:28Z",
       "time_source": "接口",
-      "id": "f835cf294b67",
+      "id": "2a99cafe98f4",
       "person_title": "加州大学河滨分校教授"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Baez",
       "platform": "Bluesky",
       "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4oy7cibbs2d",
@@ -24,7 +24,7 @@
       "text_en": "it looks like OpenAI grabbed that idea and rebranded it \"tensor geometry\" to prove a generalization of RH.",
       "time": "2026-12-15T07:59:43Z",
       "time_source": "接口",
-      "id": "96a40b3a0202",
+      "id": "af5978a7329e",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -42,7 +42,7 @@
       "id": "f55dad79ef59"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Scott Aaronson",
       "platform": "博客",
       "url": "https://scottaaronson.blog/?p=10494",
@@ -51,11 +51,11 @@
       "text_en": "blocking the use of frontier AI to look for cryptographic vulnerabilities represents the abrogation of that principle.",
       "time": "2026-12-15T06:56:40Z",
       "time_source": "接口",
-      "id": "ce94dfda6898",
+      "id": "537d44a767ee",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Joshua Zelinsky",
       "platform": "Bluesky",
       "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4oivxa4522j",
@@ -64,11 +64,11 @@
       "text_en": "We don't know why AI systems are good at math this way, and it is genuinely weird. But we do know we have a valid proof of RH here.",
       "time": "2026-12-15T03:26:03Z",
       "time_source": "接口",
-      "id": "a26da6e5f889",
+      "id": "28b72df8b7d0",
       "person_title": "数论学者"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Barbara Fantechi",
       "platform": "Bluesky",
       "title_zh": "Fantechi：只要坚持“写出来的东西要让同行弄懂”，就没有 AI 末日",
@@ -77,11 +77,11 @@
       "url": "https://bsky.app/profile/barbarafantechi.bsky.social/post/3n4ognn4moc2m",
       "time": "2026-12-15T02:45:36Z",
       "time_source": "接口",
-      "id": "898367c81e96",
+      "id": "b58edd603eef",
       "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Timothy Chow",
       "platform": "MathOverflow",
       "url": "https://mathoverflow.net/a/519716",
@@ -90,7 +90,7 @@
       "text_en": "the cornerstone of a Ph.D. thesis should be proof of work.",
       "time": "2026-12-15T01:53:59Z",
       "time_source": "接口",
-      "id": "5fec853885e5"
+      "id": "7dee1e15f031"
     },
     {
       "type": "proof",
@@ -119,7 +119,7 @@
       "id": "ae2ca228c6c6"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Gordon Royle",
       "platform": "MathOverflow",
       "title_zh": "Royle：让 AI 扫光所有公开问题，等于吃掉了种子粮",
@@ -128,11 +128,11 @@
       "url": "https://mathoverflow.net/posts/comments/1356981",
       "time": "2026-12-15T00:30:43Z",
       "time_source": "接口",
-      "id": "d0ad6a12a148",
+      "id": "f25e25518904",
       "person_title": "西澳大学教授，图论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Sam Hopkins",
       "platform": "MathOverflow",
       "url": "https://mathoverflow.net/posts/comments/1356963",
@@ -141,10 +141,10 @@
       "text_en": "\"Don't treat an AI solution as the end of the story\" is maybe a softer version of \"ignore AI solutions\" that I think a majority of the math community would be able to get behind.",
       "time": "2026-12-14T23:45:21Z",
       "time_source": "接口",
-      "id": "9af83f20a961"
+      "id": "6e7e68c4170e"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Martín Escardó",
       "platform": "Mathstodon",
       "url": "https://mathstodon.xyz/@MartinEscardo/117787237414324254",
@@ -153,10 +153,10 @@
       "text_en": "the mainstream LLMs can program and prove in any programming language and proof assistant you make up on the spot.",
       "time": "2026-12-14T23:23:29Z",
       "time_source": "接口",
-      "id": "1df31470e183"
+      "id": "e02b49a5f8c5"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Jake Levinson",
       "platform": "MathOverflow",
       "url": "https://mathoverflow.net/a/519707",
@@ -165,10 +165,10 @@
       "text_en": "merely producing the first valid proof of a statement is no longer of very much value.",
       "time": "2026-12-14T22:18:04Z",
       "time_source": "接口",
-      "id": "6e24bb49a25b"
+      "id": "f90a9b163789"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Peter Woit",
       "platform": "博客评论",
       "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037&cpage=1#comment-254825",
@@ -177,11 +177,11 @@
       "text_en": "has an AI agent yet gone in and found \"the right definition\", e.g. the one Levent refers to",
       "time": "2026-12-14T22:09:19Z",
       "time_source": "接口",
-      "id": "d71328597ca0",
+      "id": "cb1a2bd009a6",
       "person_title": "哥伦比亚大学，《Not Even Wrong》作者"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "André Henriques",
       "platform": "MathOverflow",
       "title_zh": "Henriques：只有 Lean 证书不算“解决”，得有人懂到能做专家报告",
@@ -190,7 +190,7 @@
       "url": "https://mathoverflow.net/a/519705",
       "time": "2026-12-14T20:28:58Z",
       "time_source": "接口",
-      "id": "d81e9fe67740"
+      "id": "2b8561410826"
     },
     {
       "type": "proof",
@@ -206,7 +206,7 @@
       "id": "ba1a14dc30dd"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Scott Aaronson",
       "platform": "博客评论",
       "title_zh": "Aaronson：从一份漂亮的数学证明，到人类失控，中间会经过哪些步骤",
@@ -215,7 +215,7 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046728",
       "time": "2026-12-14T19:53:39Z",
       "time_source": "接口",
-      "id": "c324270a1480",
+      "id": "bede6f7ffd10",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
@@ -296,7 +296,7 @@
       "id": "552ee4c7e57c"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Alexander D. Rahm",
       "platform": "Proofs and Prompts",
       "title_zh": "Rahm：以后评数学教职，干脆别看论文了",
@@ -305,10 +305,10 @@
       "url": "https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/",
       "time_source": "接口",
       "time": "2026-12-14T12:00:00Z",
-      "id": "fcbb1b563576"
+      "id": "c9230db81301"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Joshua Zelinsky",
       "platform": "博客评论",
       "title_zh": "Zelinsky：数学只是煤矿里的金丝雀，别的行业可能接着来",
@@ -317,7 +317,7 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046668",
       "time_source": "接口",
       "time": "2026-12-14T11:08:21Z",
-      "id": "8aecb179bc34",
+      "id": "f90b19f6a01d",
       "person_title": "数论学者"
     },
     {
@@ -334,7 +334,7 @@
       "id": "2d37a6d2a0a6"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Allen Paulos",
       "platform": "媒体采访",
       "title_zh": "Paulos：黎曼猜想都倒了，会乘法就能懂的考拉兹猜想，AI 还没拿下",
@@ -344,10 +344,10 @@
       "time_source": "接口",
       "time": "2026-12-14T10:00:20Z",
       "time_evidence": "article:published_time 2026-12-14T05:00:20-05:00；页面 Posted on Monday, Dec 14, 2026 5:00AM",
-      "id": "ae42ac85a6cb"
+      "id": "67c3a44ee9cf"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Jonny Evans",
       "platform": "博客评论",
       "title_zh": "Evans：我选择不用大模型，但数学界内斗的后果更糟",
@@ -356,7 +356,7 @@
       "url": "https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/comment-page-1/#comment-3486",
       "time_source": "接口",
       "time": "2026-12-14T09:33:31Z",
-      "id": "d786b4ffc085"
+      "id": "ab452dacaf76"
     },
     {
       "type": "proof",
@@ -453,7 +453,7 @@
       "id": "65edf252beda"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "William Gasarch",
       "platform": "博客",
       "title_zh": "Gasarch：AI 成果太多，我们的计算难度教科书得改了",
@@ -462,7 +462,7 @@
       "url": "https://blog.computationalcomplexity.org/2026/12/updates-needed-on-demaine-gasarch.html",
       "time": "2026-12-14T03:15:47Z",
       "time_source": "接口",
-      "id": "d6309bedd080",
+      "id": "5ed531c5efe2",
       "person_title": "马里兰大学教授，计算复杂性"
     },
     {
@@ -479,7 +479,7 @@
       "id": "5f58772ebe7c"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Keith Conrad",
       "platform": "MathOverflow",
       "title_zh": "Conrad：四指数猜想以后大概要改叫四指数定理了",
@@ -488,11 +488,11 @@
       "url": "https://mathoverflow.net/posts/comments/1356888",
       "time": "2026-12-14T02:47:29Z",
       "time_source": "接口",
-      "id": "b4e89bb03d9d",
+      "id": "41a5dd7b9139",
       "person_title": "康涅狄格大学，数论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Yiftach Barnea",
       "platform": "博客评论",
       "title_zh": "Barnea：该有一个网站，登记哪些猜想被证了、核到什么程度",
@@ -501,7 +501,7 @@
       "url": "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/comment-page-1/#comment-700563",
       "time": "2026-12-14T01:41:47Z",
       "time_source": "接口",
-      "id": "507492e4199f"
+      "id": "b5845e4695be"
     },
     {
       "type": "news",
@@ -517,7 +517,7 @@
       "person_title": "应用数学顾问"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Gordon Royle",
       "platform": "博客评论",
       "title_zh": "Royle：AI 辅助投稿激增，直接拒稿率大幅上升",
@@ -526,11 +526,11 @@
       "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/comment-page-1/#comment-700561",
       "time": "2026-12-14T00:43:28Z",
       "time_source": "接口",
-      "id": "7f43b1fc5f6f",
+      "id": "4050b3f06f36",
       "person_title": "西澳大学教授，图论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Baez",
       "platform": "Bluesky",
       "title_zh": "Baez 调侃：OpenAI 该花 200 万美元让模型去证 0 = 1",
@@ -539,7 +539,7 @@
       "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4lpardke223",
       "time": "2026-12-14T00:41:29Z",
       "time_source": "接口",
-      "id": "195f5dbfc4e4",
+      "id": "6b35aa11546f",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -621,7 +621,7 @@
       "id": "fc458ca1a1bf"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Timothy Gowers",
       "platform": "Nature",
       "title_zh": "菲尔兹奖得主高尔斯：AI 第一次解决了我真正在乎的问题",
@@ -630,12 +630,12 @@
       "url": "https://www.nature.com/articles/d41586-026-04090-z",
       "time": "2026-12-14",
       "time_source": "接口",
-      "id": "d22a8567e775",
+      "id": "1954eb870d89",
       "person_title": "菲尔兹奖得主（1998）",
       "fields": true
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Taylor Dupuy",
       "platform": "Nature",
       "title_zh": "Dupuy：一年前问我，我会说这个结果还要等两百年",
@@ -644,7 +644,7 @@
       "url": "https://www.nature.com/articles/d41586-026-04079-8",
       "time": "2026-12-14",
       "time_source": "接口",
-      "id": "30a1b517531b"
+      "id": "6fe7d4e7c76b"
     },
     {
       "type": "proof",
@@ -743,7 +743,7 @@
       "id": "df9d3b47611a"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Frank Calegari",
       "platform": "博客评论",
       "title_zh": "Calegari：我非常不想招“脑子生锈”的博士后",
@@ -752,11 +752,11 @@
       "url": "https://galoisrepresentations.org/2026/12/12/the-future-of-math/#comment-29171",
       "time": "2026-12-13T20:07:31Z",
       "time_source": "接口",
-      "id": "0e9b58cdc014",
+      "id": "4d84c5a3fc0b",
       "person_title": "芝加哥大学教授，数论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Joshua Zelinsky",
       "platform": "Bluesky",
       "title_zh": "Zelinsky：这套张量理论强得离奇，我开始怀疑是不是有隐藏漏洞",
@@ -765,11 +765,11 @@
       "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4l5e732e22t",
       "time": "2026-12-13T19:21:17Z",
       "time_source": "接口",
-      "id": "6f06b5fc6450",
+      "id": "a35b1c31fa11",
       "person_title": "数论学者"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Scott Aaronson",
       "platform": "博客评论",
       "title_zh": "Aaronson：比起几年前，我对 AI 对齐更不乐观了",
@@ -778,11 +778,11 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046602",
       "time": "2026-12-13T19:18:23Z",
       "time_source": "接口",
-      "id": "233fd1cb4828",
+      "id": "cbd9bbed7b15",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Scott Aaronson",
       "platform": "博客评论",
       "title_zh": "有人预测“两年内 AI 会证明”，Aaronson 回复：已经做完了",
@@ -791,11 +791,11 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046597",
       "time": "2026-12-13T19:02:58Z",
       "time_source": "接口",
-      "id": "efb247d46788",
+      "id": "2d5e719da0c0",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Baez",
       "platform": "博客",
       "title_zh": "Baez：这些问题我想过几十年，从没指望有多大进展",
@@ -804,7 +804,7 @@
       "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
       "time": "2026-12-13T18:26:53Z",
       "time_source": "接口",
-      "id": "3671969769f9",
+      "id": "04a41e035c68",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -839,7 +839,7 @@
       "id": "fada136499d4"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Baez",
       "platform": "Bluesky",
       "title_zh": "Baez 预测：OpenAI 这批新证明，人类大约一年内就能看懂",
@@ -848,7 +848,7 @@
       "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4kxtt7dyk2a",
       "time": "2026-12-13T17:42:39Z",
       "time_source": "接口",
-      "id": "465889cc6d46",
+      "id": "7f5a0708c347",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -865,7 +865,7 @@
       "person_title": "麻省理工学院讲师，IMO 金牌"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Jonathan Noel",
       "platform": "博客评论",
       "title_zh": "Noel：可能有五个人同时在做同一题，谁也不知道谁",
@@ -874,7 +874,7 @@
       "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/comment-page-1/#comment-700551",
       "time": "2026-12-13T15:45:48Z",
       "time_source": "接口",
-      "id": "34e1b185b166",
+      "id": "4fa67a3d701d",
       "person_title": "维多利亚大学副教授，组合学"
     },
     {
@@ -891,7 +891,7 @@
       "id": "b1675bccd85f"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Scott Aaronson",
       "platform": "博客评论",
       "title_zh": "Aaronson：我工作里“证明定理”的那部分永远没了",
@@ -900,11 +900,11 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046566",
       "time": "2026-12-13T15:29:45Z",
       "time_source": "接口",
-      "id": "931186c31bd6",
+      "id": "456ab3d2bd93",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Joshua Zelinsky",
       "platform": "Bluesky",
       "title_zh": "Zelinsky：也许不是 AI 数学太强，是人类太弱",
@@ -913,11 +913,11 @@
       "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4kpkpi33c24",
       "time": "2026-12-13T15:14:23Z",
       "time_source": "接口",
-      "id": "0e4d78411e1a",
+      "id": "4bdbd4d95b8e",
       "person_title": "数论学者"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Peter Cameron",
       "platform": "博客",
       "title_zh": "Cameron 重看《心灵捕手》：今天重拍，主角大概是 AI 聊天机器人",
@@ -926,11 +926,11 @@
       "url": "https://cameroncounts.wordpress.com/2026/12/13/home-again/",
       "time": "2026-12-13T15:10:39Z",
       "time_source": "接口",
-      "id": "b0e9139b3dc4",
+      "id": "41793a179998",
       "person_title": "圣安德鲁斯大学荣休教授，组合与群论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Gitta Kutyniok",
       "platform": "YouTube",
       "title_zh": "Kutyniok 访谈：没有人能读完的证明，还算数学吗？",
@@ -944,7 +944,7 @@
         "label": "录制于",
         "date": "2026-12-10"
       },
-      "id": "61d4b3f70e95",
+      "id": "0192b87d7759",
       "person_title": "慕尼黑大学 AI 数学基础讲席教授"
     },
     {
@@ -995,7 +995,7 @@
       "id": "be23e1edf749"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Scott Aaronson",
       "platform": "博客评论",
       "title_zh": "Aaronson：这是“奇迹与恐怖的时代”，上一个是二战",
@@ -1004,11 +1004,11 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046556",
       "time": "2026-12-13T14:07:51Z",
       "time_source": "接口",
-      "id": "36341b804599",
+      "id": "0ad9912f5b2a",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Barbara Fantechi",
       "platform": "Bluesky",
       "title_zh": "Fantechi 对同行喊话：你的听众里有人正非常难受，请仁慈一点",
@@ -1017,11 +1017,11 @@
       "url": "https://bsky.app/profile/barbarafantechi.bsky.social/post/3n4ki2x7mnc2b",
       "time": "2026-12-13T13:00:18Z",
       "time_source": "接口",
-      "id": "ce781492a8fe",
+      "id": "ba2f9925e156",
       "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Minhyong Kim",
       "platform": "博客",
       "title_zh": "金明迥：我一直以为高维丢番图定理比黎曼猜想难到得多",
@@ -1030,11 +1030,11 @@
       "url": "https://golem.ph/category/2026/12/vojtas_conjecture.html",
       "time": "2026-12-13T12:53:32Z",
       "time_source": "接口",
-      "id": "c2f2d4c1cfbb",
+      "id": "2cb3bc45ae29",
       "person_title": "算术几何学家"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Joshua Zelinsky",
       "platform": "Bluesky",
       "title_zh": "Zelinsky 盘点：数论里 AI 还没拿下的大题",
@@ -1043,11 +1043,11 @@
       "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4khoqtcqc22",
       "time": "2026-12-13T12:53:29Z",
       "time_source": "接口",
-      "id": "41705d58eca8",
+      "id": "6c15eade24b7",
       "person_title": "数论学者"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Antoine Chambert-Loir",
       "platform": "Mathstodon",
       "title_zh": "Chambert-Loir：我们愿意让数学完全依赖一家垄断技术吗？",
@@ -1056,10 +1056,10 @@
       "url": "https://mathstodon.xyz/@antoinechambertloir/117779002178401501",
       "time": "2026-12-13T12:29:10Z",
       "time_source": "接口",
-      "id": "fd0bae57203a"
+      "id": "45f988573267"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Abhishek Saha",
       "platform": "媒体采访",
       "title_zh": "Saha：OpenAI 的广义黎曼证明像超人 AI 造出来的一场迷幻梦",
@@ -1068,7 +1068,7 @@
       "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
       "time": "2026-12-13T11:22:52Z",
       "time_source": "接口",
-      "id": "9e20b0998ea6",
+      "id": "dfc9faba838b",
       "person_title": "伦敦玛丽女王大学教授，数论"
     },
     {
@@ -1104,7 +1104,7 @@
       "person_title": "帝国理工学院教授，Lean 推广者"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Baez",
       "platform": "Mathstodon",
       "title_zh": "Baez：黎曼猜想之后，新证明的公关价值会越来越低",
@@ -1113,11 +1113,11 @@
       "url": "https://mathstodon.xyz/@johncarlosbaez/117778656129988891",
       "time": "2026-12-13T11:01:09Z",
       "time_source": "接口",
-      "id": "5498dc874d5b",
+      "id": "f7d9e0432294",
       "person_title": "加州大学河滨分校教授"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Baez",
       "platform": "Mathstodon",
       "title_zh": "Baez：数学不是奥运会，所以 AI 证明不会停",
@@ -1126,7 +1126,7 @@
       "url": "https://mathstodon.xyz/@johncarlosbaez/117778548963139117",
       "time": "2026-12-13T10:33:54Z",
       "time_source": "接口",
-      "id": "fbaf934e8a2e",
+      "id": "b7d89622fbc8",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -1156,7 +1156,7 @@
       "id": "8f8fa806764d"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "John Baez",
       "platform": "Mathstodon",
       "title_zh": "Baez：等数学家真正弄懂时，媒体早就散场了",
@@ -1165,7 +1165,7 @@
       "url": "https://mathstodon.xyz/@johncarlosbaez/117778396605272062",
       "time": "2026-12-13T09:55:09Z",
       "time_source": "接口",
-      "id": "a5e58a30647b",
+      "id": "3975ee6633d2",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -1195,7 +1195,7 @@
       "id": "525f7a16c0ac"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Scott Aaronson",
       "platform": "博客评论",
       "title_zh": "Aaronson：仁慈的超级智能和人类灭绝，现在看都是真实的可能",
@@ -1204,11 +1204,11 @@
       "url": "https://scottaaronson.blog/?p=10487#comment-2046520",
       "time": "2026-12-13T07:58:27Z",
       "time_source": "接口",
-      "id": "c76332aee89d",
+      "id": "9386bdb5b9f5",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "加藤文元（Fumiharu Kato）",
       "platform": "博客",
       "title_zh": "加藤文元：可以说 abc 猜想已有形式证明，且应与望月的 IUT 无关",
@@ -1217,7 +1217,7 @@
       "url": "https://note.com/katobungen/n/nece0bd45bee5",
       "time": "2026-12-13T07:58:24Z",
       "time_source": "接口",
-      "id": "ce72589c257d",
+      "id": "0ec098a9a22d",
       "person_title": "ZEN 大学教授，东京工业大学名誉教授"
     },
     {
@@ -1234,7 +1234,7 @@
       "id": "d678f6fc003d"
     },
     {
-      "type": "news",
+      "type": "stance",
       "person": "Scott Aaronson",
       "platform": "博客",
       "title_zh": "Aaronson：量子计算理论进入“超人时代”，海啸将在未来几年到来",
@@ -1243,7 +1243,7 @@
       "url": "https://scottaaronson.blog/?p=10487",
       "time": "2026-12-13T07:12:50Z",
       "time_source": "接口",
-      "id": "dcca256c396e",
+      "id": "79044f70e56d",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {

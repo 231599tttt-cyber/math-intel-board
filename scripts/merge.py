@@ -18,7 +18,7 @@ def when(s):
 def check(i, now, hours, cand):
     e = [f"缺少 {k}" for k in REQ if not (isinstance(i.get(k), str) and i[k].strip())]
     if e: return e
-    if i["type"] not in ("news", "proof", "echo"): e.append("type 只能是 news/proof/echo")
+    if i["type"] not in ("stance", "news", "proof", "echo"): e.append("type 只能是 stance/news/proof/echo")
     if not web(i["url"]): e.append("url 不是网页链接")
     try:
         t = when(i["time"]); a = (now - t).total_seconds() / 3600; day = bool(DAY.fullmatch(i["time"]))
@@ -57,7 +57,7 @@ def render(feed):
     tm = lambda s: s + "（只有日期，钟点不明）" if DAY.fullmatch(s) else when(s).astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     tag = {"claimed": "仅声称", "lean": "Lean 已通过", "expert": "专家已核", "refuted": "有漏洞或已撤回"}
     out = []
-    for k, name in (("news", "数学家本人"), ("proof", "AI 证明"), ("echo", "旧话印证")):
+    for k, name in (("stance", "人物表态"), ("news", "数学家本人"), ("proof", "AI 证明"), ("echo", "旧话印证")):
         L = [i for i in feed["items"] if i["type"] == k]; out.append(f"<h2>{name}（{len(L)} 条）</h2>")
         if not L: out.append("<p>暂无内容。</p>")
         for i in L:

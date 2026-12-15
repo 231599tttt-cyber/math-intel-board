@@ -23,11 +23,15 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
    - `无日期` 的条目，以及 echo 的旧话出处。
 4. `kind` 为 `browser` 的来源，用一次批量操作看完。失败的来源脚本已自动重试，不再逐个手动试，最后告诉用户即可。遇到人机验证或禁止访问就跳过。不抓 X，用户已明确不要。
 5. 写成下面的格式，存为 `new_items.json`，运行 `python scripts/merge.py <new_items.json> --candidates <candidates.json>`。它会自动补头衔。它拒绝整批时，修正或删掉不合格的条目，不要改时间来通过校验。
-6. 提交 `data/feed.json`、`read.html` 和 `data/source_status.json` 并推送，打开线上网页确认。告诉用户新增几条、哪些来源没抓到、预览链接。
+6. 提交 `data/feed.json`、`read.html` 和 `data/source_status.json`，先 `git pull --rebase` 再推送（GitHub 上的自动巡查每小时会提交一次）。冲突在 `read.html` 或 `data/watch.json` 上时，取远端的 `watch.json`，运行 `python scripts/merge.py` 重新生成 `read.html` 后继续。打开线上网页确认。告诉用户新增几条、哪些来源没抓到、这次抓取截止到几点、预览链接。
+
+## 自动巡查
+
+GitHub Actions（`.github/workflows/watch.yml`）每小时运行 `scripts/watch.py`：直接读 `sources.json` 里标了 `"watch": true` 的仓库、主页和订阅源，把最近 72 小时的新动态写进 `data/watch.json`，网页顶部和 `read.html` 开头显示为“刚刚更新”。这些是未经核实的原始提醒。抓取时先读 `data/watch.json`，里面的条目照收录标准核实后写进 `feed.json`。要加重点来源，就在那一行加 `"watch": true`。
 
 ## 人物头衔
 
-`data/people.json` 是头衔表，在世的菲尔兹奖得主都在里面，另有一批日本数学家和诺贝尔奖得主（标 `jp`）。有 `prize` 或 `fields` 的在网页上显示金色标签。合并时按整名匹配，自动写进条目的 `person_title`。`person` 用表里的写法，例如 `Terence Tao`。新人物要先查实在世、头衔和账号再加，查不到就不写头衔。菲尔兹奖得主的条目，`title_zh` 开头直接点名，例如“菲尔兹奖得主陶哲轩：……”。多位作者用逗号分开。
+`data/people.json` 是头衔表，在世的菲尔兹奖得主都在里面，另有一批日本数学家和诺贝尔奖得主（标 `jp`）。有 `prize` 或 `fields` 的在网页上显示金色标签。合并时按整名匹配，自动写进条目的 `person_title`。`person` 用表里的写法，例如 `Terence Tao`。新人物要先查实在世、头衔和账号再加，查不到就不写头衔。菲尔兹奖得主的条目（任何类型），`title_zh` 开头直接点名，例如“菲尔兹奖得主陶哲轩：……”。多位作者用逗号分开。
 
 常见同名的人（Hong Wang、Yu Deng、James Maynard）要看单位和方向，确认是本人才收。评论区没署名的是匿名网友，不能算成博主。机构把旧演讲剪成短视频重发，不算新料。
 
@@ -35,7 +39,9 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 
 ## 收录标准
 
-- `news`：具名数学家本人的文章、评论、帖子、访谈或直接引语。匿名评论、网友转述、媒体自己的总结不收。`person` 写真实姓名；账号与本人对不上就不收。
+- `stance`（网页上叫“人物表态”）：具名数学家本人对 AI 证明、某个猜想或数学界变化表明看法、判断或态度的话，例如评价某个证明、预测、担忧、主张。这是最主要的一类，拿不准时放这里。
+- `news`（网页上叫“数学家本人”）：数学家本人的其他动态，不是在表明看法：通报核验结果、推荐文章、提问、活动、获奖、谜题等。
+- `stance` 和 `news` 都只收具名本人的文章、评论、帖子、访谈或直接引语。匿名评论、网友转述、媒体自己的总结不收。`person` 写真实姓名；账号与本人对不上就不收。
 - `proof`：AI 参与证明、反证或形式化的猜想，各平台都收。可以没有数学家发言，`person` 写作者或机构。
 - `echo`：数学家以前说过的话，在近 24 小时内有了印证或反转。`time` 和 `url` 填今天这件事，`then` 填当年的日期、原话和出处。两头都要打开过。反转要在标题里写明。
 - 重大旧事只能放进 `echo`，不能当 `news`。
@@ -66,7 +72,7 @@ Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，
 
 ```json
 {
-  "type": "news | proof | echo",
+  "type": "stance | news | proof | echo",
   "person": "Terence Tao",
   "platform": "博客",
   "title_zh": "中文标题",

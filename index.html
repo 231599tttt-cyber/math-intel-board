@@ -128,11 +128,11 @@ h3.gh{font-size:17px;margin:0;padding:18px 22px 6px;display:flex;gap:10px;align-
 <div id="toast" role="status" hidden></div>
 <script>
 const $=id=>document.getElementById(id), KEY='mib-hidden';
-const TABS=[['news','数学家本人'],['proof','AI 证明'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
+const TABS=[['stance','人物表态'],['news','数学家本人'],['proof','AI 证明'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
 const HOURS=[[6,'6 小时'],[12,'12 小时'],[24,'24 小时'],[0,'全部']];
 const VERIFY={claimed:'仅声称',lean:'Lean 已通过',expert:'专家已核',refuted:'有漏洞或已撤回'};
 let roster=[],items=[],sources=[],status={sources:{}},updated=null,timer,hidden=new Set();
-const S={tab:'news',platform:'',person:'',hours:24};
+const S={tab:'stance',platform:'',person:'',hours:24};
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch{}};
 // 内容来自外部平台：只用 textContent 写入，链接只放行 http(s)
