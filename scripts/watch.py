@@ -31,6 +31,7 @@ def main():
             if s.get("filter") and not (fc.AI if s["filter"] == "ai" else fc.MATH).search(it["title"] + " " + it["text"]): continue
             day = bool(s.get("day_only") or fc.DAY.fullmatch(it["time"].strip()))
             title = it["title"] or it["text"][:140]
+            if s["kind"] == "github" and title.startswith(("Merge pull request", "Merge branch")): continue  # 合并提交与实际提交重复
             items[it["url"]] = dict(time=t.date().isoformat() if day else fc.iso(t.timestamp()), platform=s["platform"], source=s["name"],
                                     author=it["author"], title=title[:200], url=it["url"],
                                     first_seen=old.get(it["url"], {}).get("first_seen") or fc.iso(now.timestamp()))

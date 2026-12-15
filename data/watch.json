@@ -1,18 +1,9 @@
 {
- "checked_at": "2026-12-15T08:17:52Z",
+ "checked_at": "2026-12-15T08:18:21Z",
  "hours": 72,
  "sources": 22,
  "errors": [],
  "items": [
-  {
-   "time": "2026-12-15T07:46:08Z",
-   "platform": "GitHub",
-   "source": "OpenAI 数学证明",
-   "author": "balexeev-oai",
-   "title": "Merge pull request #9 from openai/codex/update-12-14",
-   "url": "https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676",
-   "first_seen": "2026-12-15T08:15:24Z"
-  },
   {
    "time": "2026-12-15T07:37:17Z",
    "platform": "GitHub",
@@ -20,24 +11,6 @@
    "author": "Dan Roberts",
    "title": "Add December 14 mathematics manuscripts and Lean formalizations",
    "url": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
-   "first_seen": "2026-12-15T08:15:24Z"
-  },
-  {
-   "time": "2026-12-15T06:54:19Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "teorth",
-   "title": "Merge pull request #750 from karnati-praveen/erdos-433-oeis",
-   "url": "https://github.com/teorth/erdosproblems/commit/f334d0d7e31570af12898892b75ba6ba406e0a5e",
-   "first_seen": "2026-12-15T08:15:24Z"
-  },
-  {
-   "time": "2026-12-15T06:54:11Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "teorth",
-   "title": "Merge pull request #744 from Twoworldss/fix-windows-console-encoding",
-   "url": "https://github.com/teorth/erdosproblems/commit/9e870dc068e99178ef1645033e426c718f5ee71f",
    "first_seen": "2026-12-15T08:15:24Z"
   },
   {
@@ -212,6 +185,15 @@
    "first_seen": "2026-12-15T08:16:09Z"
   },
   {
+   "time": "2026-12-13T17:21:15Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Twoworldss",
+   "title": "fix(scripts): print verdicts on legacy Windows consoles",
+   "url": "https://github.com/teorth/erdosproblems/commit/dddfab8830d73fbf53653a91f966381a2c0a9ff8",
+   "first_seen": "2026-12-15T08:18:21Z"
+  },
+  {
    "time": "2026-12-13T15:00:00Z",
    "platform": "Proofs and Prompts",
    "source": "全部文章",
@@ -302,13 +284,13 @@
    "first_seen": "2026-12-15T08:16:09Z"
   },
   {
-   "time": "2026-12-12T17:28:30Z",
+   "time": "2026-12-12T17:36:29Z",
    "platform": "GitHub",
-   "source": "OpenAI 数学证明",
-   "author": "dr-openai",
-   "title": "Merge pull request #8 from openai/codex/update-12-12",
-   "url": "https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1",
-   "first_seen": "2026-12-15T08:16:09Z"
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdos problem 792 to OEIS A403580",
+   "url": "https://github.com/teorth/erdosproblems/commit/3538fe915e1fe6b98ccc75a863d42b0453f37b24",
+   "first_seen": "2026-12-15T08:18:21Z"
   },
   {
    "time": "2026-12-12T16:59:06Z",
