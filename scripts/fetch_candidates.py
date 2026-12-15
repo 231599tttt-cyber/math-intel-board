@@ -152,10 +152,12 @@ def source_person(i):
 def brief(items, undated):
     """给人（或 AI）先读的精简清单：重点人物在前，论文只留与猜想有关的，已收录的不再列。"""
     old = {i["url"] for i in json.loads((DATA / "feed.json").read_text(encoding="utf-8"))["items"]}
-    G = {k: [] for k in ("菲尔兹奖得主", "重点人物", "其他具名作者", "AI 与猜想：论文", "AI 与猜想：仓库", "媒体与搜索")}; per = {}
+    G = {k: [] for k in ("菲尔兹奖得主", "重点人物", "其他具名作者", "AI 与猜想：论文", "AI 与猜想：仓库", "媒体与搜索", "生物学")}; per = {}
     for i in items:
         if i["url"] in old or "Hamzah Equation" in i["title"]: continue  # 后者是 Zenodo 上批量刷出来的自动论文
         if i["platform"] == "Bluesky" and not known(i["source"]) and (i.get("score") or 0) < 3: continue
+        if i.get("field") == "bio":  # 生物学来源单独一组，不走数学的筛选
+            G["生物学"].append(f"[{i['time'][5:16]}] {i['source'][:40]} | {i['author'][:40]} | {i['title'][:130]} | {i['url']}\n    " + i["text"][:250].replace("\n", " ")); continue
         t = i["title"] + " " + i["text"]; p = known(i["author"]) or known(source_person(i)); pf = i["platform"]
         line = f"[{i['time'][5:16]}] {i['author'][:60]}" + (f"（{p['title']}）" if p else "") + f" | {i['title'][:130]} | {i['url']}"
         if p and pf != "arXiv":
@@ -193,7 +195,7 @@ def main():
     for s, items, err in done:
         key = f"{s['platform']}/{s['name']}"; n = 0; times = []
         for it in items:
-            t = parse(it["time"]); it.update(platform=s["platform"], source=s["name"])
+            t = parse(it["time"]); it.update(platform=s["platform"], source=s["name"], **({"field": s["field"]} if s.get("field") else {}))
             if s.get("filter") and not (AI if s["filter"] == "ai" else MATH).search(it["title"] + " " + it["text"]): t and times.append(t); continue
             if not t: undated.append(it); continue
             times.append(t); day = bool(s.get("day_only") or DAY.fullmatch(it["time"].strip()))

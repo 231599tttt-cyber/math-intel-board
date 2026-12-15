@@ -43,6 +43,7 @@ GitHub Actions（`.github/workflows/watch.yml`）每小时运行 `scripts/watch.
 - `news`（网页上叫“数学家本人”）：数学家本人的其他动态，不是在表明看法：通报核验结果、推荐文章、提问、活动、获奖、谜题等。
 - `stance` 和 `news` 都只收具名本人的文章、评论、帖子、访谈或直接引语。匿名评论、网友转述、媒体自己的总结不收。`person` 写真实姓名；账号与本人对不上就不收。
 - `proof`：AI 参与证明、反证或形式化的猜想，各平台都收。可以没有数学家发言，`person` 写作者或机构。
+- `bio`（生物学）：AI 与生物学的重大进展，或生物学本身的重大发现、重要人物表态。来源在 `sources.json` 里标 `"field": "bio"`，候选清单单列“生物学”一组。只收原始报道或本人原话，公司通稿、市场报告、转载不收。
 - `echo`：数学家以前说过的话，在近 24 小时内有了印证或反转。`time` 和 `url` 填今天这件事，`then` 填当年的日期、原话和出处。两头都要打开过。反转要在标题里写明。
 - 重大旧事只能放进 `echo`，不能当 `news`。
 
@@ -72,7 +73,7 @@ Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，
 
 ```json
 {
-  "type": "stance | news | proof | echo",
+  "type": "stance | news | proof | bio | echo",
   "person": "Terence Tao",
   "platform": "博客",
   "title_zh": "中文标题",

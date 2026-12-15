@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:52:44Z",
+  "updated_at": "2026-12-15T14:35:24Z",
   "items": [
     {
       "type": "stance",
@@ -184,6 +184,18 @@
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
+      "type": "bio",
+      "person": "Derik Kauffman, David Baker",
+      "platform": "STAT",
+      "url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
+      "time": "2026-12-15T03:52:00Z",
+      "time_source": "接口",
+      "title_zh": "创业者用 Claude 七周扫了上百万篇论文，揪出 700 多篇疑似假数据，诺奖得主 Baker 有 3 篇在列",
+      "summary_zh": "据 STAT 报道，27 岁的 Derik Kauffman 用 Claude 等 AI 工具做的分析，找出 500 篇数据由随机数生成、却当作真实实验结果发表的同行评审论文，其中 168 篇在 Nature Communications。2024 年诺贝尔化学奖得主 David Baker 今年 5 月的一篇 Nature 论文被点名，另有两篇随后被他人指出。目前只是被标记，尚无结论。",
+      "text_en": "I would expect thousands more of these findings in the coming weeks.",
+      "id": "200016b61f53"
+    },
+    {
       "type": "stance",
       "person": "Joshua Zelinsky",
       "platform": "Bluesky",
@@ -271,6 +283,19 @@
       "time": "2026-12-15",
       "time_source": "接口",
       "id": "dde4cd8d755a"
+    },
+    {
+      "type": "bio",
+      "person": "Gregor Greslehner",
+      "platform": "媒体采访",
+      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "time": "2026-12-15",
+      "time_source": "页面",
+      "time_evidence": "Google 新闻收录 Tue, 15 Dec 2026 11:02:04 GMT；Aeon 官方 Bluesky 2026-12-15T12:07:44Z 推送此文",
+      "title_zh": "维也纳大学科学哲学家：AlphaFold 预测了蛋白质形状，但没有解释它为什么这样折叠",
+      "summary_zh": "受过分子生物学训练的哲学家 Greslehner 在 Aeon 撰文，以 AlphaFold 为 AI 用于科学的最佳案例，认为它解决的是结构预测，不是折叠机制；AI 是好工具，不多也不少。文中也提到 OpenAI、Anthropic 近期在数学和生物上的宣称仍有争议。",
+      "text_en": "AlphaFold is AI's greatest gift to science. But predicting a protein's shape is not the same as understanding why it folds.",
+      "id": "ea90f1c58caa"
     },
     {
       "type": "stance",
@@ -435,6 +460,18 @@
       "time_source": "接口（arXiv 提交时间）",
       "time": "2026-12-14T18:13:50Z",
       "id": "552ee4c7e57c"
+    },
+    {
+      "type": "bio",
+      "person": "Mohammed AlQuraishi",
+      "platform": "媒体采访",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "time": "2026-12-14T14:50:19Z",
+      "time_source": "接口",
+      "title_zh": "被 AlphaFold“淘汰”过的蛋白质折叠专家劝数学家：别抵抗，这是新世界",
+      "summary_zh": "哥伦比亚大学的 AlQuraishi 2018–2020 年亲历 AlphaFold 解决蛋白质折叠问题。他对 Quanta 说，数学家正在经历他当年的处境；问题被解决后，结构生物学转向了更难的问题，他现在的目标是从底层模拟整个细胞。他认为生物学也不会幸免，只是更慢，因为“老鼠要长六个月”。",
+      "text_en": "There's no point fighting it. One has to realize this is the new world. ... I do think math will look completely different. I think biology will look completely different.",
+      "id": "d359d601429f"
     },
     {
       "type": "stance",
