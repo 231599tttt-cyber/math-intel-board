@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-15T03:31:49Z",
+  "updated_at": "2026-12-15T08:11:07Z",
   "items": [
+    {
+      "type": "proof",
+      "person": "OpenAI",
+      "platform": "GitHub",
+      "title_zh": "OpenAI 宣布证明 Beal 猜想，顺带给出费马大定理的新证明",
+      "summary_zh": "OpenAI 在 GitHub 公开 4 篇新论文：若 x^i + y^j = z^k（指数都至少为 3），则 x、y、z 必有公共素因子；指数相等时就是费马大定理。同批还宣布证明 Erdős–Mollin–Walsh 猜想（不存在三个连续的“强数”）。OpenAI 称 Beal 猜想已有 Lean 形式化，但与论文证法不同，且尚无外部核验；其余三篇的主要结果没有形式化。",
+      "text_en": "We prove Beal’s conjecture. If x^i+y^j=z^k in positive integers with i,j,k≥3, then x,y,z have a common prime divisor.",
+      "url": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
+      "time": "2026-12-15T07:37:17Z",
+      "time_source": "页面",
+      "time_evidence": "GitHub 提交 b114a055 “Add December 14 mathematics manuscripts and Lean formalizations”，提交时间 2026-12-15T07:37:17Z（仓库 history.md 标为 December 14, 2026）",
+      "verify": "claimed",
+      "id": "f55dad79ef59"
+    },
     {
       "type": "news",
       "person": "Barbara Fantechi",
