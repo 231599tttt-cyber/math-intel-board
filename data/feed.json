@@ -1,6 +1,109 @@
 {
-  "updated_at": "2026-12-15T09:12:44Z",
+  "updated_at": "2026-12-15T12:52:44Z",
   "items": [
+    {
+      "type": "stance",
+      "person": "David White",
+      "platform": "MathOverflow",
+      "url": "https://mathoverflow.net/posts/comments/1357019",
+      "title_zh": "White：在 AI 垃圾泛滥的世界里，能给出简洁漂亮思路、写得清楚的学生会更吃香",
+      "summary_zh": "在讨论 2027 年博士生该做什么题目时，期刊编辑 David White 说，能想出美观、简单、好讲的方法，并写得清楚简洁的学生会得到回报，让听的人想“我怎么没想到”。",
+      "text_en": "In a world full of ai slop, students who can come up with aesthetically pleasing SIMPLE and easy to explain approaches ... will likely be rewarded.",
+      "time": "2026-12-15T12:47:19Z",
+      "time_source": "接口",
+      "id": "0ad1a3bb3a54"
+    },
+    {
+      "type": "stance",
+      "person": "Nicolas Rougerie",
+      "platform": "Proofs and Prompts",
+      "url": "https://proofsandprompts.com/2026/12/15/on-the-new-industrial-revolution-with-math-related-remarks/",
+      "title_zh": "CNRS 研究主任 Rougerie：我们正身处新的工业革命，千禧年难题级的任务正在变成例行公事",
+      "summary_zh": "里昂高师的 Rougerie 撰文说，数据中心遍地开花，人类独有的认知劳动正被整体自动化，这与以往主要替代体力的工业革命不同。他特意写得有争议性，希望引发讨论，关注点放在数学本身之外的社会问题。",
+      "text_en": "We have seen previously impossible tasks (such as solving millenium prize level problems) becoming routine.",
+      "time": "2026-12-15T12:00:00Z",
+      "time_source": "接口",
+      "id": "dfdcd472c2db"
+    },
+    {
+      "type": "proof",
+      "person": "Xuyang Peng",
+      "platform": "Hexagon",
+      "url": "https://hexagonmath.org/2612.02336",
+      "title_zh": "GPT-6.3 Astra 给出 Singer 猜想的 7 维反例",
+      "summary_zh": "Singer 猜想说闭非球面流形的 ℓ² Betti 数只在中间维数不为零。这篇构造了一个 7 维闭非球面流形，ℓ² Betti 数在第 3、4 维都为正，从而推翻猜想。证明和论文都由 GPT-6.3 Astra 完成，作者声明没有任何人核对理解过。",
+      "text_en": "GPT-6.3 Astra developed the mathematical proofs and wrote the manuscript.",
+      "verify": "claimed",
+      "time": "2026-12-15T11:46:11Z",
+      "time_source": "接口",
+      "id": "6d261d44d931"
+    },
+    {
+      "type": "proof",
+      "person": "Zhao Song, Song Yue",
+      "platform": "Hexagon",
+      "url": "https://hexagonmath.org/2612.02215",
+      "title_zh": "素数间隔再缩小：无穷多对相邻素数相差不超过 162",
+      "summary_zh": "张益唐证明相邻素数之差无穷多次小于 7000 万，此后 Polymath 降到 246；今年 Axiom、OpenAI 和多位作者陆续降到 168。Zhao Song 和 Song Yue 这篇进一步降到 162。论文由人和 AI 共同写成，作者声明全部内容都经人核对理解。",
+      "text_en": "In this paper, we prove that H_1 ≤ 162, so there are infinitely many pairs of consecutive primes that differ by at most 162.",
+      "time": "2026-12-15T11:22:46Z",
+      "time_source": "页面",
+      "time_evidence": "Hexagon publishedAt 2026-12-15T11:22:46.374Z",
+      "verify": "claimed",
+      "id": "d3b73f662ffd"
+    },
+    {
+      "type": "stance",
+      "person": "Joshua Zelinsky",
+      "platform": "Bluesky",
+      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4pcotgj4k24",
+      "title_zh": "Zelinsky 回怼质疑者：Lean 不是 AI，下载文件在自己笔记本上跑一遍就能核对",
+      "summary_zh": "有人质疑 AI 证明的“前提”没有被证明。Zelinsky 说 Lean 早于大模型就已存在，文件里用的只是 Lean 的标准公理，任何人都能自己下载、编译、核对；数学家这样用 Lean 已经十多年了。",
+      "text_en": "Lean is not AI. We've had Lean since before anyone was working with LLMs. ... You can do the whole thing and just run it on your laptop.",
+      "time": "2026-12-15T11:07:21Z",
+      "time_source": "接口",
+      "id": "4a2f7bb82b4f",
+      "person_title": "数论学者"
+    },
+    {
+      "type": "stance",
+      "person": "Peter Cameron",
+      "platform": "博客",
+      "url": "https://cameroncounts.wordpress.com/2026/12/15/mathematics-ai-and-me-3/",
+      "title_zh": "Cameron：AI 可能让数学家不敢再提猜想，因为喜悦会被瞬间夺走",
+      "summary_zh": "Cameron 整理自己在 ACC48 的演讲：Axiom 用 Lean 核完有限单群分类后，用它证明的 Hall–Paige 猜想可以更放心地用了。但他引用 Erdős“人生的意义就是证明和猜想”，担心 AI 让人不敢提猜想；教学方面的影响他认为更加黑暗。",
+      "text_en": "It may make us scared to conjecture, since there is a real risk that the joy",
+      "time": "2026-12-15T11:05:01Z",
+      "time_source": "接口",
+      "id": "b3fc85adf6f2",
+      "person_title": "圣安德鲁斯大学荣休教授，组合与群论"
+    },
+    {
+      "type": "stance",
+      "person": "John Baez",
+      "platform": "Bluesky",
+      "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4p5vrgjec2u",
+      "title_zh": "Baez：Alpöge 故意把证明代码弄乱，就像牛顿当年用字谜戏弄莱布尼茨",
+      "summary_zh": "Alpöge 交给 MIT 核验的 Lean 代码能编译，但被刻意混淆、几乎没法读。Baez 说这就像牛顿把微积分的关键思想编成字谜寄给莱布尼茨，是在和 OpenAI 争优先权时降到了幼稚的水平。他在另一帖里补充：Alpöge 屡次被 OpenAI 抢先，现在是在懊恼。",
+      "text_en": "Newton taunted Leibniz by sending him a letter with the key insight of calculus encoded in an anagram. Now Alpöge has descended to this childish level in his priority battle with OpenAI.",
+      "time": "2026-12-15T09:41:46Z",
+      "time_source": "接口",
+      "id": "0ad3ec2b969c",
+      "person_title": "加州大学河滨分校教授"
+    },
+    {
+      "type": "stance",
+      "person": "John Baez",
+      "platform": "Bluesky",
+      "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4p5cbbzak2u",
+      "title_zh": "Baez：“证明存在的证明也是证明”，今天的局面是数学家自己造成的",
+      "summary_zh": "Baez 说，数学家早就认定证明是数学对象，证明“证明存在”本身就算证明；图灵、冯·诺依曼等人又发现机器能做任意计算，而证明就是计算。机器给出看不懂却能核验的证明，正是这条路走到底的结果。",
+      "text_en": "Mathematicians brought this on ourselves by deciding, or realizing, that proofs are mathematical objects, and that a proof that a proof exists is a proof.",
+      "time": "2026-12-15T09:30:51Z",
+      "time_source": "接口",
+      "id": "bc2d8d3084a7",
+      "person_title": "加州大学河滨分校教授"
+    },
     {
       "type": "stance",
       "person": "John Baez",
@@ -13,6 +116,19 @@
       "time_source": "接口",
       "id": "2a99cafe98f4",
       "person_title": "加州大学河滨分校教授"
+    },
+    {
+      "type": "proof",
+      "person": "Dave Goel",
+      "platform": "Hexagon",
+      "url": "https://hexagonmath.org/2612.02281",
+      "title_zh": "Claude、ChatGPT、Gemini 合力推翻二维及以上的无限制 telescope 猜想",
+      "summary_zh": "论文称，光滑射影簇的导出范畴上，无限制（非张量理想）telescope 猜想在维数 2 及以上都不成立，与曲线情形的已知正面结果正好衔接。作者说工作绝大部分由三家 AI 完成，由他引导，他对全部结论负责。",
+      "text_en": "This work was done overwhelmingly by AI models, steered by the author, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.",
+      "verify": "claimed",
+      "time": "2026-12-15T08:31:01Z",
+      "time_source": "接口",
+      "id": "9e836a4654e4"
     },
     {
       "type": "stance",
@@ -40,6 +156,19 @@
       "time_evidence": "GitHub 提交 b114a055 “Add December 14 mathematics manuscripts and Lean formalizations”，提交时间 2026-12-15T07:37:17Z（仓库 history.md 标为 December 14, 2026）",
       "verify": "claimed",
       "id": "f55dad79ef59"
+    },
+    {
+      "type": "proof",
+      "person": "Rishikesh Gajjala",
+      "platform": "Hexagon",
+      "url": "https://hexagonmath.org/2612.02272",
+      "title_zh": "ChatGPT 证明 Negami 平面覆盖猜想：连通图有有限平面覆盖，当且仅当能嵌入射影平面",
+      "summary_zh": "Negami 1988 年的猜想已被归结为排除一个特定图（八面体加一个顶点）的有限平面覆盖。这篇用计算机辅助证明排除了它，从而证明整个猜想。证明和论文主要由 ChatGPT 完成，人只核对了部分。",
+      "text_en": "We prove that a finite connected graph admits a finite planar cover if and only if it embeds in the projective plane.",
+      "verify": "claimed",
+      "time": "2026-12-15T07:32:05Z",
+      "time_source": "接口",
+      "id": "b4462a4bdebf"
     },
     {
       "type": "stance",
@@ -130,6 +259,18 @@
       "time_source": "接口",
       "id": "f25e25518904",
       "person_title": "西澳大学教授，图论"
+    },
+    {
+      "type": "stance",
+      "person": "Jason Polak",
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.20301",
+      "title_zh": "Polak 在 arXiv 发文：数学界唯一的选择是彻底反对 AI，没有例外",
+      "summary_zh": "数学家 Jason Polak 的论文《AI 正在让数学变质》列举 AI 用于数学的若干严重问题，主张出于务实和道德两方面理由，数学界应完全反对人工智能。论文 12 月 12 日提交，12 月 15 日公布。",
+      "text_en": "the only option for the mathematics community, both for pragmatic and for moral reasons, is to be completely against artificial intelligence. No exceptions.",
+      "time": "2026-12-15",
+      "time_source": "接口",
+      "id": "dde4cd8d755a"
     },
     {
       "type": "stance",
