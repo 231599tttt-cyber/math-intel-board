@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-15T08:11:07Z",
+  "updated_at": "2026-12-15T09:12:44Z",
   "items": [
+    {
+      "type": "news",
+      "person": "John Baez",
+      "platform": "Mathstodon",
+      "url": "https://mathstodon.xyz/@johncarlosbaez/117789517939817936",
+      "title_zh": "Baez：要是难定理的第一份证明必须一看就懂，很多数学家都该被开除",
+      "summary_zh": "有人抱怨 AI 没把 Schanuel 猜想的证明讲清楚，Baez 反问：谁给你讲清楚过黎曼猜想的证明？他说难定理的第一份证明向来难读，不能拿这一点单独苛责 AI。",
+      "text_en": "But if the first proof of a hard theorem had to be readily understandable, a lot of mathematicians should be fired.",
+      "time": "2026-12-15T09:03:28Z",
+      "time_source": "接口",
+      "id": "f835cf294b67",
+      "person_title": "加州大学河滨分校教授"
+    },
+    {
+      "type": "news",
+      "person": "John Baez",
+      "platform": "Bluesky",
+      "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4oy7cibbs2d",
+      "title_zh": "Baez：OpenAI 的“张量几何”，看着像把 Alpöge 证黎曼猜想的方法换了个名字",
+      "summary_zh": "Baez 认为“算术张量几何”是一种组织大量估计的办法：Alpöge 推广 Stepanov 方法证明了黎曼猜想，OpenAI 似乎拿来这个思路，改名“张量几何”，证明了推广的黎曼猜想。他说这只是初步印象。",
+      "text_en": "it looks like OpenAI grabbed that idea and rebranded it \"tensor geometry\" to prove a generalization of RH.",
+      "time": "2026-12-15T07:59:43Z",
+      "time_source": "接口",
+      "id": "96a40b3a0202",
+      "person_title": "加州大学河滨分校教授"
+    },
     {
       "type": "proof",
       "person": "OpenAI",
@@ -17,6 +43,32 @@
     },
     {
       "type": "news",
+      "person": "Scott Aaronson",
+      "platform": "博客",
+      "url": "https://scottaaronson.blog/?p=10494",
+      "title_zh": "Aaronson 发布密码学家联合声明：反对 Anthropic 禁止用 Claude 研究破解密码的数学",
+      "summary_zh": "Anthropic 上周禁止用 Claude 开发破解主流密码的新方法，并提醒数论、计算复杂性方面的研究也可能被误拦。Aaronson 说密码学界极为不满：这违背了该领域自 1970 年代以来“不靠隐藏来保安全”的原则，会造成巨大的知识不对称。",
+      "text_en": "blocking the use of frontier AI to look for cryptographic vulnerabilities represents the abrogation of that principle.",
+      "time": "2026-12-15T06:56:40Z",
+      "time_source": "接口",
+      "id": "ce94dfda6898",
+      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
+    },
+    {
+      "type": "news",
+      "person": "Joshua Zelinsky",
+      "platform": "Bluesky",
+      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4oivxa4522j",
+      "title_zh": "Zelinsky：黎曼猜想的证明是有效的，这点没有疑问；还没完全看懂，不等于无效",
+      "summary_zh": "Zelinsky 说没人知道 AI 为什么这样擅长数学，确实很怪，但 Lean 代码在多个独立内核上都通过了，证明有效没有疑问。数学家过去三周一直在读懂它，他自己看了 Mellin 变换那部分，进展不错。",
+      "text_en": "We don't know why AI systems are good at math this way, and it is genuinely weird. But we do know we have a valid proof of RH here.",
+      "time": "2026-12-15T03:26:03Z",
+      "time_source": "接口",
+      "id": "a26da6e5f889",
+      "person_title": "数论学者"
+    },
+    {
+      "type": "news",
       "person": "Barbara Fantechi",
       "platform": "Bluesky",
       "title_zh": "Fantechi：只要坚持“写出来的东西要让同行弄懂”，就没有 AI 末日",
@@ -27,6 +79,18 @@
       "time_source": "接口",
       "id": "898367c81e96",
       "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
+    },
+    {
+      "type": "news",
+      "person": "Timothy Chow",
+      "platform": "MathOverflow",
+      "url": "https://mathoverflow.net/a/519716",
+      "title_zh": "Timothy Chow：AI 时代的博士论文，核心应从“新定理”改为“工作量证明”",
+      "summary_zh": "回答“怎样保护博士生课题不被 AI 抢先”时，Chow 建议重新定义博士论文：只敲一句提示词就得出定理不该算数，因为太容易；论文的核心应是有价值的工作量。他还提议恢复几乎已被取消的数学“艺术博士”学位，重估阐释性工作的价值。",
+      "text_en": "the cornerstone of a Ph.D. thesis should be proof of work.",
+      "time": "2026-12-15T01:53:59Z",
+      "time_source": "接口",
+      "id": "5fec853885e5"
     },
     {
       "type": "proof",
@@ -66,6 +130,55 @@
       "time_source": "接口",
       "id": "d0ad6a12a148",
       "person_title": "西澳大学教授，图论"
+    },
+    {
+      "type": "news",
+      "person": "Sam Hopkins",
+      "platform": "MathOverflow",
+      "url": "https://mathoverflow.net/posts/comments/1356963",
+      "title_zh": "Sam Hopkins：“别把 AI 的解答当成故事的结尾”，多数数学家应该都能接受",
+      "summary_zh": "在 MathOverflow 关于博士课题被 AI 抢先的讨论中，组合学家 Hopkins 提出一个折中立场：不必无视 AI 给出的解答，但也不应把它当作研究的终点。",
+      "text_en": "\"Don't treat an AI solution as the end of the story\" is maybe a softer version of \"ignore AI solutions\" that I think a majority of the math community would be able to get behind.",
+      "time": "2026-12-14T23:45:21Z",
+      "time_source": "接口",
+      "id": "9af83f20a961"
+    },
+    {
+      "type": "news",
+      "person": "Martín Escardó",
+      "platform": "Mathstodon",
+      "url": "https://mathstodon.xyz/@MartinEscardo/117787237414324254",
+      "title_zh": "Escardó：主流大模型能用你当场编出来的编程语言和证明助手写证明",
+      "summary_zh": "类型论学者 Escardó 回应同行：以为自创一门语言就能让大模型看不懂，是一厢情愿。主流大模型无需训练，一两秒就能理解并用它编程、证明。他强调自己不是在给 AI 做广告。",
+      "text_en": "the mainstream LLMs can program and prove in any programming language and proof assistant you make up on the spot.",
+      "time": "2026-12-14T23:23:29Z",
+      "time_source": "接口",
+      "id": "1df31470e183"
+    },
+    {
+      "type": "news",
+      "person": "Jake Levinson",
+      "platform": "MathOverflow",
+      "url": "https://mathoverflow.net/a/519707",
+      "title_zh": "Levinson：没有办法阻止别人用 AI 解掉博士生的题目，“第一个证出来”已不再值钱",
+      "summary_zh": "Levinson 承认数学界一直有不碰学生课题的“克制文化”，但这只在小圈子里管用；现在任何人都能借网站和 AI 一键出证明，约定无法约束公众。他认为规范会随之改变：单纯给出第一份有效证明不再有多大价值，抢发表的动力也会减弱。",
+      "text_en": "merely producing the first valid proof of a statement is no longer of very much value.",
+      "time": "2026-12-14T22:18:04Z",
+      "time_source": "接口",
+      "id": "6e24bb49a25b"
+    },
+    {
+      "type": "news",
+      "person": "Peter Woit",
+      "platform": "博客评论",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037&cpage=1#comment-254825",
+      "title_zh": "Woit 追问：有没有 AI 去找出 Alpöge 说的那个“正确的定义”？",
+      "summary_zh": "Woit 在自己博客的评论区问：Alpöge 说证明的关键是找到了“正确的定义”，一切就水到渠成；那么有没有 AI 智能体从证明里把这个定义提取出来、讲给人听？",
+      "text_en": "has an AI agent yet gone in and found \"the right definition\", e.g. the one Levent refers to",
+      "time": "2026-12-14T22:09:19Z",
+      "time_source": "接口",
+      "id": "d71328597ca0",
+      "person_title": "哥伦比亚大学，《Not Even Wrong》作者"
     },
     {
       "type": "news",
@@ -120,6 +233,19 @@
     },
     {
       "type": "proof",
+      "person": "Zuhair Al-Johar, James E. Hanson",
+      "platform": "MathOverflow",
+      "url": "https://mathoverflow.net/a/519702",
+      "title_zh": "大模型给出论证、Codex 写成 Lean：回答 Boffa 关于新基础集合论（NF）的老问题",
+      "summary_zh": "Hanson 转来一份大模型生成的论证，Al-Johar 用 ChatGPT-Codex 形式化，Lean 内核接受了相对一致性证明：若 ZF 一致，则存在带外部自同构、满足 Shift 公理的可数模型。问题由 Holmes 归于 Boffa。Al-Johar 说自己还没审完论证。",
+      "text_en": "The starting argument was LLM-generated and shared with me by James E. Hanson. I used ChatGPT-Codex to formalize it in Lean and run the verification.",
+      "verify": "lean",
+      "time": "2026-12-14T19:06:50Z",
+      "time_source": "接口",
+      "id": "a08f10345545"
+    },
+    {
+      "type": "proof",
       "person": "Steven Heilman",
       "platform": "Hexagon",
       "title_zh": "1968 年的 1/3–2/3 猜想，有人贴出 AI 给的计算机辅助证明",
@@ -155,6 +281,19 @@
       "time": "2026-12-14T18:31:30Z",
       "time_source": "接口",
       "id": "6db9e38efe25"
+    },
+    {
+      "type": "proof",
+      "person": "刘小博, 王崇宇（Xiaobo Liu, Chongyu Wang）",
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.22837v1",
+      "title_zh": "刘小博等宣布：ChatGPT 提出证明思路，Gromov–Witten 不变量的 Virasoro 猜想全亏格成立",
+      "summary_zh": "长期研究 Virasoro 猜想的刘小博和合作者发文称，证明了光滑射影簇的 Gromov–Witten 不变量在所有亏格上满足 Virasoro 猜想，并在摘要中写明“证明由 ChatGPT 提出”。这是枚举几何与数学物理中的著名猜想，目前尚无形式化或同行核验。",
+      "text_en": "We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.",
+      "verify": "claimed",
+      "time_source": "接口（arXiv 提交时间）",
+      "time": "2026-12-14T18:13:50Z",
+      "id": "552ee4c7e57c"
     },
     {
       "type": "news",
@@ -506,6 +645,20 @@
       "time": "2026-12-14",
       "time_source": "接口",
       "id": "30a1b517531b"
+    },
+    {
+      "type": "proof",
+      "person": "Axiom Math, Nitu Kitchloo",
+      "platform": "AI 公司",
+      "url": "https://axiommath.ai/research/a-50-year-tangle-in-topology-is-resolved/",
+      "title_zh": "Axiom 的 AI 审稿并用 Lean 全文验证：困扰半个世纪的稳定 Adams 猜想有了可靠证明",
+      "summary_zh": "稳定 Adams 猜想 1977 年就被宣称证出，但已发表的证明多次被发现有漏洞。约翰斯·霍普金斯大学的 Kitchloo 不用 AI 写出新证明，Axiom 的系统五周内审完，提出小修改，并把整个论证改写成 Lean，约 117 万行全部通过。这是同伦论研究级结果首次被 AI 从头到尾形式化。",
+      "text_en": "AxiomProver has now checked a new proof end-to-end, in a corner of mathematics that computers had barely touched.",
+      "time": "2026-12-14",
+      "time_source": "页面",
+      "time_evidence": "December 14, 2026",
+      "verify": "lean",
+      "id": "033751312635"
     },
     {
       "type": "proof",
