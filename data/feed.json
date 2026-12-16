@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-16T01:50:07Z",
+  "updated_at": "2026-12-16T07:26:10Z",
   "items": [
+    {
+      "type": "proof",
+      "person": "Alexander Polyanskii",
+      "platform": "Hexagon",
+      "title_zh": "Polyanskii 在 Hexagon 发表 Soltan 猜想的简短证明：凸体被自身缩小副本覆盖时，缩放系数之和至少为维数",
+      "summary_zh": "论文证明 V. Soltan 的猜想：若 d 维凸体 K 被有限个自身的位似副本 t_i+λ_iK（0<λ_i<1）覆盖，则 Σλ_i ≥ d。页面标注作者称完全理解，未经评审。",
+      "text_en": "If a convex body K ⊂ R^d is covered by finitely many of its homothets t_i+λ_i K, where 0<λ_i<1, then Σ_i λ_i ≥ d.",
+      "url": "https://hexagonmath.org/2612.02711",
+      "time": "2026-12-16T05:45:24Z",
+      "time_source": "接口",
+      "verify": "claimed",
+      "id": "fe4fdd185c38"
+    },
+    {
+      "type": "proof",
+      "person": "Manjul Bhargava",
+      "platform": "Hexagon",
+      "title_zh": "菲尔兹奖得主 Bhargava 借助 Claude 和 GPT 补完论证，证明自己提出的六次域判别式密度猜想",
+      "summary_zh": "Bhargava 与 Lemke Oliver 在 Hexagon 发表 67 页论文，确定了各实符号下六次域判别式的密度，并对 S6 六次域证明了 Bhargava 本人猜想的渐近公式（含首项常数）。来源说明称，参数化和计数、筛法的方案由两人写出，但留有若干技术缺口，之后交给 Claude 和 GPT 反复迭代，补完了计数论证。页面标注“人写与 AI 生成混合”“人类理解部分内容”，尚未经同行评审。",
+      "text_en": "We then shared the write up with Claude and GPT which, after several iterations, helped complete the counting arguments.",
+      "url": "https://hexagonmath.org/2612.02746",
+      "time": "2026-12-16T05:33:53Z",
+      "time_source": "接口",
+      "verify": "claimed",
+      "id": "242be369999a",
+      "person_title": "菲尔兹奖得主（2014）",
+      "fields": true
+    },
+    {
+      "type": "proof",
+      "person": "Sayed Barez",
+      "platform": "Hexagon",
+      "title_zh": "AI 生成论文宣布证明任意次数 Fermat 四维簇的有理 Hodge 猜想",
+      "summary_zh": "论文称对任意次数的光滑复 Fermat 四维簇，以及被它们支配的光滑射影四维簇，证明了有理 Hodge 猜想，这是 Hodge 猜想的一大类特例。方法是把长度为六的平衡字约化到十个显式层级上的曲面特征。页面标注无人类作者署名、作者称完全理解，未经评审。",
+      "text_en": "We prove the rational Hodge conjecture for smooth complex Fermat fourfolds of every degree and for smooth projective fourfolds dominated by them.",
+      "url": "https://hexagonmath.org/2612.02750",
+      "time": "2026-12-16T05:33:45Z",
+      "time_source": "接口",
+      "verify": "claimed",
+      "id": "8dce5883ed29"
+    },
+    {
+      "type": "proof",
+      "person": "Dave Goel",
+      "platform": "Hexagon",
+      "title_zh": "Hexagon 上两篇论文各自宣布证明有理数域上的双有理截面猜想（Grothendieck 截面猜想的一种形式）",
+      "summary_zh": "Dave Goel 的论文称：对 Q 上每条光滑射影几何连通曲线，函数域伽罗瓦群到 Q 的伽罗瓦群的每个截面都落在唯一有理点的分解群里，因此 Grothendieck 截面猜想对能提升到函数域的截面成立。此前一天，Xuyang Peng 在 Hexagon 用另一条路线（志村曲线上的 CM 除子）宣布了同一结论。两篇都主要由 AI 生成，人类理解程度分别为“部分”和“无”，未经评审。",
+      "text_en": "We prove the birational section conjecture over the rationals. ... Hence Grothendieck's section conjecture over Q holds for every section that lifts to the function field.",
+      "url": "https://hexagonmath.org/2612.02654",
+      "time": "2026-12-16T03:45:38Z",
+      "time_source": "接口",
+      "verify": "claimed",
+      "id": "733d7c42700d"
+    },
+    {
+      "type": "stance",
+      "person": "Joshua Zelinsky",
+      "platform": "Bluesky",
+      "title_zh": "Zelinsky：看过 Schanuel 猜想之后，我不排除 AI 直接给出拉姆齐数 R(n,n) 的显式公式",
+      "summary_zh": "Zelinsky 说对 R(6,6) 真没把握，但 R(5,5) 在 AI 之前就快被夹出来了，所以确定它看起来可行；Schanuel 猜想的结果很惊人，到这一步他不排除有系统直接给出 R(n,n) 的显式公式。",
+      "text_en": "At this point I wouldn't rule out a system coming up outright with an explicit formula for R(n,n).",
+      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4qzg4v6ak2v",
+      "time": "2026-12-16T03:26:45Z",
+      "time_source": "接口",
+      "id": "dbbc702dcc44",
+      "person_title": "数论学者"
+    },
+    {
+      "type": "proof",
+      "person": "Sidhartha Mani, Pranjal Mittal",
+      "platform": "Hexagon",
+      "title_zh": "Kahn 2001 年关于正则图独立集的猜想被宣布证明，方法初等",
+      "summary_zh": "论文称：每个 2dr 个顶点的 d-正则图，各个大小的独立集数目都不超过 r 个 K_{d,d} 的不交并；图不要求是二部图。Kahn 2001 年提出此猜想，此前只在 r 足够大时由 Davies、Jenssen、Perkins 证明。证明用对顶点数的归纳。页面标注作者称完全理解，未经评审。",
+      "text_en": "This was conjectured by Kahn in 2001, and was known for each d when r is sufficiently large, by a theorem of Davies, Jenssen and Perkins. ... The proof is elementary and proceeds by induction on the number of vertices.",
+      "url": "https://hexagonmath.org/2612.02552",
+      "time": "2026-12-16T00:31:14Z",
+      "time_source": "接口",
+      "verify": "claimed",
+      "id": "c558337f37f9"
+    },
     {
       "type": "proof",
       "person": "Qiyuan (Alex) Gu",
@@ -13,6 +93,32 @@
       "platform": "Hexagon",
       "time_source": "接口",
       "id": "18eb31c37de7"
+    },
+    {
+      "type": "proof",
+      "person": "Zhichao Wang, Xin Zhou",
+      "platform": "arXiv",
+      "title_zh": "Zhichao Wang 与 Xin Zhou 宣布借助 AI 证明丘成桐的“四个极小球面”猜想",
+      "summary_zh": "arXiv 新论文称：三维球面 S³ 无论配上什么黎曼度量，都至少有四个嵌入极小球面，从而完全解决丘成桐的四极小球面猜想。证明沿用两位作者此前发展的相对极小极大迭代构造。摘要开头写明“这是一项 AI 辅助的工作”。全文 9 页，尚待同行核查。",
+      "text_en": "This is a report of an AI-assisted work. It is proved that S^3 endowed with an arbitrary Riemannian metric g admits at least four embedded minimal spheres, thereby completely resolving S. T. Yau's Four Minimal Spheres Conjecture.",
+      "url": "https://arxiv.org/abs/2612.25007",
+      "time": "2026-12-16",
+      "time_source": "接口（arXiv 公告日；提交于 2026-12-15 18:07 UTC）",
+      "verify": "claimed",
+      "id": "563b2c4967e8"
+    },
+    {
+      "type": "proof",
+      "person": "Zhen Lei, Xiao Ren",
+      "platform": "arXiv",
+      "title_zh": "Zhen Lei、Xiao Ren 加强 OpenAI 的纳维-斯托克斯爆破结果：外力可以是 Gevrey 类",
+      "summary_zh": "论文构造了三维不可压纳维-斯托克斯方程在紧支 Gevrey 类外力下的有限时间爆破解，初值为零、能量有限，力的各阶导数在奇点处都为零。作者称这加强了 OpenAI 的光滑外力结果，保留其两个思路，并把径向分段从 20 多段减到 6 段。",
+      "text_en": "This strengthens the result of OpenAI for smooth forcing. Retaining two ideas of OpenAI, we join an exact unforced core to an exact mixed exterior ...",
+      "url": "https://arxiv.org/abs/2612.23519",
+      "time": "2026-12-16",
+      "time_source": "接口（arXiv 公告日）",
+      "verify": "claimed",
+      "id": "604424c2ff13"
     },
     {
       "type": "stance",
@@ -53,6 +159,19 @@
       "id": "9f5a030d2bfb"
     },
     {
+      "type": "stance",
+      "person": "Scott Aaronson",
+      "platform": "博客评论",
+      "title_zh": "Aaronson：现在限制研究密码漏洞的做法不是办法，Anthropic 连解禁日期都没提",
+      "summary_zh": "Aaronson 在博客评论区回应读者：可以接受在补丁出来前、有时限地禁止研究特定漏洞，但现行“方案”不算方案；急需另一套机制，让学术密码学家能像 AI 时代之前那样发现并披露漏洞。他指出 Anthropic 不但没给限制设结束日期，连可能性都没提。",
+      "text_en": "I could get behind time-limited blocks on studying specific vulnerabilities until the world has had time to patch them. But it should be clear that the current \"solution\" is not one.",
+      "url": "https://scottaaronson.blog/?p=10494#comment-2046818",
+      "time": "2026-12-15T18:58:56Z",
+      "time_source": "接口",
+      "id": "158e1ecca1d6",
+      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
+    },
+    {
       "type": "proof",
       "person": "Thomas Hales, Lark Song",
       "url": "https://hexagonmath.org/2612.02432",
@@ -64,6 +183,19 @@
       "platform": "Hexagon",
       "time_source": "接口",
       "id": "9a16250b878b"
+    },
+    {
+      "type": "bio",
+      "person": "Dario Amodei",
+      "platform": "媒体采访",
+      "title_zh": "Jack Clark：Anthropic CEO Amodei 每天都参加生命科学团队的会议",
+      "summary_zh": "据 Quartz 转述彭博社，Anthropic 联合创始人 Jack Clark 在伦敦媒体圆桌上说，Amodei 每天参加生命科学团队的会议，“非常投入”于让模型更好地服务生物研究。Clark 说公司以前没强调 AI 的好处是个错误。报道提到目前还没有 AI 设计的药通过临床试验。",
+      "text_en": "\"We need to show up convincingly in the real world with signs of how this technology can benefit people more,\" Clark said.",
+      "url": "https://qz.com/anthropic-ceo-amodei-biology-life-sciences-meetings-121526",
+      "time": "2026-12-15T18:30:35Z",
+      "time_source": "页面",
+      "time_evidence": "article:published_time=2026-12-15T18:30:35.825Z",
+      "id": "5361015d87dc"
     },
     {
       "type": "proof",
@@ -78,6 +210,19 @@
       "summary_zh": "仓库称给出在 L[1/2] 时间内求椭圆曲线离散对数的算法，正确性和时间界已在 Lean 4 中证明，但常数未定；另一篇给出常数 √12 的版本，尚未完全形式化。前一天他还发布了二元域离散对数的确定性多项式时间算法。论文主要由 AI 生成，作者注明仍待独立审查。椭圆曲线密码的安全性正依赖这个问题很难。",
       "text_en": "These preprints await independent review. The elliptic curve and binary field papers are primarily AI-generated.",
       "id": "b3311c9a7dc5"
+    },
+    {
+      "type": "stance",
+      "person": "John Baez",
+      "platform": "Bluesky",
+      "title_zh": "Baez：Connes 等人盼着用 Weil 的思路证黎曼猜想，但 AI 的证明全都是在推广 Stepanov 的方法",
+      "summary_zh": "Baez 发长串回顾 Weil 猜想史：Grothendieck 为此建了大量理论，卡在标准猜想上，Deligne 用一个“技巧”完成证明，Grothendieck 始终没原谅他。他说包括 Connes 在内的一些人曾希望黎曼猜想靠推广 Weil 的思路解决，“但我看不是：所有 AI 证明推广的都是 Stepanov 后来的证明”。",
+      "text_en": "Some of us (like Connes) were hoping RH would be proved using a generalization of Weil's ideas, but I think not: all the AI proofs generalize Stepanov's later proof.",
+      "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4pyrq753k2d",
+      "time": "2026-12-15T17:42:41Z",
+      "time_source": "接口",
+      "id": "b5f6be8044c6",
+      "person_title": "加州大学河滨分校教授"
     },
     {
       "type": "proof",
@@ -119,6 +264,19 @@
       "id": "829e02d6f51a"
     },
     {
+      "type": "proof",
+      "person": "Alexander Dabrowski",
+      "platform": "MathOverflow",
+      "title_zh": "MathOverflow 老问题被 AI 协助的预印本否定：凸函数套连续鞅不一定是半鞅",
+      "summary_zh": "George Lowther 在 MathOverflow 回答称：f(x,t) 关于 x 凸、关于 t 递减、X 为连续鞅时，f(X_t,t) 是否一定是半鞅——答案是否定的。反例出自 Alexander Dabrowski 的预印本，由 GPT6 Astra 和 Claude Fable 5 协助完成，构造是在 x²/2−t 上叠加一列高频振荡项。Lowther 说这一直是预期的结果，但很难证明。",
+      "text_en": "This has now been proven to be false! ... The solution is contained in this preprint by Alexander Dabrowski with AI help (from GPT6 Astra and Claude Fable 5).",
+      "url": "https://mathoverflow.net/a/519728",
+      "time": "2026-12-15T14:49:08Z",
+      "time_source": "接口",
+      "verify": "claimed",
+      "id": "71d5c50f0c6f"
+    },
+    {
       "type": "stance",
       "person": "Scott Aaronson",
       "url": "https://scottaaronson.blog/?p=10494#comment-2046789",
@@ -130,6 +288,18 @@
       "time_source": "接口",
       "id": "2e237b4f55b0",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
+    },
+    {
+      "type": "stance",
+      "person": "Francis Brown",
+      "platform": "媒体采访",
+      "title_zh": "牛津 Francis Brown 谈 OpenAI 的 Catalan 常数无理性证明：像外星智能写的，但证明了我们的新方法真能用",
+      "summary_zh": "《科学美国人》报道 OpenAI 声称证明 Catalan 常数是无理数，数学家仍在核查。Brown 说证明读起来“像外星智能写的”，并批评它把整套方法当成自己的；但它用的正是他和少数人发展的“把无理性证明变成优化问题”的新技巧，他称这是“新篇章的开始”。温尼伯大学 Eskandari 说证明“几乎不可读”，想空出两周细读。",
+      "text_en": "\"My first reaction is that it's written by an alien intelligence.\" ... \"For me, this is a huge vindication of quite a new technique that some of us have developed.\"",
+      "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/",
+      "time": "2026-12-15T14:00:00Z",
+      "time_source": "接口",
+      "id": "f5308895ebfc"
     },
     {
       "type": "stance",
