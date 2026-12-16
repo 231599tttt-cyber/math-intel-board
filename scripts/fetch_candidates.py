@@ -117,7 +117,7 @@ def hexagon(u, since):  # 带上“署名方式”和“人类理解程度”，
     out, cur = [], ""
     for _ in range(6):
         d = js(u + "?limit=100" + (f"&cursor={up.quote(cur)}" if cur else ""))
-        out += [item(", ".join(x["name"] for x in w["authors"]), w["title"], w["abstract"], "https://hexagonmath.org/" + w["identifier"], w["publishedAt"].replace(" ", "T") + "Z",
+        out += [item(", ".join(x["name"] for x in w["authors"]), w["title"], w["abstract"], "https://hexagonmath.org/" + w["identifier"], w["publishedAt"].replace(" ", "T").rstrip("Z") + "Z",
                      subject=w["subject"], authorship=w["authorshipMode"], human_understanding=w["humanUnderstanding"]) for w in d["works"]]
         cur = d["page"].get("next_cursor")
         if not cur or parse(out[-1]["time"]).timestamp() < since: break
