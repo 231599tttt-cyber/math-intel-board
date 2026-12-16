@@ -1,12 +1,110 @@
 {
- "checked_at": "2026-12-16T04:16:04Z",
+ "checked_at": "2026-12-16T15:54:51Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-16T15:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "A tale of two clouds",
+   "url": "https://proofsandprompts.com/2026/12/16/a-tale-of-two-clouds/",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T14:55:43Z",
+   "platform": "媒体采访",
+   "source": "Quanta Magazine",
+   "author": "Robin George Andrews",
+   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+   "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T14:13:01Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "Condemn Alpöge and Anthropic’s anti-scientific behavior",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T12:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "There is no royal road",
+   "url": "https://proofsandprompts.com/2026/12/16/there-is-no-royal-road/",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T09:55:43Z",
+   "platform": "Bluesky",
+   "source": "Timothy Gowers",
+   "author": "Timothy Gowers",
+   "title": "AGMAI has made a statement concerning some of the recent releases of major mathematical results. \n\nagmai.org#transparency...",
+   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4rp5novzc24",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T09:07:28Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Queue: 22 merged, three escalated, two replays recorded",
+   "url": "https://github.com/teorth/optimizationproblems/commit/ae29142fee4c1d6ac01dfcafde242911108f2495",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T09:04:06Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Record two replays left sitting in their own threads",
+   "url": "https://github.com/teorth/optimizationproblems/commit/50db6d9ee7b357b62f4287ed2c16cd967367265f",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T09:02:52Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #938: 10c: upper bound 2.7776191* [NW2026-10c]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/e97facc954c39dca8ac4352f8f153bf62dcde5e4",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T09:02:50Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #937: 13b: upper bound <0.844085539018* [NW2026-13b]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/9751720267e3ebc75b5c5cf306e72c5a690080b7",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T09:02:49Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #936: 59a: lower bound 0.302825198405* [NW2026-59a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/e4891c9eafd4fdc070f837a4afc8c9a5f0e767be",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16T09:02:48Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #935: 55a: upper bound 3.0477660838335740* [NW2026-55a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/8cc18aca24a552e034eed7b1df8fa3e0fa69300f",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
   {
    "time": "2026-12-16",
    "platform": "Anonymath",
@@ -21,62 +119,44 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
+   "title": "Uniformly pinched collapse of S2 × S3",
+   "url": "https://anonymath.ai/papers/500RDXXDCC95",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "The Milnor conjecture with non-collapsed universal cover",
+   "url": "https://anonymath.ai/papers/8PRAKZMTKZAJ",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "AMENABLE TRACES ON FINITE VON NEUMANN ALGEBRAS",
+   "url": "https://anonymath.ai/papers/GGQS0083MRC6",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Multiplication algorithms in Arithmetic Tensor Geometry",
+   "url": "https://anonymath.ai/papers/XYQS4XKF920S",
+   "first_seen": "2026-12-16T15:54:51Z"
+  },
+  {
+   "time": "2026-12-16",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
    "title": "LOCALIZED CONTROL OF NAVIER–STOKES FLOWS ON T2 AND T3 WITH A SINGLE PROFILE",
    "url": "https://anonymath.ai/papers/ZB7MB3PXVYBZ",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15T23:02:43Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Queue: 48 merged, four closed, and a 27-replay pattern to weigh",
-   "url": "https://github.com/teorth/optimizationproblems/commit/a04018c990145d84c5f951353e6948b69dbe2a76",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15T23:00:11Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #869: 49a: lower bound >1.57073277*, on top of the consolidation",
-   "url": "https://github.com/teorth/optimizationproblems/commit/ee59b246aa7851556fc444a9e355eeaddd1b2d72",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15T22:59:42Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #866: 49a: consolidated lower bound >1.570659483828804*, three contributions",
-   "url": "https://github.com/teorth/optimizationproblems/commit/68fcde8302ec838010c4a0e8a22e0cda838f6245",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15T22:59:12Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #880: 101a: uniform cutoff 1,900*, consolidating #868",
-   "url": "https://github.com/teorth/optimizationproblems/commit/3ed0ddff9c544b4827fe2535b39d0a40bb7265d8",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15T22:58:12Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #865: 4c: consolidated upper bound 2.505332492*, three contributions",
-   "url": "https://github.com/teorth/optimizationproblems/commit/53c95355d89760c5e51fb0471f48b6f50e3a6c82",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15T22:55:31Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #898: 59a: lower bound 7471/24671 = 0.302825179360* and a replay of [Feng2026g]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/6a002053f044c04069f55eb4f9d0d9d91bff3951",
    "first_seen": "2026-12-16T04:16:04Z"
   },
   {
@@ -125,42 +205,6 @@
    "first_seen": "2026-12-15T08:15:24Z"
   },
   {
-   "time": "2026-12-15",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Ten textbook proofs in the language of arithmetic tensor geometry",
-   "url": "https://anonymath.ai/papers/4MS48EJCKSAK",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Cyclic unimodular lattices with linear minimum growth",
-   "url": "https://anonymath.ai/papers/6RCG5YZG0XME",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Learning Gaussian Multi-Index Polynomials by Joint Gradient Descent",
-   "url": "https://anonymath.ai/papers/CDY1TPWE1KSE",
-   "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "A two-point rank-budget interpretation of Holevo’s bound in Arithmetic Tensor Geometry, with an exact wire-restriction case",
-   "url": "https://anonymath.ai/papers/DGBW9MXZ83TP",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
    "time": "2026-12-14T18:27:22Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
@@ -185,15 +229,6 @@
    "author": "Claire L. Evans",
    "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-14T12:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "Why and how to decouple mathematical careers from research evaluation?",
-   "url": "https://proofsandprompts.com/2026/12/14/why-and-how-to-decouple-mathematical-careers-from-research-evaluation/",
    "first_seen": "2026-12-15T08:16:09Z"
   },
   {
@@ -231,87 +266,6 @@
    "title": "fix(scripts): print verdicts on legacy Windows consoles",
    "url": "https://github.com/teorth/erdosproblems/commit/dddfab8830d73fbf53653a91f966381a2c0a9ff8",
    "first_seen": "2026-12-15T08:18:21Z"
-  },
-  {
-   "time": "2026-12-13T15:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "You are an adult, and I cannot keep holding your hand",
-   "url": "https://proofsandprompts.com/2026/12/13/you-are-an-adult-and-i-cannot-keep-holding-your-hand/",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13T12:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "What Can We Take from a Long AI Proof?",
-   "url": "https://proofsandprompts.com/2026/12/13/what-can-we-take-from-a-long-ai-proof/",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13T07:58:24Z",
-   "platform": "博客",
-   "source": "加藤文元（note）",
-   "author": "",
-   "title": "OpenAIによる\"abc予想の証明\"の検証は現在どこまで進んでいるか",
-   "url": "https://note.com/katobungen/n/nece0bd45bee5",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Toffoli–Margolus conjecture: is every reversible cellular automaton locally reversible in dimension three?",
-   "url": "https://vibemathed.com/problem/toffoli-margolus-conjecture-is-every-reversible-cellular-automaton-locally-rever",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Qudit codes Q(p,2) of Kulhandjian and Hanzo: the upper bound d_min ≤ p+1 of their Conjecture 25",
-   "url": "https://vibemathed.com/problem/qudit-codes-q-p-2-of-kulhandjian-and-hanzo-the-upper-bound-d-min-p-1-printed-as-",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Scholz conjecture on addition chains: is (2^n-1)≤ n-1+(n) for every n?",
-   "url": "https://vibemathed.com/problem/scholz-conjecture-on-addition-chains-is-ell-2-n-1-le-n-1-ell-n-for-every-n",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Grünbaum–Nash-Williams conjecture: every 4-connected toroidal graph is Hamiltonian",
-   "url": "https://vibemathed.com/problem/grunbaum-nash-williams-conjecture-every-4-connected-toroidal-graph-is-hamiltonia",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "The Skolem problem for integer linear recurrences of arbitrary order",
-   "url": "https://vibemathed.com/problem/the-skolem-problem-decidability-for-linear-recurrences-of-arbitrary-order",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Graham's pebbling conjecture: is π(G H)≤π(G)π(H) for all connected graphs?",
-   "url": "https://vibemathed.com/problem/graham-s-pebbling-conjecture-is-pi-g-square-h-le-pi-g-pi-h-for-all-connected-gra",
-   "first_seen": "2026-12-15T08:16:09Z"
   }
  ]
 }
