@@ -1,11 +1,93 @@
 {
- "checked_at": "2026-12-16T15:54:51Z",
+ "checked_at": "2026-12-16T23:00:00Z",
  "hours": 72,
  "sources": 24,
  "errors": [
+  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-16T22:31:20Z",
+   "platform": "YouTube",
+   "source": "Quanta Magazine",
+   "author": "Quanta Magazine",
+   "title": "2026’s Biggest Breakthroughs in Biology and Neuroscience",
+   "url": "https://www.youtube.com/watch?v=LOCBfZJY0f8",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16T22:28:01Z",
+   "platform": "Bluesky",
+   "source": "Timothy Gowers",
+   "author": "Timothy Gowers",
+   "title": "FWIW the number of people in AGMAI making any money at all from those companies was zero.",
+   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4sz6uapts2q",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16T22:05:15Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Queue: 30 merged, two clusters asked, five escalated",
+   "url": "https://github.com/teorth/optimizationproblems/commit/462a3d9c3927f0ab8eab56aeba0ebb5179594fc6",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16T22:04:04Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "triage: hold a marker change or a write outside content",
+   "url": "https://github.com/teorth/optimizationproblems/commit/90b4b2cf97218e24d6eac5f79246823119fca815",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16T21:59:13Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Resolve the 10a conflict I committed in #960",
+   "url": "https://github.com/teorth/optimizationproblems/commit/6fa06686130a267c89ef91c7e52b983311dfa73a",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16T21:58:50Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #960: 10a: fixed-column (five columns) variant note",
+   "url": "https://github.com/teorth/optimizationproblems/commit/74949df782ffa3bcf63e28db2964a052736e0c14",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16T21:57:44Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #953: 57a: upper bound 0.4718564447*, cell composed with #947",
+   "url": "https://github.com/teorth/optimizationproblems/commit/4310642c86c5b6f92e9bfde4dac9120a214538bf",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16T21:57:14Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #947: 57a: lower bound 0.452015* for Bloch's constant",
+   "url": "https://github.com/teorth/optimizationproblems/commit/cc0e5b28efeed7d5866807d3a141f07b85fba591",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16T19:29:26Z",
+   "platform": "Bluesky",
+   "source": "Timothy Gowers",
+   "author": "Timothy Gowers",
+   "title": "I don't like them either and I'm pretty sure everyone on AGMAI shares that view.",
+   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4sp7jnvuc2d",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
   {
    "time": "2026-12-16T15:00:00Z",
    "platform": "Proofs and Prompts",
@@ -52,60 +134,6 @@
    "first_seen": "2026-12-16T15:54:51Z"
   },
   {
-   "time": "2026-12-16T09:07:28Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Queue: 22 merged, three escalated, two replays recorded",
-   "url": "https://github.com/teorth/optimizationproblems/commit/ae29142fee4c1d6ac01dfcafde242911108f2495",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16T09:04:06Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Record two replays left sitting in their own threads",
-   "url": "https://github.com/teorth/optimizationproblems/commit/50db6d9ee7b357b62f4287ed2c16cd967367265f",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16T09:02:52Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #938: 10c: upper bound 2.7776191* [NW2026-10c]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/e97facc954c39dca8ac4352f8f153bf62dcde5e4",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16T09:02:50Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #937: 13b: upper bound <0.844085539018* [NW2026-13b]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/9751720267e3ebc75b5c5cf306e72c5a690080b7",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16T09:02:49Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #936: 59a: lower bound 0.302825198405* [NW2026-59a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/e4891c9eafd4fdc070f837a4afc8c9a5f0e767be",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16T09:02:48Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #935: 55a: upper bound 3.0477660838335740* [NW2026-55a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/8cc18aca24a552e034eed7b1df8fa3e0fa69300f",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
    "time": "2026-12-16",
    "platform": "Anonymath",
    "source": "最新论文",
@@ -128,6 +156,24 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
+   "title": "Geometric Langlands with Iwahori level and tame ramification",
+   "url": "https://anonymath.ai/papers/6ZR52JV9MGBJ",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "VIRTUAL ABELIANITY OF FUNDAMENTAL GROUPS AND EUCLIDEAN VOLUME GROWTH OF THE UNIVERSAL COVER",
+   "url": "https://anonymath.ai/papers/8CC2XEKJYY6M",
+   "first_seen": "2026-12-16T23:00:00Z"
+  },
+  {
+   "time": "2026-12-16",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
    "title": "The Milnor conjecture with non-collapsed universal cover",
    "url": "https://anonymath.ai/papers/8PRAKZMTKZAJ",
    "first_seen": "2026-12-16T15:54:51Z"
@@ -137,27 +183,9 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "AMENABLE TRACES ON FINITE VON NEUMANN ALGEBRAS",
-   "url": "https://anonymath.ai/papers/GGQS0083MRC6",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Multiplication algorithms in Arithmetic Tensor Geometry",
-   "url": "https://anonymath.ai/papers/XYQS4XKF920S",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "LOCALIZED CONTROL OF NAVIER–STOKES FLOWS ON T2 AND T3 WITH A SINGLE PROFILE",
-   "url": "https://anonymath.ai/papers/ZB7MB3PXVYBZ",
-   "first_seen": "2026-12-16T04:16:04Z"
+   "title": "Height and relational complexity of the Monster on its 2B involutions",
+   "url": "https://anonymath.ai/papers/9RTBDQDXGCK2",
+   "first_seen": "2026-12-16T23:00:00Z"
   },
   {
    "time": "2026-12-15T18:07:52Z",
@@ -248,24 +276,6 @@
    "title": "triage: accept Palomar entries whose record names the declaration",
    "url": "https://github.com/teorth/erdosproblems/commit/44cb5b070a717a893b825e8b673b5ee2945a2eea",
    "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13T22:07:23Z",
-   "platform": "博客",
-   "source": "Terence Tao（陶哲轩）",
-   "author": "Terence Tao",
-   "title": "More posts, repositories, interviews",
-   "url": "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-13T17:21:15Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Twoworldss",
-   "title": "fix(scripts): print verdicts on legacy Windows consoles",
-   "url": "https://github.com/teorth/erdosproblems/commit/dddfab8830d73fbf53653a91f966381a2c0a9ff8",
-   "first_seen": "2026-12-15T08:18:21Z"
   }
  ]
 }
