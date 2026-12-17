@@ -1,9 +1,8 @@
 {
- "checked_at": "2026-12-16T23:00:00Z",
+ "checked_at": "2026-12-17T03:10:50Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
