@@ -1,11 +1,29 @@
 {
- "checked_at": "2026-12-17T17:10:59Z",
+ "checked_at": "2026-12-17T21:58:05Z",
  "hours": 72,
  "sources": 24,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-17T19:56:41Z",
+   "platform": "YouTube",
+   "source": "Quanta Magazine",
+   "author": "Quanta Magazine",
+   "title": "2026's Biggest Breakthroughs in Physics",
+   "url": "https://www.youtube.com/watch?v=qM_x2I6Bxm8",
+   "first_seen": "2026-12-17T21:58:05Z"
+  },
+  {
+   "time": "2026-12-17T17:18:43Z",
+   "platform": "Bluesky",
+   "source": "Timothy Gowers",
+   "author": "Timothy Gowers",
+   "title": "OpenAI initially approached some of us, but we were not prepared to be an OpenAI group. Instead, we insisted on our independence, chose addi",
+   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4uyepmuv22u",
+   "first_seen": "2026-12-17T21:58:05Z"
+  },
   {
    "time": "2026-12-17T17:02:30Z",
    "platform": "GitHub",
@@ -257,15 +275,6 @@
    "title": "maintenance: park #739, #741 and #742 until formal-conjectures or Palomar covers them",
    "url": "https://github.com/teorth/erdosproblems/commit/3dc35d1b915b8c0228076f2d3c963b1980be242d",
    "first_seen": "2026-12-15T08:15:24Z"
-  },
-  {
-   "time": "2026-12-14T18:27:22Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Karnati Praveen",
-   "title": "Problem 433: link A047838 and A183859 (rows k = 3, 4 of g(k,n))",
-   "url": "https://github.com/teorth/erdosproblems/commit/17725f1107450f225e955f05b20b1b62f2586e27",
-   "first_seen": "2026-12-15T08:16:09Z"
   }
  ]
 }
