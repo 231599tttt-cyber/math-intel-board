@@ -1,11 +1,101 @@
 {
- "checked_at": "2026-12-17T03:10:50Z",
+ "checked_at": "2026-12-17T10:53:42Z",
  "hours": 72,
  "sources": 24,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-17T09:11:33Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Queue: the 17 Dec pass, and a cited-but-undefined reference key",
+   "url": "https://github.com/teorth/optimizationproblems/commit/ee10951baedb2da9f85d15f61d7bbe2d5c6072c8",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17T09:07:15Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Record @lluiseriksson's replay of 45a [S2026d]; marker kept",
+   "url": "https://github.com/teorth/optimizationproblems/commit/65a40055c68f3f787a0b76f15b359a0fec4f4ae6",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17T09:06:19Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Record three replays by @Jxstrr0 on 84a, 42a and 3c; markers kept",
+   "url": "https://github.com/teorth/optimizationproblems/commit/ff4e353f8dd69e8f4d7d1c30da5eab30327301aa",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17T09:02:36Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1021: 91a lower bound 0.2750379154435* [Tir2026-91a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/e6cbdb9034b52774f4c79b1dab990a5b2ba7a340",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17T09:02:34Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1020: 94a upper bound 1.5691906494* [Tir2026-94a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/846ff259304e29aeaff2b2351273adb2f9dc243c",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17T09:02:32Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1019: 42a lower bound 0.5037* [Tir2026-42a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/c6c2fd08543efe7a38968dca2af91772da5dae65",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "FINITENESS OF PLANAR CENTRAL CONFIGURATIONS FOR GENERIC MASSES",
+   "url": "https://anonymath.ai/papers/7FYCTTJ67ZC4",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "EXCEPTIONAL EXPONENTS FOR CENTRAL CONFIGURATIONS",
+   "url": "https://anonymath.ai/papers/FWG6S4KRC48P",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Reconstructing a Graph from Degrees and Common-Neighbor Counts",
+   "url": "https://anonymath.ai/papers/VEVWG0Q1S2R0",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
+  {
+   "time": "2026-12-17",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Improved Bounds for Biclique Sphericity in the ℓ1 Metric",
+   "url": "https://anonymath.ai/papers/WXVRR69Z5H2B",
+   "first_seen": "2026-12-17T10:53:42Z"
+  },
   {
    "time": "2026-12-16T22:31:20Z",
    "platform": "YouTube",
@@ -22,60 +112,6 @@
    "author": "Timothy Gowers",
    "title": "FWIW the number of people in AGMAI making any money at all from those companies was zero.",
    "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4sz6uapts2q",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T22:05:15Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Queue: 30 merged, two clusters asked, five escalated",
-   "url": "https://github.com/teorth/optimizationproblems/commit/462a3d9c3927f0ab8eab56aeba0ebb5179594fc6",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T22:04:04Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "triage: hold a marker change or a write outside content",
-   "url": "https://github.com/teorth/optimizationproblems/commit/90b4b2cf97218e24d6eac5f79246823119fca815",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T21:59:13Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Resolve the 10a conflict I committed in #960",
-   "url": "https://github.com/teorth/optimizationproblems/commit/6fa06686130a267c89ef91c7e52b983311dfa73a",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T21:58:50Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #960: 10a: fixed-column (five columns) variant note",
-   "url": "https://github.com/teorth/optimizationproblems/commit/74949df782ffa3bcf63e28db2964a052736e0c14",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T21:57:44Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #953: 57a: upper bound 0.4718564447*, cell composed with #947",
-   "url": "https://github.com/teorth/optimizationproblems/commit/4310642c86c5b6f92e9bfde4dac9120a214538bf",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T21:57:14Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #947: 57a: lower bound 0.452015* for Bloch's constant",
-   "url": "https://github.com/teorth/optimizationproblems/commit/cc0e5b28efeed7d5866807d3a141f07b85fba591",
    "first_seen": "2026-12-16T23:00:00Z"
   },
   {
@@ -151,42 +187,6 @@
    "first_seen": "2026-12-16T15:54:51Z"
   },
   {
-   "time": "2026-12-16",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Geometric Langlands with Iwahori level and tame ramification",
-   "url": "https://anonymath.ai/papers/6ZR52JV9MGBJ",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "VIRTUAL ABELIANITY OF FUNDAMENTAL GROUPS AND EUCLIDEAN VOLUME GROWTH OF THE UNIVERSAL COVER",
-   "url": "https://anonymath.ai/papers/8CC2XEKJYY6M",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "The Milnor conjecture with non-collapsed universal cover",
-   "url": "https://anonymath.ai/papers/8PRAKZMTKZAJ",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Height and relational complexity of the Monster on its 2B involutions",
-   "url": "https://anonymath.ai/papers/9RTBDQDXGCK2",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
    "time": "2026-12-15T18:07:52Z",
    "platform": "博客",
    "source": "Terence Tao（陶哲轩）",
@@ -256,24 +256,6 @@
    "author": "Claire L. Evans",
    "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-14T08:07:17Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Twoworldss",
-   "title": "fix(scripts): guard validate.py directly as well",
-   "url": "https://github.com/teorth/erdosproblems/commit/a36f634ed71a257e2d44ff71eaf80ee7facbcda5",
-   "first_seen": "2026-12-15T08:16:09Z"
-  },
-  {
-   "time": "2026-12-14T03:58:57Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Terence Tao",
-   "title": "triage: accept Palomar entries whose record names the declaration",
-   "url": "https://github.com/teorth/erdosproblems/commit/44cb5b070a717a893b825e8b673b5ee2945a2eea",
    "first_seen": "2026-12-15T08:16:09Z"
   }
  ]
