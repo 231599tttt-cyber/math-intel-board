@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T21:58:05Z",
+ "checked_at": "2026-12-18T01:24:40Z",
  "hours": 72,
  "sources": 24,
  "errors": [
@@ -128,6 +128,15 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
+   "title": "The uniform Tur´an density of the tetrahedron is 1/2",
+   "url": "https://anonymath.ai/papers/MRF2RMGSH7F9",
+   "first_seen": "2026-12-18T01:24:40Z"
+  },
+  {
+   "time": "2026-12-17",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
    "title": "Reconstructing a Graph from Degrees and Common-Neighbor Counts",
    "url": "https://anonymath.ai/papers/VEVWG0Q1S2R0",
    "first_seen": "2026-12-17T10:53:42Z"
@@ -221,15 +230,6 @@
    "title": "AGMAI has made a statement concerning some of the recent releases of major mathematical results. \n\nagmai.org#transparency...",
    "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4rp5novzc24",
    "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Settling the Mixing Time of the Random-Cluster Model",
-   "url": "https://anonymath.ai/papers/1DVH2DHF84XN",
-   "first_seen": "2026-12-16T04:16:04Z"
   },
   {
    "time": "2026-12-15T18:07:52Z",
