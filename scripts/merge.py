@@ -67,11 +67,6 @@ def render(feed):
             out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>")
             if i.get("then"): t = i["then"]; out.append(f"<p>当年说过（{h(t['date'])}）：{h(t['quote_zh'])}<br>{h(t['quote_en'])}<br>{a(t['url'], '当年出处')}</p>")
             out.append(f"<blockquote>{h(i['text_en'])}</blockquote><p>原文：{a(i['url'], i['url'])}</p></article>")
-    wf = ROOT / "data/watch.json"
-    if wf.exists():
-        w = json.loads(wf.read_text(encoding="utf-8")); W = w.get("items", [])[:30]
-        out.insert(0, f"<h2>刚刚更新：自动巡查（{len(W)} 条，未经人工核实）</h2><p>每小时自动检查重点来源，上次巡查：{tm(w['checked_at'])}。下面是原始提醒，正式内容以后面各栏为准。</p>"
-                   + ("<ul>" + "".join(f"<li>{h(tm(x['time']))}｜{h(x['platform'])}/{h(x['source'])}｜{a(x['url'], x['title'])}</li>" for x in W) + "</ul>" if W else "<p>暂无新动态。</p>"))
     up = f"抓取时间：{tm(feed['updated_at'])}。" if feed["updated_at"] else "还没有抓取过。"
     return ('<!DOCTYPE html>\n<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>数学情报：文字版</title>'
             '<style>body{max-width:720px;margin:24px auto;padding:0 16px;font:16px/1.7 system-ui,sans-serif;overflow-wrap:anywhere}article{border-top:1px solid #ccc}blockquote{margin:0;color:#555}</style></head><body>\n'
