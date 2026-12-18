@@ -60,7 +60,17 @@ article p{margin:0}
 .empty b{display:block;font-size:19px;margin-bottom:6px}
 .empty p{color:var(--mut);margin:0 auto 18px;max-width:34em}
 .btn{background:var(--ac);color:var(--on);border-radius:8px;padding:8px 18px;font-size:15px}
-@media(max-width:700px){.foot{color:var(--mut);font-size:13px;margin-top:14px;display:flex;gap:12px}
+.watch{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:24px;padding:0 20px}
+.watch summary{cursor:pointer;padding:14px 0;font-weight:600;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.watch summary small{font-weight:400;color:var(--mut);font-size:13px}
+.watch ol{list-style:none;margin:0 0 8px;padding:0}
+.watch li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.watch time{color:var(--mut);font-variant-numeric:tabular-nums}
+.watch .src{display:block;color:var(--mut);font-size:12px}
+.watch .new{font-size:11px;border-radius:4px;padding:0 5px;margin-right:6px;background:var(--gold);color:#5a4300}
+.watch p{color:var(--mut);font-size:13px;margin:0 0 12px}
+@media(max-width:700px){.watch li{grid-template-columns:1fr;gap:2px}}
+.foot{color:var(--mut);font-size:13px;margin-top:14px;display:flex;gap:12px}
 .foot button{color:var(--ac);text-decoration:underline;text-underline-offset:3px;padding:0}
 .src{border-top:1px solid var(--line)}.src:first-child{border:0}
 .src summary{cursor:pointer;padding:13px 22px;display:flex;gap:10px;align-items:baseline;list-style:none}
@@ -108,6 +118,7 @@ h3.gh{font-size:17px;margin:0;padding:18px 22px 6px;display:flex;gap:10px;align-
   <div class="grp"><p class="lab">人物</p><div class="opts" id="person"></div></div></div>
  </aside>
  <main>
+  <details class="watch" id="watch" open hidden></details>
   <div class="bar"><h2 id="title"></h2><div class="seg" id="hours" role="group" aria-label="时间"></div></div>
   <div class="feed" id="list"></div>
   <div class="foot" id="foot"></div>
@@ -198,11 +209,20 @@ function render(){
  $('list').replaceChildren(...(L.length?L.map(card):[!items.length?empty('还没有抓取内容',`已经接好 ${sources.length} 个来源。抓取之后，最近 24 小时的内容会按时间排在这里。`,btn('btn','看看有哪些来源',()=>go('source'))):empty('这个范围里没有内容','换个平台、人物，或者把时间放宽。',btn('btn','清除筛选',()=>{S.platform=S.person='';S.hours=0;render()}))]));
  const f=$('foot');f.replaceChildren();if(L.length)f.append(el('span','','时间是原文发布时间，已换算成你所在的时区。'));if(hidden.size)f.append(el('span','',`已隐藏 ${hidden.size} 条`),btn('','恢复',()=>{hidden.clear();save();render()}));
 }
+function watch(w){
+ const d=$('watch'),L=(w.items||[]).slice(0,40),now=Date.now();if(!w.checked_at)return;
+ const sm=el('summary');sm.append('刚刚更新',el('small','',`自动巡查 ${w.sources} 个重点来源，每小时一次；上次 ${fmt(w.checked_at)}。未经人工核实`));
+ const ol=el('ol');for(const x of L){const li=el('li'),t=el('time','',/^\d{4}-\d\d-\d\d$/.test(x.time)?x.time.slice(5).replace('-','月')+'日':fmt(x.time)),b=el('div');
+  if(now-new Date(x.first_seen)<3*3600e3)b.append(el('span','new','新'));
+  b.append(link(x.url,x.title),el('span','src',`${x.platform}｜${x.source}${x.author?'｜'+x.author:''}`));li.append(t,b);ol.append(li)}
+ d.replaceChildren(sm,L.length?ol:el('p','','最近 72 小时没有新动态。'));if(w.errors&&w.errors.length)d.append(el('p','',`这次有 ${w.errors.length} 个来源没连上，下个小时会重试。`));d.hidden=false
+}
 const load=f=>fetch(`data/${f}.json?t=${Date.now()}`,{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
 Promise.all([load('feed'),load('sources').catch(()=>[]),load('source_status').catch(()=>({sources:{}})),load('people').catch(()=>[])]).then(([d,s,t,m])=>{roster=m;
  items=d.items.sort((a,b)=>new Date(b.time)-new Date(a.time));sources=s;status=t;
  $('upd').textContent=d.updated_at?`${fmt(d.updated_at)} 抓取`:'还没抓取过';render()
 }).catch(()=>{$('upd').textContent='';$('list').replaceChildren(empty('数据没有载入','请刷新页面重试。'))});
+load('watch').then(watch).catch(()=>{});
 </script>
 </body>
 </html>
