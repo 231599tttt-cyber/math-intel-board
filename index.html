@@ -118,7 +118,7 @@ h3.gh{font-size:17px;margin:0;padding:18px 22px 6px;display:flex;gap:10px;align-
   <div class="grp"><p class="lab">人物</p><div class="opts" id="person"></div></div></div>
  </aside>
  <main>
-  <details class="watch" id="watch" open hidden></details>
+  <details class="watch" id="watch" hidden></details>
   <div class="bar"><h2 id="title"></h2><div class="seg" id="hours" role="group" aria-label="时间"></div></div>
   <div class="feed" id="list"></div>
   <div class="foot" id="foot"></div>
@@ -211,7 +211,7 @@ function render(){
 }
 function watch(w){
  const d=$('watch'),L=(w.items||[]).slice(0,40),now=Date.now();if(!w.checked_at)return;
- const sm=el('summary');sm.append('刚刚更新',el('small','',`自动巡查 ${w.sources} 个重点来源，每小时一次；上次 ${fmt(w.checked_at)}。未经人工核实`));
+ const sm=el('summary');sm.append(`刚刚更新（${L.length} 条，点开查看）`,el('small','',`自动巡查 ${w.sources} 个重点来源，每小时一次；上次 ${fmt(w.checked_at)}。未经人工核实`));
  const ol=el('ol');for(const x of L){const li=el('li'),t=el('time','',/^\d{4}-\d\d-\d\d$/.test(x.time)?x.time.slice(5).replace('-','月')+'日':fmt(x.time)),b=el('div');
   if(now-new Date(x.first_seen)<3*3600e3)b.append(el('span','new','新'));
   b.append(link(x.url,x.title),el('span','src',`${x.platform}｜${x.source}${x.author?'｜'+x.author:''}`));li.append(t,b);ol.append(li)}
