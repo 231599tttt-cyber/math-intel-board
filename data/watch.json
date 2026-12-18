@@ -1,11 +1,36 @@
 {
- "checked_at": "2026-12-18T01:24:40Z",
+ "checked_at": "2026-12-18T08:02:00Z",
  "hours": 72,
  "sources": 24,
- "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "items": [
+  {
+   "time": "2026-12-18",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Deterministic Worst-Case Bounds for Online Boolean Matrix–Vector Multiplication",
+   "url": "https://anonymath.ai/papers/108EVE0QSR3K",
+   "first_seen": "2026-12-18T08:02:00Z"
+  },
+  {
+   "time": "2026-12-18",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "THE LEVI PROBLEM IN SEPARABLE BANACH SPACES",
+   "url": "https://anonymath.ai/papers/5Y0VAYPT5VGN",
+   "first_seen": "2026-12-18T08:02:00Z"
+  },
+  {
+   "time": "2026-12-18",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Reidemeister torsion and positive pinching in dimension five",
+   "url": "https://anonymath.ai/papers/JXWKZ6XT0P9S",
+   "first_seen": "2026-12-18T08:02:00Z"
+  },
   {
    "time": "2026-12-17T19:56:41Z",
    "platform": "YouTube",
@@ -124,33 +149,6 @@
    "first_seen": "2026-12-17T17:10:59Z"
   },
   {
-   "time": "2026-12-17",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "The uniform Tur´an density of the tetrahedron is 1/2",
-   "url": "https://anonymath.ai/papers/MRF2RMGSH7F9",
-   "first_seen": "2026-12-18T01:24:40Z"
-  },
-  {
-   "time": "2026-12-17",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Reconstructing a Graph from Degrees and Common-Neighbor Counts",
-   "url": "https://anonymath.ai/papers/VEVWG0Q1S2R0",
-   "first_seen": "2026-12-17T10:53:42Z"
-  },
-  {
-   "time": "2026-12-17",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Improved Bounds for Biclique Sphericity in the ℓ1 Metric",
-   "url": "https://anonymath.ai/papers/WXVRR69Z5H2B",
-   "first_seen": "2026-12-17T10:53:42Z"
-  },
-  {
    "time": "2026-12-16T22:31:20Z",
    "platform": "YouTube",
    "source": "Quanta Magazine",
@@ -257,24 +255,6 @@
    "title": "Introducing MathHelm: A Place to discuss AI-generated papers",
    "url": "https://proofsandprompts.com/2026/12/15/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/",
    "first_seen": "2026-12-16T04:16:04Z"
-  },
-  {
-   "time": "2026-12-15T07:37:17Z",
-   "platform": "GitHub",
-   "source": "OpenAI 数学证明",
-   "author": "Dan Roberts",
-   "title": "Add December 14 mathematics manuscripts and Lean formalizations",
-   "url": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
-   "first_seen": "2026-12-15T08:15:24Z"
-  },
-  {
-   "time": "2026-12-15T06:47:13Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Terence Tao",
-   "title": "maintenance: park #739, #741 and #742 until formal-conjectures or Palomar covers them",
-   "url": "https://github.com/teorth/erdosproblems/commit/3dc35d1b915b8c0228076f2d3c963b1980be242d",
-   "first_seen": "2026-12-15T08:15:24Z"
   }
  ]
 }
