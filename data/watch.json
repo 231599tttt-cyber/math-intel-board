@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T19:43:37Z",
+ "checked_at": "2026-12-19T22:56:01Z",
  "hours": 72,
  "sources": 24,
  "errors": [
@@ -293,24 +293,6 @@
    "title": "Exceptional Exponents for Central Configurations",
    "url": "https://anonymath.ai/papers/FWG6S4KRC48P",
    "first_seen": "2026-12-17T10:53:42Z"
-  },
-  {
-   "time": "2026-12-16T22:31:20Z",
-   "platform": "YouTube",
-   "source": "Quanta Magazine",
-   "author": "Quanta Magazine",
-   "title": "2026’s Biggest Breakthroughs in Biology and Neuroscience",
-   "url": "https://www.youtube.com/watch?v=LOCBfZJY0f8",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T22:28:01Z",
-   "platform": "Bluesky",
-   "source": "Timothy Gowers",
-   "author": "Timothy Gowers",
-   "title": "FWIW the number of people in AGMAI making any money at all from those companies was zero.",
-   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4sz6uapts2q",
-   "first_seen": "2026-12-16T23:00:00Z"
   }
  ]
 }
