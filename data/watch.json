@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T15:48:08Z",
+ "checked_at": "2026-12-19T19:43:37Z",
  "hours": 72,
  "sources": 24,
  "errors": [
@@ -7,58 +7,67 @@
  ],
  "items": [
   {
-   "time": "2026-12-19T15:38:32Z",
+   "time": "2026-12-19T18:36:20Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Terence Tao",
-   "title": "MAINTENANCE: a stale clone invents a false queue, and seven other findings",
-   "url": "https://github.com/teorth/optimizationproblems/commit/63d6caff92f574b2eac1e8b1fae4a50bf52d389a",
-   "first_seen": "2026-12-19T15:48:08Z"
+   "title": "triage: ASKED reads the 19 Dec consolidation-request wording",
+   "url": "https://github.com/teorth/optimizationproblems/commit/4d32733ba08a705586ffdb36f1e308fc08c9a052",
+   "first_seen": "2026-12-19T19:43:37Z"
   },
   {
-   "time": "2026-12-19T15:32:56Z",
+   "time": "2026-12-19T18:20:51Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Terence Tao",
-   "title": "Merge #1248: 89d lower bound 7.7755207e-9* [Gup2026-89d], consolidating #1191",
-   "url": "https://github.com/teorth/optimizationproblems/commit/a3fb4e4327ede8aebab62f2cd7f63ad46f2a8354",
-   "first_seen": "2026-12-19T15:48:08Z"
+   "title": "Record the confirmation: non-substantive Palomar review comments do not block a marker clear",
+   "url": "https://github.com/teorth/optimizationproblems/commit/26947e54aaf72ee610bbe0a83fb9e5aee9a8a4fc",
+   "first_seen": "2026-12-19T19:43:37Z"
   },
   {
-   "time": "2026-12-19T15:31:30Z",
+   "time": "2026-12-19T18:15:12Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Terence Tao",
-   "title": "Merge #1178: 103a lower bounds 2/1149* and 17/1494*, consolidating #1189",
-   "url": "https://github.com/teorth/optimizationproblems/commit/de9c0ea2f42d21c9ada9247ca787f8b6cf019e43",
-   "first_seen": "2026-12-19T15:48:08Z"
+   "title": "Merge #1298: 100a upper bound 0.546519445 verified (PALOMAR-2026-12-19-000150 v1) [Du2026-100a-v2]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/d4955db4bd3ea8cc7173104053de9ddcf9130466",
+   "first_seen": "2026-12-19T19:43:37Z"
   },
   {
-   "time": "2026-12-19T15:31:29Z",
+   "time": "2026-12-19T18:14:54Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Terence Tao",
-   "title": "Merge #1249: 98a lower bound 1.568320049862615* [Pre2026h], consolidating #1247",
-   "url": "https://github.com/teorth/optimizationproblems/commit/b2bde4e18a6d75394ca59c0582d6f2822057f4ee",
-   "first_seen": "2026-12-19T15:48:08Z"
+   "title": "Merge #1300: 13b upper bound 0.84408135 verified, marker cleared [Du2026-13b-v2]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/f7584b250bc3bd96efdaf3f1039d2d5389b06377",
+   "first_seen": "2026-12-19T19:43:37Z"
   },
   {
-   "time": "2026-12-19T15:29:42Z",
+   "time": "2026-12-19T18:14:39Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Terence Tao",
-   "title": "53a: keep the superseded 141/44 row, and split [Ye2026-53a] by version",
-   "url": "https://github.com/teorth/optimizationproblems/commit/e1e665fa004a96c34424ea31572e44e8627ba7ef",
-   "first_seen": "2026-12-19T15:48:08Z"
+   "title": "Merge #1299: 10c [Smi2026-10c-liminf] registered with Palomar, marker cleared",
+   "url": "https://github.com/teorth/optimizationproblems/commit/0022d8f798c0d3c45bb77e719be0edfe036d3cda",
+   "first_seen": "2026-12-19T19:43:37Z"
   },
   {
-   "time": "2026-12-19T15:28:36Z",
+   "time": "2026-12-19T18:03:12Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Terence Tao",
-   "title": "Merge #1273: 53a upper bound 16/5 = 3.2* [Ye2026-53a-v2]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/291fecdd46ca198e7dd0cd97eecac4883fdb7208",
-   "first_seen": "2026-12-19T15:48:08Z"
+   "title": "27a, 28a: clear the OpenAI Lean markers; keep 15a, 53a, 68a and 45a",
+   "url": "https://github.com/teorth/optimizationproblems/commit/36139d2222da6cd3c10ef8ed3c3c2ac36f9be2ac",
+   "first_seen": "2026-12-19T19:43:37Z"
+  },
+  {
+   "time": "2026-12-19T17:23:58Z",
+   "platform": "YouTube",
+   "source": "Quanta Magazine",
+   "author": "Quanta Magazine",
+   "title": "The Year Mathematics Changed Forever",
+   "url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
+   "first_seen": "2026-12-19T19:43:37Z"
   },
   {
    "time": "2026-12-19T15:00:00Z",
@@ -209,7 +218,7 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "THE LEVI PROBLEM IN SEPARABLE BANACH SPACES",
+   "title": "The Levi Problem in Separable Banach Spaces",
    "url": "https://anonymath.ai/papers/5Y0VAYPT5VGN",
    "first_seen": "2026-12-18T08:02:00Z"
   },
@@ -272,7 +281,7 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "FINITENESS OF PLANAR CENTRAL CONFIGURATIONS FOR GENERIC MASSES",
+   "title": "Finiteness of Planar Central Configurations for Generic Masses",
    "url": "https://anonymath.ai/papers/7FYCTTJ67ZC4",
    "first_seen": "2026-12-17T10:53:42Z"
   },
@@ -281,7 +290,7 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "EXCEPTIONAL EXPONENTS FOR CENTRAL CONFIGURATIONS",
+   "title": "Exceptional Exponents for Central Configurations",
    "url": "https://anonymath.ai/papers/FWG6S4KRC48P",
    "first_seen": "2026-12-17T10:53:42Z"
   },
@@ -301,15 +310,6 @@
    "author": "Timothy Gowers",
    "title": "FWIW the number of people in AGMAI making any money at all from those companies was zero.",
    "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4sz6uapts2q",
-   "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T19:29:26Z",
-   "platform": "Bluesky",
-   "source": "Timothy Gowers",
-   "author": "Timothy Gowers",
-   "title": "I don't like them either and I'm pretty sure everyone on AGMAI shares that view.",
-   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4sp7jnvuc2d",
    "first_seen": "2026-12-16T23:00:00Z"
   }
  ]
