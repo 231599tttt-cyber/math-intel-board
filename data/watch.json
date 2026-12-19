@@ -1,12 +1,63 @@
 {
- "checked_at": "2026-12-19T04:54:58Z",
+ "checked_at": "2026-12-19T10:37:43Z",
  "hours": 72,
  "sources": 24,
- "errors": [
-  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>",
-  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0"
- ],
+ "errors": [],
  "items": [
+  {
+   "time": "2026-12-19T08:59:28Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: the 19 Dec pass, and an ASKED pattern that fails open",
+   "url": "https://github.com/teorth/optimizationproblems/commit/c2dbddbb0063264b9627b0eaa1279f9ca756af75",
+   "first_seen": "2026-12-19T10:37:43Z"
+  },
+  {
+   "time": "2026-12-19T08:53:18Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1272: 53a upper bound 141/44 = 3.204545455* [Ye2026-53a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/823def1834d6f4a33b232b98bf07fb5508199518",
+   "first_seen": "2026-12-19T10:37:43Z"
+  },
+  {
+   "time": "2026-12-19T08:52:25Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1264: eight opposite-side asterisked bounds (30a, 31a, 45a, 47a, 57c, 59a, 86a, 97a)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/eb21c1bebd62de090b0f7c6371b0f4b23ba35d11",
+   "first_seen": "2026-12-19T10:37:43Z"
+  },
+  {
+   "time": "2026-12-19T08:48:33Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Nakul Tiruviluamala",
+   "title": "Consolidate 8 opposite-side bounds from opt-certs-2026-12@059163751e40 (30a, 31a, 45a, 47a, 57c, 59a, 86a, 97a)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/30ba22e9c7c08be862b1bb023a3ce0ebd0ed92c1",
+   "first_seen": "2026-12-19T10:37:43Z"
+  },
+  {
+   "time": "2026-12-19T08:27:16Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "chaser940428-pixel",
+   "title": "Record the rank-three Davenport upper bound 141/44",
+   "url": "https://github.com/teorth/optimizationproblems/commit/d76cc1adb2d0bdd2637930da35fe40bb276baf7a",
+   "first_seen": "2026-12-19T10:37:43Z"
+  },
+  {
+   "time": "2026-12-19T08:24:32Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "MAINTENANCE: the 23b marker decision, and a gate gap it exposed",
+   "url": "https://github.com/teorth/optimizationproblems/commit/7d7f5518302490ef8922355d37e5f49f992eaa0c",
+   "first_seen": "2026-12-19T10:37:43Z"
+  },
   {
    "time": "2026-12-19T03:54:11Z",
    "platform": "GitHub",
@@ -51,60 +102,6 @@
    "title": "Link the registered Palomar entry for Erdős 588",
    "url": "https://github.com/teorth/erdosproblems/commit/50d1b9f69f412de4d0f80437660e0b60f615e13c",
    "first_seen": "2026-12-19T04:54:58Z"
-  },
-  {
-   "time": "2026-12-18T17:23:45Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "MAINTENANCE.md: the three-branch pass, and how to read a Lean file",
-   "url": "https://github.com/teorth/optimizationproblems/commit/cbeeeacc5cd42ff0add9d3ce9b89ab1fde87fc1e",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T17:22:20Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "13b: restore ascending order in the lower-bound table",
-   "url": "https://github.com/teorth/optimizationproblems/commit/2506d7015a320e3c25c77aca4092f966d99bd058",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T17:21:56Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1177: 50a: lower bound 0.62573* [Son2026-50a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/e111934e697231403b559aebae0ef5b2ae4e6d82",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T17:21:36Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1176: 96a: upper bound 0.3383991* [Son2026-96a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/2964ae0913d34e072875f1925626ecbddd123eac",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T17:21:21Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1175: 13b: upper bound < 0.84408135* [Du2026-13b-v2]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/b41c38c7c19524b1d84e2e21aa905fb36f8f2ee2",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T17:11:46Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "MAINTENANCE.md: #1125 merged, and four stale cross-page quotes",
-   "url": "https://github.com/teorth/optimizationproblems/commit/0711b25ab7c2275fdbb5f14a2f3239adfcc65647",
-   "first_seen": "2026-12-18T19:39:31Z"
   },
   {
    "time": "2026-12-18T15:00:00Z",
