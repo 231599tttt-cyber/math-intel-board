@@ -1,11 +1,57 @@
 {
- "checked_at": "2026-12-18T23:33:07Z",
+ "checked_at": "2026-12-19T04:54:58Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>",
+  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0"
  ],
  "items": [
+  {
+   "time": "2026-12-19T03:54:11Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "data: 212 disproved (page now unconditional), 60 Lean via Palomar, 879 part (ii) note",
+   "url": "https://github.com/teorth/erdosproblems/commit/53c28b450ecc010388b0d51110824569122f2ac9",
+   "first_seen": "2026-12-19T04:54:58Z"
+  },
+  {
+   "time": "2026-12-19T00:33:10Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "maintenance: park #759, #765, #766, #769 and #773 until formal-conjectures or Palomar covers them",
+   "url": "https://github.com/teorth/erdosproblems/commit/e0c96e0d8ed3f4456f970b6e415bf6fdc8afc84b",
+   "first_seen": "2026-12-19T04:54:58Z"
+  },
+  {
+   "time": "2026-12-19T00:32:55Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "data: record formal_status Lean for 6 problems linked by formal-conjectures",
+   "url": "https://github.com/teorth/erdosproblems/commit/30e236128790e62b25a8a5b44f953cb7fddc5b72",
+   "first_seen": "2026-12-19T04:54:58Z"
+  },
+  {
+   "time": "2026-12-18T23:01:43Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Florent",
+   "title": "docs: link the Palomar entry for Erdős problem 398",
+   "url": "https://github.com/teorth/erdosproblems/commit/1a4959b9cd83a262e9645de99365184ad8cbbeda",
+   "first_seen": "2026-12-19T04:54:58Z"
+  },
+  {
+   "time": "2026-12-18T18:58:37Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Tokengrinder",
+   "title": "Link the registered Palomar entry for Erdős 588",
+   "url": "https://github.com/teorth/erdosproblems/commit/50d1b9f69f412de4d0f80437660e0b60f615e13c",
+   "first_seen": "2026-12-19T04:54:58Z"
+  },
   {
    "time": "2026-12-18T17:23:45Z",
    "platform": "GitHub",
@@ -77,6 +123,15 @@
    "title": "Why Does Nature Rhyme?",
    "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
    "first_seen": "2026-12-18T19:39:31Z"
+  },
+  {
+   "time": "2026-12-18T13:17:40Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdős problem 136 to OEIS A403799",
+   "url": "https://github.com/teorth/erdosproblems/commit/d201180d5296da6ff7f66280c58678bca9c9dc67",
+   "first_seen": "2026-12-19T04:54:58Z"
   },
   {
    "time": "2026-12-18T12:00:00Z",
@@ -230,15 +285,6 @@
    "title": "I don't like them either and I'm pretty sure everyone on AGMAI shares that view.",
    "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4sp7jnvuc2d",
    "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T15:37:27Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Jiacheng Shi",
-   "title": "Record the Lean solution of Erdős problem 132 via Palomar",
-   "url": "https://github.com/teorth/erdosproblems/commit/62b7d643dccc8706e1c21a94b13cd7ac8cbae23a",
-   "first_seen": "2026-12-17T17:10:59Z"
   },
   {
    "time": "2026-12-16T15:00:00Z",
