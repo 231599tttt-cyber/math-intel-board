@@ -1,62 +1,91 @@
 {
- "checked_at": "2026-12-19T10:37:43Z",
+ "checked_at": "2026-12-19T15:48:08Z",
  "hours": 72,
  "sources": 24,
- "errors": [],
+ "errors": [
+  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+ ],
  "items": [
   {
-   "time": "2026-12-19T08:59:28Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: the 19 Dec pass, and an ASKED pattern that fails open",
-   "url": "https://github.com/teorth/optimizationproblems/commit/c2dbddbb0063264b9627b0eaa1279f9ca756af75",
-   "first_seen": "2026-12-19T10:37:43Z"
-  },
-  {
-   "time": "2026-12-19T08:53:18Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1272: 53a upper bound 141/44 = 3.204545455* [Ye2026-53a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/823def1834d6f4a33b232b98bf07fb5508199518",
-   "first_seen": "2026-12-19T10:37:43Z"
-  },
-  {
-   "time": "2026-12-19T08:52:25Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1264: eight opposite-side asterisked bounds (30a, 31a, 45a, 47a, 57c, 59a, 86a, 97a)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/eb21c1bebd62de090b0f7c6371b0f4b23ba35d11",
-   "first_seen": "2026-12-19T10:37:43Z"
-  },
-  {
-   "time": "2026-12-19T08:48:33Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Nakul Tiruviluamala",
-   "title": "Consolidate 8 opposite-side bounds from opt-certs-2026-12@059163751e40 (30a, 31a, 45a, 47a, 57c, 59a, 86a, 97a)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/30ba22e9c7c08be862b1bb023a3ce0ebd0ed92c1",
-   "first_seen": "2026-12-19T10:37:43Z"
-  },
-  {
-   "time": "2026-12-19T08:27:16Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "chaser940428-pixel",
-   "title": "Record the rank-three Davenport upper bound 141/44",
-   "url": "https://github.com/teorth/optimizationproblems/commit/d76cc1adb2d0bdd2637930da35fe40bb276baf7a",
-   "first_seen": "2026-12-19T10:37:43Z"
-  },
-  {
-   "time": "2026-12-19T08:24:32Z",
+   "time": "2026-12-19T15:38:32Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Terence Tao",
-   "title": "MAINTENANCE: the 23b marker decision, and a gate gap it exposed",
-   "url": "https://github.com/teorth/optimizationproblems/commit/7d7f5518302490ef8922355d37e5f49f992eaa0c",
-   "first_seen": "2026-12-19T10:37:43Z"
+   "title": "MAINTENANCE: a stale clone invents a false queue, and seven other findings",
+   "url": "https://github.com/teorth/optimizationproblems/commit/63d6caff92f574b2eac1e8b1fae4a50bf52d389a",
+   "first_seen": "2026-12-19T15:48:08Z"
+  },
+  {
+   "time": "2026-12-19T15:32:56Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1248: 89d lower bound 7.7755207e-9* [Gup2026-89d], consolidating #1191",
+   "url": "https://github.com/teorth/optimizationproblems/commit/a3fb4e4327ede8aebab62f2cd7f63ad46f2a8354",
+   "first_seen": "2026-12-19T15:48:08Z"
+  },
+  {
+   "time": "2026-12-19T15:31:30Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1178: 103a lower bounds 2/1149* and 17/1494*, consolidating #1189",
+   "url": "https://github.com/teorth/optimizationproblems/commit/de9c0ea2f42d21c9ada9247ca787f8b6cf019e43",
+   "first_seen": "2026-12-19T15:48:08Z"
+  },
+  {
+   "time": "2026-12-19T15:31:29Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1249: 98a lower bound 1.568320049862615* [Pre2026h], consolidating #1247",
+   "url": "https://github.com/teorth/optimizationproblems/commit/b2bde4e18a6d75394ca59c0582d6f2822057f4ee",
+   "first_seen": "2026-12-19T15:48:08Z"
+  },
+  {
+   "time": "2026-12-19T15:29:42Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "53a: keep the superseded 141/44 row, and split [Ye2026-53a] by version",
+   "url": "https://github.com/teorth/optimizationproblems/commit/e1e665fa004a96c34424ea31572e44e8627ba7ef",
+   "first_seen": "2026-12-19T15:48:08Z"
+  },
+  {
+   "time": "2026-12-19T15:28:36Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1273: 53a upper bound 16/5 = 3.2* [Ye2026-53a-v2]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/291fecdd46ca198e7dd0cd97eecac4883fdb7208",
+   "first_seen": "2026-12-19T15:48:08Z"
+  },
+  {
+   "time": "2026-12-19T15:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "Get on board or get out",
+   "url": "https://proofsandprompts.com/2026/12/19/get-on-board-or-get-out/",
+   "first_seen": "2026-12-19T15:48:08Z"
+  },
+  {
+   "time": "2026-12-19T13:34:06Z",
+   "platform": "博客",
+   "source": "加藤文元（note）",
+   "author": "",
+   "title": "数学の死と再生−−AI時代の数学の未来について",
+   "url": "https://note.com/katobungen/n/n28db2f5f4b15",
+   "first_seen": "2026-12-19T15:48:08Z"
+  },
+  {
+   "time": "2026-12-19T12:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "AI, mathematics, and literature",
+   "url": "https://proofsandprompts.com/2026/12/19/ai-mathematics-and-literature/",
+   "first_seen": "2026-12-19T15:48:08Z"
   },
   {
    "time": "2026-12-19T03:54:11Z",
@@ -282,33 +311,6 @@
    "title": "I don't like them either and I'm pretty sure everyone on AGMAI shares that view.",
    "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4sp7jnvuc2d",
    "first_seen": "2026-12-16T23:00:00Z"
-  },
-  {
-   "time": "2026-12-16T15:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "A tale of two clouds",
-   "url": "https://proofsandprompts.com/2026/12/16/a-tale-of-two-clouds/",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16T14:55:43Z",
-   "platform": "媒体采访",
-   "source": "Quanta Magazine",
-   "author": "Robin George Andrews",
-   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-   "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-   "first_seen": "2026-12-16T15:54:51Z"
-  },
-  {
-   "time": "2026-12-16T14:13:01Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "Condemn Alpöge and Anthropic’s anti-scientific behavior",
-   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-   "first_seen": "2026-12-16T15:54:51Z"
   }
  ]
 }
