@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T00:37:49Z",
+ "checked_at": "2026-12-19T07:24:44Z",
  "sources": {
   "博客/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -151,11 +151,11 @@
   },
   "博客评论/Terence Tao 评论区": {
    "ok": true,
-   "latest": "2026-12-18T17:45:00Z"
+   "latest": "2026-12-19T02:20:49Z"
   },
   "博客评论/Frank Calegari 评论区": {
    "ok": true,
-   "latest": "2019-08-18T02:33:14Z"
+   "latest": "2026-12-18T22:50:32Z"
   },
   "博客评论/Gil Kalai 评论区": {
    "ok": true,
@@ -183,15 +183,15 @@
   },
   "博客评论/Scott Aaronson 评论区": {
    "ok": true,
-   "latest": "2026-12-18T23:31:33Z"
+   "latest": "2026-12-19T03:06:12Z"
   },
   "博客评论/Peter Woit 评论区": {
    "ok": true,
-   "latest": "2026-12-18T23:10:06Z"
+   "latest": "2026-12-19T01:44:40Z"
   },
   "博客评论/Proofs and Prompts 评论区": {
    "ok": true,
-   "latest": "2026-12-19T00:23:53Z"
+   "latest": "2026-12-19T02:48:59Z"
   },
   "博客评论/Computational Complexity 评论区": {
    "ok": true,
@@ -199,7 +199,7 @@
   },
   "博客评论/Gödel's Lost Letter 评论区": {
    "ok": true,
-   "latest": "2026-12-10T16:19:01Z"
+   "latest": "2026-12-19T05:39:48Z"
   },
   "Mathstodon/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -207,11 +207,11 @@
   },
   "Mathstodon/Martin Escardo": {
    "ok": true,
-   "latest": "2026-12-18T22:40:40Z"
+   "latest": "2026-12-18T20:50:29Z"
   },
   "Mathstodon/Christian Lawson-Perfect": {
    "ok": true,
-   "latest": "2026-12-18T15:03:42Z"
+   "latest": "2026-12-19T06:16:32Z"
   },
   "Mathstodon/Petra Schwer": {
    "ok": true,
@@ -283,7 +283,7 @@
   },
   "Mathstodon/theHigherGeometer（真名待核）": {
    "ok": true,
-   "latest": "2026-12-18T22:16:44Z"
+   "latest": "2026-12-19T04:33:10Z"
   },
   "Mathstodon/Daniel Litt": {
    "ok": true,
@@ -319,7 +319,7 @@
   },
   "Mathstodon/Omar Antolín": {
    "ok": true,
-   "latest": "2026-12-18T19:22:42Z"
+   "latest": "2026-12-19T04:33:10Z"
   },
   "Mathstodon/David Eppstein": {
    "ok": true,
@@ -335,7 +335,7 @@
   },
   "Mathstodon/话题 #math": {
    "ok": true,
-   "latest": "2026-12-19T00:02:13Z"
+   "latest": "2026-12-19T07:10:29Z"
   },
   "Mathstodon/话题 #AIforMath": {
    "ok": true,
@@ -347,7 +347,7 @@
   },
   "Mathstodon/话题 #NumberTheory": {
    "ok": true,
-   "latest": "2026-12-18T13:25:48Z"
+   "latest": "2026-12-19T06:19:20Z"
   },
   "Bluesky/John Baez": {
    "ok": true,
@@ -367,7 +367,7 @@
   },
   "Bluesky/搜索：mathematician AI proof": {
    "ok": true,
-   "latest": "2026-12-18T11:22:20Z"
+   "latest": "2026-12-19T04:21:06Z"
   },
   "Bluesky/搜索：Terence Tao": {
    "ok": true,
@@ -387,11 +387,11 @@
   },
   "Bluesky/Joshua Zelinsky": {
    "ok": true,
-   "latest": "2026-12-18T23:42:14Z"
+   "latest": "2026-12-19T03:44:25Z"
   },
   "Bluesky/Kyle Ormsby": {
    "ok": true,
-   "latest": "2026-12-19T00:33:27Z"
+   "latest": "2026-12-19T05:09:18Z"
   },
   "Bluesky/Arthur Charpentier": {
    "ok": true,
@@ -403,7 +403,7 @@
   },
   "Bluesky/搜索：conjecture GPT": {
    "ok": true,
-   "latest": "2026-12-15T11:01:26Z"
+   "latest": "2026-12-19T01:15:17Z"
   },
   "Bluesky/搜索：Fields Medalist": {
    "ok": true,
@@ -419,7 +419,7 @@
   },
   "Bluesky/Barbara Fantechi": {
    "ok": true,
-   "latest": "2026-12-19T00:23:17Z"
+   "latest": "2026-12-19T04:53:43Z"
   },
   "Bluesky/Leah Berman": {
    "ok": true,
@@ -435,11 +435,11 @@
   },
   "Bluesky/搜索：conjecture Claude": {
    "ok": true,
-   "latest": "2026-12-18T22:25:41Z"
+   "latest": "2026-12-19T07:15:44Z"
   },
   "Bluesky/山崎雅人": {
    "ok": true,
-   "latest": "2026-12-16T00:12:20Z"
+   "latest": "2026-12-19T07:15:23Z"
   },
   "Bluesky/Jordan Ellenberg": {
    "ok": true,
@@ -463,23 +463,23 @@
   },
   "Bluesky/搜索：Riemann hypothesis AI": {
    "ok": true,
-   "latest": "2026-12-19T00:35:53Z"
+   "latest": "2026-12-19T04:29:04Z"
   },
   "Bluesky/生物学·搜索：AlphaFold": {
    "ok": true,
-   "latest": "2026-12-18T23:45:27Z"
+   "latest": "2026-12-19T04:20:16Z"
   },
   "MathOverflow/新问题": {
    "ok": true,
-   "latest": "2026-12-18T23:57:36Z"
+   "latest": "2026-12-19T07:12:33Z"
   },
   "MathOverflow/新回答": {
    "ok": true,
-   "latest": "2026-12-18T21:40:54Z"
+   "latest": "2026-12-19T02:13:02Z"
   },
   "MathOverflow/新评论": {
    "ok": true,
-   "latest": "2026-12-19T00:37:19Z"
+   "latest": "2026-12-19T07:23:57Z"
   },
   "MathOverflow/站务讨论区": {
    "ok": true,
@@ -547,16 +547,15 @@
   },
   "arXiv/数学全部分类当日公告（筛 AI、Lean、菲尔兹奖得主、日本名家）": {
    "ok": true,
-   "truncated": true,
-   "latest": "2026-12-18T05:00:00Z"
+   "latest": null
   },
   "arXiv/计算复杂性 cs.CC 当日公告（筛 AI、Lean、菲尔兹奖得主、日本名家）": {
    "ok": true,
-   "latest": "2026-12-18T05:00:00Z"
+   "latest": null
   },
   "arXiv/计算机逻辑 cs.LO 当日公告（筛 AI、Lean、菲尔兹奖得主、日本名家）": {
    "ok": true,
-   "latest": "2026-12-18T05:00:00Z"
+   "latest": null
   },
   "arXiv/AI 解决猜想": {
    "ok": true,
@@ -576,11 +575,11 @@
   },
   "arXiv/生物学·定量生物 q-bio 当日公告（筛 AI）": {
    "ok": true,
-   "latest": "2026-12-18T05:00:00Z"
+   "latest": null
   },
   "Hexagon/全部新论文": {
    "ok": true,
-   "latest": "2026-12-19T00:38:11Z"
+   "latest": "2026-12-19T07:08:07Z"
   },
   "Anonymath/最新论文": {
    "ok": true,
@@ -588,7 +587,8 @@
   },
   "论文库/Zenodo：猜想 + AI/Lean": {
    "ok": true,
-   "latest": "2026-12-19T00:31:12Z"
+   "truncated": true,
+   "latest": "2026-12-19T07:04:05Z"
   },
   "论文库/IACR 密码学预印本（筛 AI、猜想）": {
    "ok": true,
@@ -600,15 +600,16 @@
   },
   "GitHub/Erdős 问题数据库": {
    "ok": true,
-   "latest": "2026-12-19T00:33:10Z"
+   "latest": "2026-12-19T03:54:11Z"
   },
   "GitHub/DeepMind 形式化猜想库": {
    "ok": true,
-   "latest": "2026-12-18T22:27:13Z"
+   "latest": "2026-12-19T04:24:33Z"
   },
   "GitHub/陶哲轩：优化常数": {
    "ok": true,
-   "latest": "2026-12-18T17:23:45Z"
+   "truncated": true,
+   "latest": "2026-12-19T07:20:10Z"
   },
   "GitHub/陶哲轩：分析 Lean 版": {
    "ok": true,
@@ -616,15 +617,15 @@
   },
   "GitHub/Lean 数学库 mathlib4": {
    "ok": true,
-   "latest": "2026-12-18T23:21:03Z"
+   "latest": "2026-12-19T07:08:29Z"
   },
   "GitHub/新仓库：erdos lean": {
    "ok": true,
-   "latest": "2026-12-18T23:05:22Z"
+   "latest": "2026-12-19T06:39:00Z"
   },
   "GitHub/新仓库：conjecture lean proof": {
    "ok": true,
-   "latest": "2026-12-19T00:32:10Z"
+   "latest": "2026-12-19T07:02:30Z"
   },
   "GitHub/新仓库：erdos problem proof": {
    "ok": true,
@@ -688,7 +689,7 @@
   },
   "YouTube/Machine Learning Street Talk": {
    "ok": true,
-   "latest": "2026-12-15T01:23:48Z"
+   "latest": "2026-12-19T05:41:13Z"
   },
   "YouTube/Breaking Math": {
    "ok": true,
@@ -696,7 +697,7 @@
   },
   "YouTube/山崎雅人": {
    "ok": true,
-   "latest": "2026-12-12T13:03:51Z"
+   "latest": "2026-12-19T04:05:00Z"
   },
   "媒体采访/Quanta Magazine": {
    "ok": true,
@@ -704,11 +705,11 @@
   },
   "媒体采访/Scientific American（筛数学）": {
    "ok": true,
-   "latest": "2026-12-18T17:00:00Z"
+   "latest": "2026-12-19T05:00:00Z"
   },
   "媒体采访/New Scientist 数学": {
    "ok": true,
-   "latest": "2026-12-18T09:00:00Z"
+   "latest": "2026-12-19T06:00:00Z"
   },
   "媒体采访/The Guardian 数学": {
    "ok": true,
@@ -736,11 +737,11 @@
   },
   "媒体采访/新闻搜索：\"Fields Medalist\"": {
    "ok": true,
-   "latest": "2026-12-18T21:42:18Z"
+   "latest": "2026-12-19T03:00:35Z"
   },
   "媒体采访/新闻搜索：\"Fields Medal\" AI": {
    "ok": true,
-   "latest": "2026-12-18T22:41:00Z"
+   "latest": "2026-12-19T06:03:15Z"
   },
   "媒体采访/新闻搜索：\"médaille Fields\"": {
    "ok": true,
@@ -748,7 +749,7 @@
   },
   "媒体采访/新闻搜索：菲尔兹奖": {
    "ok": true,
-   "latest": "2026-12-18T21:21:15Z"
+   "latest": "2026-12-19T07:18:00Z"
   },
   "媒体采访/新闻搜索：フィールズ賞": {
    "ok": true,
@@ -756,19 +757,19 @@
   },
   "媒体采访/新闻搜索：日本数学家（一）": {
    "ok": true,
-   "latest": "2026-12-18T22:00:00Z"
+   "latest": null
   },
   "媒体采访/新闻搜索：日本数学家（二）": {
    "ok": true,
-   "latest": "2026-12-18T09:22:02Z"
+   "latest": "2026-12-19T03:00:00Z"
   },
   "媒体采访/新闻搜索：数学者 AI": {
    "ok": true,
-   "latest": "2026-12-18T23:09:00Z"
+   "latest": "2026-12-18T23:09:38Z"
   },
   "媒体采访/新闻搜索：日本诺奖得主谈 AI": {
    "ok": true,
-   "latest": "2026-12-18T11:21:34Z"
+   "latest": "2026-12-19T03:33:45Z"
   },
   "媒体采访/新闻搜索：日本物理学家谈 AI": {
    "ok": true,
@@ -776,11 +777,11 @@
   },
   "媒体采访/生物学·新闻搜索：AI biology": {
    "ok": true,
-   "latest": "2026-12-18T18:16:15Z"
+   "latest": "2026-12-18T23:00:00Z"
   },
   "媒体采访/生物学·新闻搜索：biology breakthrough": {
    "ok": true,
-   "latest": "2026-12-18T22:55:03Z"
+   "latest": "2026-12-19T05:05:57Z"
   },
   "Nature/期刊与新闻（筛数学）": {
    "ok": true,
@@ -792,19 +793,19 @@
   },
   "Hacker News/搜索：mathematician": {
    "ok": true,
-   "latest": "2026-12-18T22:58:32Z"
+   "latest": "2026-12-19T06:09:39Z"
   },
   "Hacker News/搜索：theorem": {
    "ok": true,
-   "latest": "2026-12-19T00:29:39Z"
+   "latest": "2026-12-19T07:15:19Z"
   },
   "Hacker News/搜索：Lean proof": {
    "ok": true,
-   "latest": "2026-12-18T21:42:52Z"
+   "latest": "2026-12-19T01:46:26Z"
   },
   "Hacker News/搜索：mathematics": {
    "ok": true,
-   "latest": "2026-12-18T22:58:32Z"
+   "latest": "2026-12-19T06:09:39Z"
   },
   "Hacker News/搜索：Terence Tao": {
    "ok": true,
@@ -824,7 +825,7 @@
   },
   "LessWrong/最新 100 篇（筛数学）": {
    "ok": true,
-   "latest": "2026-12-18T23:26:38Z"
+   "latest": "2026-12-19T06:16:12Z"
   },
   "LessWrong/AI Alignment Forum（筛数学）": {
    "ok": true,
@@ -839,9 +840,8 @@
    "latest": "2026-12-18T11:30:00Z"
   },
   "AI 公司/Google DeepMind（筛数学）": {
-   "ok": false,
-   "latest": null,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "latest": "2026-12-16T20:03:38Z"
   },
   "官方主页/望月新一 最新情報": {
    "ok": true,
