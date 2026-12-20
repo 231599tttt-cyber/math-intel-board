@@ -1,11 +1,84 @@
 {
- "checked_at": "2026-12-20T19:15:30Z",
+ "checked_at": "2026-12-20T23:21:37Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
+  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0",
+  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-21",
+   "platform": "官方主页",
+   "source": "望月新一 最新情報",
+   "author": "望月新一",
+   "title": "・（ 論文 ）新論文を掲載： Topics surrounding the arithmeticity of the Grothendieck-Teichmuller group. ・（ 論文 ）修正版を掲載（文献リストを更新し、Theo",
+   "url": "https://www.kurims.kyoto-u.ac.jp/~motizuki/news-japanese.html#2026-12-21",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
+  {
+   "time": "2026-12-20T21:35:57Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "MAINTENANCE: record the 20 Dec evening merges (#1346-#1352)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/17acb035c4fe21598e2c83649810c93ddb005643",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
+  {
+   "time": "2026-12-20T21:35:15Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1352: 47a: add Palomar-registered Lean upper bound 3.588453",
+   "url": "https://github.com/teorth/optimizationproblems/commit/cf7ad092f63cae45d22536cc6670fe5d5dc65b3f",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
+  {
+   "time": "2026-12-20T21:34:44Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1346: 49a: improve sunflower-free capacity upper bound (Palomar verified)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/a06c33c00ecec0d592c5725b21adc36186687718",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
+  {
+   "time": "2026-12-20T21:34:35Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1351: 1c: improved upper bound C_1c <= 821507/2000000 = 0.4107535* [Iqb2026v]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/bcccc9ae825b5c3da5a2c397ef24d4fbbbdd20ff",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
+  {
+   "time": "2026-12-20T21:34:25Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1350: 9a: improve lower bound to > 3.25885212667413311* ([Kamieth2026-9a])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/4bbb365589b6daf71c198665ea487ec772093ebe",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
+  {
+   "time": "2026-12-20T21:33:51Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1349: 20b: record OpenAI’s reported sharp entropy bound of 1/e*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/70bde70039fe6a3eb2e370fda79958f1e121e916",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
+  {
+   "time": "2026-12-20T21:18:46Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "teorth",
+   "title": "maintenance: release #742, #759, #765, #766, #773 (now on Palomar); #739 held as partial; park #778",
+   "url": "https://github.com/teorth/erdosproblems/commit/75beb773dea85a2a3a95cfb6f7c4a0cc54ee175b",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
   {
    "time": "2026-12-20T15:00:00Z",
    "platform": "Proofs and Prompts",
@@ -14,6 +87,15 @@
    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
    "url": "https://proofsandprompts.com/2026/12/20/un-cri-de-coeur-chiffre-why-restricting-llm-usage-for-cryptography-research-is-bad/",
    "first_seen": "2026-12-20T19:15:30Z"
+  },
+  {
+   "time": "2026-12-20T14:00:10Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Sigurd Hoeystad",
+   "title": "Problem 1144: cite Palomar entry PALOMAR-2026-12-19-000057",
+   "url": "https://github.com/teorth/erdosproblems/commit/aa7d150b0304b95b757b2f584b8ac8adbd5a6a18",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
    "time": "2026-12-20T12:00:00Z",
@@ -25,58 +107,31 @@
    "first_seen": "2026-12-20T14:20:59Z"
   },
   {
-   "time": "2026-12-20T09:08:44Z",
+   "time": "2026-12-20T05:17:46Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the 20 December pass in the deferred queue",
-   "url": "https://github.com/teorth/optimizationproblems/commit/e6b350fc6c071aba2dac7634c6885232d4726c52",
-   "first_seen": "2026-12-20T14:20:59Z"
+   "source": "Erdős 问题数据库",
+   "author": "TWildberger",
+   "title": "Problem 76: cite registered Palomar entry PALOMAR-2026-12-19-000323",
+   "url": "https://github.com/teorth/erdosproblems/commit/2b525f281c95da47bd2af82c2b664866732ee6e9",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
-   "time": "2026-12-20T09:02:21Z",
+   "time": "2026-12-20T05:17:43Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "1b: record @gringobeast's independent replay of [Tir2026-1b-v3], marker kept",
-   "url": "https://github.com/teorth/optimizationproblems/commit/511457cabcab85e8d9890443999e070d27e38588",
-   "first_seen": "2026-12-20T14:20:59Z"
+   "source": "Erdős 问题数据库",
+   "author": "TWildberger",
+   "title": "Problem 989: cite registered Palomar entry PALOMAR-2026-12-19-000280",
+   "url": "https://github.com/teorth/erdosproblems/commit/8bd745877ae07309b1d19038f91e35be63fcc9cc",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
-   "time": "2026-12-20T08:59:24Z",
+   "time": "2026-12-20T05:11:53Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1333: 52a lower bound 3563/1000 = 3.563* [Tir2026-52a-v3]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/bb71c8bcb18acc1b9e993632d91111b468478ff9",
-   "first_seen": "2026-12-20T14:20:59Z"
-  },
-  {
-   "time": "2026-12-20T08:59:09Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1332: 22a lower bound 766/125 = 6.128* [Tir2026-22a-v3]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/0abbd1620a486426a2ad0336f9656e47c6fd4db3",
-   "first_seen": "2026-12-20T14:20:59Z"
-  },
-  {
-   "time": "2026-12-20T08:58:54Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1331: 90a upper bound 12999* [Zhou2026-90a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/d7dbb53455dba92156f610cf27a386252525b5bf",
-   "first_seen": "2026-12-20T14:20:59Z"
-  },
-  {
-   "time": "2026-12-20T08:58:41Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1329: 20b upper bound 3890/10000 = 0.3890* [Du2026-20b]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/4cb4716a08a6aafd229fcfa5fb34a64a104931df",
-   "first_seen": "2026-12-20T14:20:59Z"
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdős problem 1021 to OEIS A403869",
+   "url": "https://github.com/teorth/erdosproblems/commit/8c466c417af27756fdc6d1a7071f8a60e3c4367b",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
    "time": "2026-12-20T03:44:46Z",
@@ -104,6 +159,15 @@
    "title": "Two shear measurements and the divisor Tate conjecture for surfaces",
    "url": "https://anonymath.ai/papers/VWPVQRFKHT9M",
    "first_seen": "2026-12-20T19:15:30Z"
+  },
+  {
+   "time": "2026-12-19T20:52:05Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Leo66Gao",
+   "title": "Cite Palomar registration for Erdős problem #509",
+   "url": "https://github.com/teorth/erdosproblems/commit/f4904e98f7a2c8bf27af8f6140badadbc8d41d5a",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
    "time": "2026-12-19T17:23:58Z",
@@ -142,49 +206,58 @@
    "first_seen": "2026-12-19T15:48:08Z"
   },
   {
-   "time": "2026-12-19T03:54:11Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Terence Tao",
-   "title": "data: 212 disproved (page now unconditional), 60 Lean via Palomar, 879 part (ii) note",
-   "url": "https://github.com/teorth/erdosproblems/commit/53c28b450ecc010388b0d51110824569122f2ac9",
-   "first_seen": "2026-12-19T04:54:58Z"
+   "time": "2026-12-19",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Riemann hypothesis for elliptic curves over Q and their symmetric powers",
+   "url": "https://vibemathed.com/problem/riemann-hypothesis-for-elliptic-curves-over-mathbb-q-and-their-symmetric-powers",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
-   "time": "2026-12-19T00:33:10Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Terence Tao",
-   "title": "maintenance: park #759, #765, #766, #769 and #773 until formal-conjectures or Palomar covers them",
-   "url": "https://github.com/teorth/erdosproblems/commit/e0c96e0d8ed3f4456f970b6e415bf6fdc8afc84b",
-   "first_seen": "2026-12-19T04:54:58Z"
+   "time": "2026-12-19",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Does every separable Banach space have an Auerbach basis? (Pelczynski's problem)",
+   "url": "https://vibemathed.com/problem/separable-banach-space-with-no-auerbach-basis-pe-czynski-s-conjecture",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
-   "time": "2026-12-19T00:32:55Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Terence Tao",
-   "title": "data: record formal_status Lean for 6 problems linked by formal-conjectures",
-   "url": "https://github.com/teorth/erdosproblems/commit/30e236128790e62b25a8a5b44f953cb7fddc5b72",
-   "first_seen": "2026-12-19T04:54:58Z"
+   "time": "2026-12-19",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "The Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q",
+   "url": "https://vibemathed.com/problem/birch-swinnerton-dyer-rank-conjecture-over-mathbb-q",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
-   "time": "2026-12-18T23:01:43Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Florent",
-   "title": "docs: link the Palomar entry for Erdős problem 398",
-   "url": "https://github.com/teorth/erdosproblems/commit/1a4959b9cd83a262e9645de99365184ad8cbbeda",
-   "first_seen": "2026-12-19T04:54:58Z"
+   "time": "2026-12-19",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
+   "url": "https://vibemathed.com/problem/finiteness-of-tate-shafarevich-groups-of-abelian-varieties-over-number-fields",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
-   "time": "2026-12-18T18:58:37Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Tokengrinder",
-   "title": "Link the registered Palomar entry for Erdős 588",
-   "url": "https://github.com/teorth/erdosproblems/commit/50d1b9f69f412de4d0f80437660e0b60f615e13c",
-   "first_seen": "2026-12-19T04:54:58Z"
+   "time": "2026-12-19",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Is Haagerup's value 1/γ^≈ 1.404576 the complex Grothendieck constant?",
+   "url": "https://vibemathed.com/problem/haagerup-s-conjecture-for-the-complex-grothendieck-constant-haagerup-s-value",
+   "first_seen": "2026-12-20T23:21:37Z"
+  },
+  {
+   "time": "2026-12-19",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Thompson's conjecture: is a finite nonabelian simple group determined by its set of conjugacy class sizes among groups with trivial center?",
+   "url": "https://vibemathed.com/problem/thompson-s-conjecture",
+   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
    "time": "2026-12-18T15:00:00Z",
@@ -203,15 +276,6 @@
    "title": "Why Does Nature Rhyme?",
    "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
    "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T13:17:40Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "manman4",
-   "title": "Link Erdős problem 136 to OEIS A403799",
-   "url": "https://github.com/teorth/erdosproblems/commit/d201180d5296da6ff7f66280c58678bca9c9dc67",
-   "first_seen": "2026-12-19T04:54:58Z"
   },
   {
    "time": "2026-12-18T12:00:00Z",
@@ -284,15 +348,6 @@
    "title": "Pattern matching with edits",
    "url": "https://anonymath.ai/papers/R732C991NRV8",
    "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-17T19:56:41Z",
-   "platform": "YouTube",
-   "source": "Quanta Magazine",
-   "author": "Quanta Magazine",
-   "title": "2026's Biggest Breakthroughs in Physics",
-   "url": "https://www.youtube.com/watch?v=qM_x2I6Bxm8",
-   "first_seen": "2026-12-20T14:20:59Z"
   }
  ]
 }
