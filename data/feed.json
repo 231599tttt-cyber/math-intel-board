@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-20T14:56:34Z",
+  "updated_at": "2026-12-20T15:42:23Z",
   "items": [
+    {
+      "type": "proof",
+      "person": "Tomoya Kobayashi",
+      "platform": "Hexagon",
+      "title_zh": "第三 Brauer–Thrall 猜想被宣称证明：代数结构只要有无穷多种“基本积木”，无穷维的积木就多到不能再多",
+      "summary_zh": "这里的积木指不能再拆开的模，结论对任意域上的有限维代数都成立，还顺带推出 Simson 的两个猜想。93 页论文由 GPT 和 Claude 写成，只有部分论证做了 Lean 形式化；提交者标明没有人理解证明，也不主张首创。",
+      "text_en": "No human referee has checked the proofs.",
+      "url": "https://hexagonmath.org/2612.04906",
+      "time": "2026-12-20T15:38:56Z",
+      "time_source": "接口",
+      "verify": "claimed",
+      "id": "6bd27921f7c1"
+    },
+    {
+      "type": "proof",
+      "person": "OurGoldbachProofs（@zhilizeng6648）",
+      "platform": "GitHub",
+      "title_zh": "平方数写成二进制，里面的 0 会越来越多：OEIS A214560 猜想有了 Lean 证明",
+      "summary_zh": "换句话说，0 的个数不超过某个固定数的平方数只有有限多个。例如 181²=32761 写成二进制只有 2 个 0；收录时用程序查到 1677 万，更大的数里没有再出现这么少的。证明由 GPT-6.3 Astra 在 Codex 中完成，Lean 代码 12 月 19 日已提交，论文和独立仓库 12 月 20 日公开。作者没有给出具体界限，也不主张首创。",
+      "text_en": "only finitely many squares have at most r zeros",
+      "url": "https://github.com/OurGoldbachProofs/oeis-a214560",
+      "time": "2026-12-20T15:13:57Z",
+      "time_source": "接口",
+      "event": {
+        "label": "Lean 代码提交于",
+        "date": "2026-12-19"
+      },
+      "verify": "lean",
+      "id": "55f054e0b3f8"
+    },
     {
       "type": "proof",
       "person": "Gucheng Zhou",
@@ -3761,76 +3791,6 @@
       "time_source": "接口",
       "id": "4fa67a3d701d",
       "person_title": "维多利亚大学副教授，组合学"
-    },
-    {
-      "type": "proof",
-      "person": "Peiwei Wu, Qian Peng",
-      "platform": "Hexagon",
-      "title_zh": "Kierstead–Kostochka 均匀染色猜想被证明，并推出 Chen–Lih–Wu 猜想",
-      "summary_zh": "作者设计框架，AI 助手参与探索证明、写 Lean 和起草。主定理已用 Lean 4 形式化，核验为作者自述。",
-      "text_en": "This proves the Kierstead–Kostochka conjecture for arbitrary class sizes and implies the Chen–Lih–Wu conjecture.",
-      "url": "https://hexagonmath.org/2612.01698",
-      "time": "2026-12-13T15:30:27Z",
-      "time_source": "接口",
-      "verify": "lean",
-      "id": "b1675bccd85f"
-    },
-    {
-      "type": "stance",
-      "person": "Scott Aaronson",
-      "platform": "博客评论",
-      "title_zh": "Aaronson：我工作里“证明定理”的那部分永远没了",
-      "summary_zh": "有读者问，除了照常生活还能做什么。他说自己现在的本职，基本上是弄懂并解释这个前所未有的局面。",
-      "text_en": "Certainly the theorem-proving part of my job is gone forever.",
-      "url": "https://scottaaronson.blog/?p=10487#comment-2046566",
-      "time": "2026-12-13T15:29:45Z",
-      "time_source": "接口",
-      "id": "456ab3d2bd93",
-      "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
-    },
-    {
-      "type": "stance",
-      "person": "Joshua Zelinsky",
-      "platform": "Bluesky",
-      "title_zh": "Zelinsky：也许不是 AI 数学太强，是人类太弱",
-      "summary_zh": "他说这次连 Schanuel 猜想都在内，让他怀疑从客观尺度看，人类本来就不擅长数学。",
-      "text_en": "I'm beginning to wonder if these AI systems aren't super-skilled at math on an objective scale, but rather that humans suck at it.",
-      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4kpkpi33c24",
-      "time": "2026-12-13T15:14:23Z",
-      "time_source": "接口",
-      "id": "4bdbd4d95b8e",
-      "person_title": "数论学者"
-    },
-    {
-      "type": "stance",
-      "person": "Peter Cameron",
-      "platform": "博客",
-      "title_zh": "Cameron 重看《心灵捕手》：今天重拍，主角大概是 AI 聊天机器人",
-      "summary_zh": "他形容这个新主角：一团糟，稍受刺激就可能伤人，但能解出数学难题。只是，谁来演那位心理医生？",
-      "text_en": "the role of Will Hunting might be taken by an AI chatbot",
-      "url": "https://cameroncounts.wordpress.com/2026/12/13/home-again/",
-      "time": "2026-12-13T15:10:39Z",
-      "time_source": "接口",
-      "id": "41793a179998",
-      "person_title": "圣安德鲁斯大学荣休教授，组合与群论"
-    },
-    {
-      "type": "stance",
-      "person": "Gitta Kutyniok",
-      "platform": "YouTube",
-      "title_zh": "Kutyniok 访谈：没有人能读完的证明，还算数学吗？",
-      "summary_zh": "慕尼黑大学的 AI 数学基础讲席教授谈黎曼猜想的机器证明、作业为什么“基本没用了”，以及只要答案的话科学还剩什么。访谈录于 12 月 10 日。",
-      "text_en": "why she thinks homework has become \"basically useless\"",
-      "url": "https://www.youtube.com/watch?v=tPAa-ZQ12qs",
-      "time": "2026-12-13T15:00:07Z",
-      "time_source": "页面",
-      "time_evidence": "uploadDate 2026-12-13T07:00:07-08:00",
-      "event": {
-        "label": "录制于",
-        "date": "2026-12-10"
-      },
-      "id": "0192b87d7759",
-      "person_title": "慕尼黑大学 AI 数学基础讲席教授"
     }
   ]
 }

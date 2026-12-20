@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-20T14:52:16Z",
+ "checked_at": "2026-12-20T15:40:51Z",
  "sources": {
   "博客/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -191,7 +191,7 @@
   },
   "博客评论/Proofs and Prompts 评论区": {
    "ok": true,
-   "latest": "2026-12-20T14:23:49Z"
+   "latest": "2026-12-20T15:26:21Z"
   },
   "博客评论/Computational Complexity 评论区": {
    "ok": true,
@@ -207,7 +207,7 @@
   },
   "Mathstodon/Martin Escardo": {
    "ok": true,
-   "latest": "2026-12-20T14:52:13Z"
+   "latest": "2026-12-20T15:36:42Z"
   },
   "Mathstodon/Christian Lawson-Perfect": {
    "ok": true,
@@ -335,7 +335,7 @@
   },
   "Mathstodon/话题 #math": {
    "ok": true,
-   "latest": "2026-12-20T14:15:05Z"
+   "latest": "2026-12-20T15:00:00Z"
   },
   "Mathstodon/话题 #AIforMath": {
    "ok": true,
@@ -367,7 +367,7 @@
   },
   "Bluesky/搜索：mathematician AI proof": {
    "ok": true,
-   "latest": "2026-12-20T13:30:47Z"
+   "latest": "2026-12-20T15:38:38Z"
   },
   "Bluesky/搜索：Terence Tao": {
    "ok": true,
@@ -431,11 +431,11 @@
   },
   "Bluesky/搜索：conjecture proved AI": {
    "ok": true,
-   "latest": "2026-12-20T14:05:23Z"
+   "latest": "2026-12-20T15:38:38Z"
   },
   "Bluesky/搜索：conjecture Claude": {
    "ok": true,
-   "latest": "2026-12-20T13:13:22Z"
+   "latest": "2026-12-20T15:39:44Z"
   },
   "Bluesky/山崎雅人": {
    "ok": true,
@@ -463,7 +463,7 @@
   },
   "Bluesky/搜索：Riemann hypothesis AI": {
    "ok": true,
-   "latest": "2026-12-20T14:11:29Z"
+   "latest": "2026-12-20T14:56:28Z"
   },
   "Bluesky/生物学·搜索：AlphaFold": {
    "ok": true,
@@ -471,7 +471,7 @@
   },
   "MathOverflow/新问题": {
    "ok": true,
-   "latest": "2026-12-20T12:15:27Z"
+   "latest": "2026-12-20T15:38:11Z"
   },
   "MathOverflow/新回答": {
    "ok": true,
@@ -479,7 +479,7 @@
   },
   "MathOverflow/新评论": {
    "ok": true,
-   "latest": "2026-12-20T14:15:26Z"
+   "latest": "2026-12-20T15:30:16Z"
   },
   "MathOverflow/站务讨论区": {
    "ok": true,
@@ -531,7 +531,7 @@
   },
   "Proofs and Prompts/全部文章": {
    "ok": true,
-   "latest": "2026-12-20T12:00:00Z"
+   "latest": "2026-12-20T15:00:00Z"
   },
   "Substack/Michael Harris（Silicon Reckoner）": {
    "ok": true,
@@ -579,7 +579,7 @@
   },
   "Hexagon/全部新论文": {
    "ok": true,
-   "latest": "2026-12-20T14:43:54Z"
+   "latest": "2026-12-20T15:39:37Z"
   },
   "Anonymath/最新论文": {
    "ok": true,
@@ -587,7 +587,7 @@
   },
   "论文库/Zenodo：猜想 + AI/Lean": {
    "ok": true,
-   "latest": "2026-12-20T14:41:28Z"
+   "latest": "2026-12-20T15:11:46Z"
   },
   "论文库/IACR 密码学预印本（筛 AI、猜想）": {
    "ok": true,
@@ -619,15 +619,15 @@
   },
   "GitHub/新仓库：erdos lean": {
    "ok": true,
-   "latest": "2026-12-20T14:51:59Z"
+   "latest": "2026-12-20T15:09:42Z"
   },
   "GitHub/新仓库：conjecture lean proof": {
    "ok": true,
-   "latest": "2026-12-20T12:05:45Z"
+   "latest": "2026-12-20T15:13:57Z"
   },
   "GitHub/新仓库：erdos problem proof": {
    "ok": true,
-   "latest": "2026-12-20T12:49:26Z"
+   "latest": "2026-12-20T15:08:31Z"
   },
   "证明核验/Andrew Sutherland 的 Lean 核验页": {
    "ok": true,
@@ -747,7 +747,7 @@
   },
   "媒体采访/新闻搜索：菲尔兹奖": {
    "ok": true,
-   "latest": "2026-12-19T21:51:00Z"
+   "latest": "2026-12-20T02:56:42Z"
   },
   "媒体采访/新闻搜索：フィールズ賞": {
    "ok": true,
@@ -763,11 +763,11 @@
   },
   "媒体采访/新闻搜索：数学者 AI": {
    "ok": true,
-   "latest": "2026-12-20T14:25:00Z"
+   "latest": "2026-12-20T15:08:23Z"
   },
   "媒体采访/新闻搜索：日本诺奖得主谈 AI": {
    "ok": true,
-   "latest": "2026-12-20T07:11:42Z"
+   "latest": "2026-12-20T04:00:00Z"
   },
   "媒体采访/新闻搜索：日本物理学家谈 AI": {
    "ok": true,
@@ -795,7 +795,7 @@
   },
   "Hacker News/搜索：theorem": {
    "ok": true,
-   "latest": "2026-12-20T14:07:50Z"
+   "latest": "2026-12-20T15:33:46Z"
   },
   "Hacker News/搜索：Lean proof": {
    "ok": true,
@@ -803,7 +803,7 @@
   },
   "Hacker News/搜索：mathematics": {
    "ok": true,
-   "latest": "2026-12-20T14:37:21Z"
+   "latest": "2026-12-20T15:15:23Z"
   },
   "Hacker News/搜索：Terence Tao": {
    "ok": true,
@@ -811,7 +811,7 @@
   },
   "Hacker News/搜索：AI math": {
    "ok": true,
-   "latest": "2026-12-20T14:12:38Z"
+   "latest": "2026-12-20T15:25:36Z"
   },
   "Hacker News/搜索：conjecture": {
    "ok": true,
