@@ -1,11 +1,21 @@
 {
- "checked_at": "2026-12-19T22:56:01Z",
+ "checked_at": "2026-12-20T01:48:06Z",
  "hours": 72,
  "sources": 24,
  "errors": [
+  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-20T01:14:40Z",
+   "platform": "GitHub",
+   "source": "OpenAI 数学证明",
+   "author": "Dan Roberts",
+   "title": "Add December 19 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
+   "first_seen": "2026-12-20T01:48:06Z"
+  },
   {
    "time": "2026-12-19T18:36:20Z",
    "platform": "GitHub",
@@ -275,24 +285,6 @@
    "title": "What Math Education Research Can Offer to the AI-Math Conversation",
    "url": "https://proofsandprompts.com/2026/12/17/what-math-education-research-can-offer-to-the-ai-math-conversation/",
    "first_seen": "2026-12-17T17:10:59Z"
-  },
-  {
-   "time": "2026-12-17",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Finiteness of Planar Central Configurations for Generic Masses",
-   "url": "https://anonymath.ai/papers/7FYCTTJ67ZC4",
-   "first_seen": "2026-12-17T10:53:42Z"
-  },
-  {
-   "time": "2026-12-17",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Exceptional Exponents for Central Configurations",
-   "url": "https://anonymath.ai/papers/FWG6S4KRC48P",
-   "first_seen": "2026-12-17T10:53:42Z"
   }
  ]
 }
