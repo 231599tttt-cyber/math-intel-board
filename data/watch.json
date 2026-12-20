@@ -1,12 +1,74 @@
 {
- "checked_at": "2026-12-20T07:54:17Z",
+ "checked_at": "2026-12-20T14:20:59Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-20T12:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "The Industrialization of Mathematics",
+   "url": "https://proofsandprompts.com/2026/12/20/the-industrialization-of-mathematics/",
+   "first_seen": "2026-12-20T14:20:59Z"
+  },
+  {
+   "time": "2026-12-20T09:08:44Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the 20 December pass in the deferred queue",
+   "url": "https://github.com/teorth/optimizationproblems/commit/e6b350fc6c071aba2dac7634c6885232d4726c52",
+   "first_seen": "2026-12-20T14:20:59Z"
+  },
+  {
+   "time": "2026-12-20T09:02:21Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "1b: record @gringobeast's independent replay of [Tir2026-1b-v3], marker kept",
+   "url": "https://github.com/teorth/optimizationproblems/commit/511457cabcab85e8d9890443999e070d27e38588",
+   "first_seen": "2026-12-20T14:20:59Z"
+  },
+  {
+   "time": "2026-12-20T08:59:24Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1333: 52a lower bound 3563/1000 = 3.563* [Tir2026-52a-v3]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/bb71c8bcb18acc1b9e993632d91111b468478ff9",
+   "first_seen": "2026-12-20T14:20:59Z"
+  },
+  {
+   "time": "2026-12-20T08:59:09Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1332: 22a lower bound 766/125 = 6.128* [Tir2026-22a-v3]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/0abbd1620a486426a2ad0336f9656e47c6fd4db3",
+   "first_seen": "2026-12-20T14:20:59Z"
+  },
+  {
+   "time": "2026-12-20T08:58:54Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1331: 90a upper bound 12999* [Zhou2026-90a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/d7dbb53455dba92156f610cf27a386252525b5bf",
+   "first_seen": "2026-12-20T14:20:59Z"
+  },
+  {
+   "time": "2026-12-20T08:58:41Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1329: 20b upper bound 3890/10000 = 0.3890* [Du2026-20b]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/4cb4716a08a6aafd229fcfa5fb34a64a104931df",
+   "first_seen": "2026-12-20T14:20:59Z"
+  },
   {
    "time": "2026-12-20T03:44:46Z",
    "platform": "博客",
@@ -26,58 +88,13 @@
    "first_seen": "2026-12-20T01:48:06Z"
   },
   {
-   "time": "2026-12-19T18:36:20Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "triage: ASKED reads the 19 Dec consolidation-request wording",
-   "url": "https://github.com/teorth/optimizationproblems/commit/4d32733ba08a705586ffdb36f1e308fc08c9a052",
-   "first_seen": "2026-12-19T19:43:37Z"
-  },
-  {
-   "time": "2026-12-19T18:20:51Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Record the confirmation: non-substantive Palomar review comments do not block a marker clear",
-   "url": "https://github.com/teorth/optimizationproblems/commit/26947e54aaf72ee610bbe0a83fb9e5aee9a8a4fc",
-   "first_seen": "2026-12-19T19:43:37Z"
-  },
-  {
-   "time": "2026-12-19T18:15:12Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1298: 100a upper bound 0.546519445 verified (PALOMAR-2026-12-19-000150 v1) [Du2026-100a-v2]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/d4955db4bd3ea8cc7173104053de9ddcf9130466",
-   "first_seen": "2026-12-19T19:43:37Z"
-  },
-  {
-   "time": "2026-12-19T18:14:54Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1300: 13b upper bound 0.84408135 verified, marker cleared [Du2026-13b-v2]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/f7584b250bc3bd96efdaf3f1039d2d5389b06377",
-   "first_seen": "2026-12-19T19:43:37Z"
-  },
-  {
-   "time": "2026-12-19T18:14:39Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1299: 10c [Smi2026-10c-liminf] registered with Palomar, marker cleared",
-   "url": "https://github.com/teorth/optimizationproblems/commit/0022d8f798c0d3c45bb77e719be0edfe036d3cda",
-   "first_seen": "2026-12-19T19:43:37Z"
-  },
-  {
-   "time": "2026-12-19T18:03:12Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "27a, 28a: clear the OpenAI Lean markers; keep 15a, 53a, 68a and 45a",
-   "url": "https://github.com/teorth/optimizationproblems/commit/36139d2222da6cd3c10ef8ed3c3c2ac36f9be2ac",
-   "first_seen": "2026-12-19T19:43:37Z"
+   "time": "2026-12-19T17:23:58Z",
+   "platform": "YouTube",
+   "source": "Quanta Magazine",
+   "author": "Quanta Magazine",
+   "title": "The Year Mathematics Changed Forever",
+   "url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
+   "first_seen": "2026-12-20T14:20:59Z"
   },
   {
    "time": "2026-12-19T15:00:00Z",
@@ -251,6 +268,15 @@
    "first_seen": "2026-12-18T19:39:31Z"
   },
   {
+   "time": "2026-12-17T19:56:41Z",
+   "platform": "YouTube",
+   "source": "Quanta Magazine",
+   "author": "Quanta Magazine",
+   "title": "2026's Biggest Breakthroughs in Physics",
+   "url": "https://www.youtube.com/watch?v=qM_x2I6Bxm8",
+   "first_seen": "2026-12-20T14:20:59Z"
+  },
+  {
    "time": "2026-12-17T17:18:43Z",
    "platform": "Bluesky",
    "source": "Timothy Gowers",
@@ -266,15 +292,6 @@
    "author": "Proofs Prompts",
    "title": "Who Will Pay for Understanding?",
    "url": "https://proofsandprompts.com/2026/12/17/who-will-pay-for-understanding/",
-   "first_seen": "2026-12-17T17:10:59Z"
-  },
-  {
-   "time": "2026-12-17T12:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "What Math Education Research Can Offer to the AI-Math Conversation",
-   "url": "https://proofsandprompts.com/2026/12/17/what-math-education-research-can-offer-to-the-ai-math-conversation/",
    "first_seen": "2026-12-17T17:10:59Z"
   }
  ]
