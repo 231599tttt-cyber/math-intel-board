@@ -1,12 +1,21 @@
 {
- "checked_at": "2026-12-20T01:48:06Z",
+ "checked_at": "2026-12-20T07:54:17Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0",
+  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-20T03:44:46Z",
+   "platform": "博客",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "Lean kernel challenge – stage 1 report",
+   "url": "https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/",
+   "first_seen": "2026-12-20T07:54:17Z"
+  },
   {
    "time": "2026-12-20T01:14:40Z",
    "platform": "GitHub",
@@ -68,15 +77,6 @@
    "author": "Terence Tao",
    "title": "27a, 28a: clear the OpenAI Lean markers; keep 15a, 53a, 68a and 45a",
    "url": "https://github.com/teorth/optimizationproblems/commit/36139d2222da6cd3c10ef8ed3c3c2ac36f9be2ac",
-   "first_seen": "2026-12-19T19:43:37Z"
-  },
-  {
-   "time": "2026-12-19T17:23:58Z",
-   "platform": "YouTube",
-   "source": "Quanta Magazine",
-   "author": "Quanta Magazine",
-   "title": "The Year Mathematics Changed Forever",
-   "url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
    "first_seen": "2026-12-19T19:43:37Z"
   },
   {
@@ -249,15 +249,6 @@
    "title": "Pattern matching with edits",
    "url": "https://anonymath.ai/papers/R732C991NRV8",
    "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-17T19:56:41Z",
-   "platform": "YouTube",
-   "source": "Quanta Magazine",
-   "author": "Quanta Magazine",
-   "title": "2026's Biggest Breakthroughs in Physics",
-   "url": "https://www.youtube.com/watch?v=qM_x2I6Bxm8",
-   "first_seen": "2026-12-17T21:58:05Z"
   },
   {
    "time": "2026-12-17T17:18:43Z",
