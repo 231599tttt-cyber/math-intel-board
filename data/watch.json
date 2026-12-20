@@ -1,11 +1,20 @@
 {
- "checked_at": "2026-12-20T14:20:59Z",
+ "checked_at": "2026-12-20T19:15:30Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
  ],
  "items": [
+  {
+   "time": "2026-12-20T15:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+   "url": "https://proofsandprompts.com/2026/12/20/un-cri-de-coeur-chiffre-why-restricting-llm-usage-for-cryptography-research-is-bad/",
+   "first_seen": "2026-12-20T19:15:30Z"
+  },
   {
    "time": "2026-12-20T12:00:00Z",
    "platform": "Proofs and Prompts",
@@ -86,6 +95,15 @@
    "title": "Add December 19 mathematics manuscripts and Lean formalizations",
    "url": "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
    "first_seen": "2026-12-20T01:48:06Z"
+  },
+  {
+   "time": "2026-12-20",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Two shear measurements and the divisor Tate conjecture for surfaces",
+   "url": "https://anonymath.ai/papers/VWPVQRFKHT9M",
+   "first_seen": "2026-12-20T19:15:30Z"
   },
   {
    "time": "2026-12-19T17:23:58Z",
@@ -275,24 +293,6 @@
    "title": "2026's Biggest Breakthroughs in Physics",
    "url": "https://www.youtube.com/watch?v=qM_x2I6Bxm8",
    "first_seen": "2026-12-20T14:20:59Z"
-  },
-  {
-   "time": "2026-12-17T17:18:43Z",
-   "platform": "Bluesky",
-   "source": "Timothy Gowers",
-   "author": "Timothy Gowers",
-   "title": "OpenAI initially approached some of us, but we were not prepared to be an OpenAI group. Instead, we insisted on our independence, chose addi",
-   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4uyepmuv22u",
-   "first_seen": "2026-12-17T21:58:05Z"
-  },
-  {
-   "time": "2026-12-17T15:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "Who Will Pay for Understanding?",
-   "url": "https://proofsandprompts.com/2026/12/17/who-will-pay-for-understanding/",
-   "first_seen": "2026-12-17T17:10:59Z"
   }
  ]
 }
