@@ -1,11 +1,101 @@
 {
- "checked_at": "2026-12-21T14:55:12Z",
+ "checked_at": "2026-12-21T22:29:45Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
  ],
  "items": [
+  {
+   "time": "2026-12-21T21:14:51Z",
+   "platform": "博客",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "Frankenstein; or, What Not To Do When Creating New Gods",
+   "url": "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T16:25:56Z",
+   "platform": "媒体采访",
+   "source": "Quanta Magazine",
+   "author": "Erica Klarreich",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T16:24:06Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "MAINTENANCE: record the 21 Dec 23b marker decision and the #1354 application",
+   "url": "https://github.com/teorth/optimizationproblems/commit/6bea031e084b9550fbbbd6401fd12701be38f753",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T16:23:24Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1354: 5a all-N bound h(N) <= N^{1/2} + (2 sqrt2/3) N^{1/4} + 4/9 [Vos26]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/0f7d46f538222c59257ee5c93bea30ee1cc71ff0",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T16:23:07Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1246: 23b lower bound 1/4* [Mar2026], [Kol2026], [Tir2026-23b-v2]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/dc4a07fbc05a72a51e2d3dfe70fc5f3a7104114b",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T16:15:05Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1236: 70a consolidation, upper 1.7419* [Tir2026-70a-v2]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/f036405a22521de8925266b66cde01616cd55c3c",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T16:14:27Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1367: 45a lower bound 0.10834 [Du2026-45a], Palomar",
+   "url": "https://github.com/teorth/optimizationproblems/commit/689b36772d39a6e6b5a15b6089d18831079f1f65",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T16:13:53Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1364: 97a lower bound 10^10/11750175505 [Du2026-97a] cleared, Palomar",
+   "url": "https://github.com/teorth/optimizationproblems/commit/03acadf066b136a9b76c48668b54eb129eb2bd62",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T15:45:27Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdős problem 1024 to OEIS A401266",
+   "url": "https://github.com/teorth/erdosproblems/commit/22b81975fb10c9c2f894b086ba1bd6253245faa6",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T15:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "The Three Futures of Mathematics",
+   "url": "https://proofsandprompts.com/2026/12/21/the-three-futures-of-mathematics/",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
   {
    "time": "2026-12-21T12:00:00Z",
    "platform": "Proofs and Prompts",
@@ -16,60 +106,6 @@
    "first_seen": "2026-12-21T14:55:12Z"
   },
   {
-   "time": "2026-12-21T09:09:32Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the 21 Dec scheduled pass",
-   "url": "https://github.com/teorth/optimizationproblems/commit/5196f84308a2b310d3465a5ce19979576fbfdc22",
-   "first_seen": "2026-12-21T14:55:12Z"
-  },
-  {
-   "time": "2026-12-21T09:03:27Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1371: 6a: cite the author-provided [Qian2026] Lean formalization",
-   "url": "https://github.com/teorth/optimizationproblems/commit/c2648f9a569fa37c986f2a992d1de9e3e2039761",
-   "first_seen": "2026-12-21T14:55:12Z"
-  },
-  {
-   "time": "2026-12-21T09:01:37Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "89a: escape $C\\_{89a}$ in the row merged from #1359",
-   "url": "https://github.com/teorth/optimizationproblems/commit/a2497a92bf9256ebbaebcc3d7d54347082f4622f",
-   "first_seen": "2026-12-21T14:55:12Z"
-  },
-  {
-   "time": "2026-12-21T09:01:28Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1370: 104a: improve the lower bound to 3841/12500 = 0.30728* ([Tir2026-104a-v2])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/6ab855a6dac49c141587dc09fe521928cb4a0d67",
-   "first_seen": "2026-12-21T14:55:12Z"
-  },
-  {
-   "time": "2026-12-21T09:00:48Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1369: 57c: improve the lower bound to 123/200 = 0.615* ([Tir2026-57c-lb-v3])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/041488aa770d3c2462b7cdb1d8f652af0bc0e8fb",
-   "first_seen": "2026-12-21T14:55:12Z"
-  },
-  {
-   "time": "2026-12-21T09:00:01Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1368: 57b: improve the lower bound to 5253/10000 = 0.5253* ([Tir2026-57b-v3])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/3ff30e1853c6595b3fd5f2df8fb17afaa6366569",
-   "first_seen": "2026-12-21T14:55:12Z"
-  },
-  {
    "time": "2026-12-21T04:19:09Z",
    "platform": "博客",
    "source": "Terence Tao（陶哲轩）",
@@ -77,6 +113,33 @@
    "title": "AI and the Infinite Beach of Mathematics",
    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
    "first_seen": "2026-12-21T05:16:29Z"
+  },
+  {
+   "time": "2026-12-21T02:59:04Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "TWildberger",
+   "title": "Problem 1012: record Palomar-registered Lean 4 formalization (PALOMAR-2026-12-20-000115)",
+   "url": "https://github.com/teorth/erdosproblems/commit/9c2d12ff9deb0b01f4c387a8e85b4f6619b14e75",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T02:58:59Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "TWildberger",
+   "title": "Problem 916: record Palomar-registered Lean 4 formalization (PALOMAR-2026-12-20-000034)",
+   "url": "https://github.com/teorth/erdosproblems/commit/446c508cc0b3ba47537cdf4ad5b5a73530d625c2",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
+   "time": "2026-12-21T02:58:53Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "TWildberger",
+   "title": "Problem 320: record Palomar-registered Lean 4 formalization (PALOMAR-2026-12-20-000035)",
+   "url": "https://github.com/teorth/erdosproblems/commit/af426134ce6bcc97f39912e6f5ac103f6e6905b1",
+   "first_seen": "2026-12-21T22:29:45Z"
   },
   {
    "time": "2026-12-21",
@@ -97,6 +160,15 @@
    "first_seen": "2026-12-20T23:21:37Z"
   },
   {
+   "time": "2026-12-20T21:20:03Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "teorth",
+   "title": "data: record formal_status Lean for 1198, linked by formal-conjectures",
+   "url": "https://github.com/teorth/erdosproblems/commit/54dc9ac3be27e86eecbdded8f60ea3c2520fcb7f",
+   "first_seen": "2026-12-21T22:29:45Z"
+  },
+  {
    "time": "2026-12-20T21:18:46Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
@@ -115,15 +187,6 @@
    "first_seen": "2026-12-20T19:15:30Z"
   },
   {
-   "time": "2026-12-20T14:00:10Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Sigurd Hoeystad",
-   "title": "Problem 1144: cite Palomar entry PALOMAR-2026-12-19-000057",
-   "url": "https://github.com/teorth/erdosproblems/commit/aa7d150b0304b95b757b2f584b8ac8adbd5a6a18",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
    "time": "2026-12-20T12:00:00Z",
    "platform": "Proofs and Prompts",
    "source": "全部文章",
@@ -131,33 +194,6 @@
    "title": "The Industrialization of Mathematics",
    "url": "https://proofsandprompts.com/2026/12/20/the-industrialization-of-mathematics/",
    "first_seen": "2026-12-20T14:20:59Z"
-  },
-  {
-   "time": "2026-12-20T05:17:46Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "TWildberger",
-   "title": "Problem 76: cite registered Palomar entry PALOMAR-2026-12-19-000323",
-   "url": "https://github.com/teorth/erdosproblems/commit/2b525f281c95da47bd2af82c2b664866732ee6e9",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T05:17:43Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "TWildberger",
-   "title": "Problem 989: cite registered Palomar entry PALOMAR-2026-12-19-000280",
-   "url": "https://github.com/teorth/erdosproblems/commit/8bd745877ae07309b1d19038f91e35be63fcc9cc",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T05:11:53Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "manman4",
-   "title": "Link Erdős problem 1021 to OEIS A403869",
-   "url": "https://github.com/teorth/erdosproblems/commit/8c466c417af27756fdc6d1a7071f8a60e3c4367b",
-   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
    "time": "2026-12-20T03:44:46Z",
@@ -185,15 +221,6 @@
    "title": "Two shear measurements and the divisor Tate conjecture for surfaces",
    "url": "https://anonymath.ai/papers/VWPVQRFKHT9M",
    "first_seen": "2026-12-20T19:15:30Z"
-  },
-  {
-   "time": "2026-12-19T20:52:05Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Leo66Gao",
-   "title": "Cite Palomar registration for Erdős problem #509",
-   "url": "https://github.com/teorth/erdosproblems/commit/f4904e98f7a2c8bf27af8f6140badadbc8d41d5a",
-   "first_seen": "2026-12-20T23:21:37Z"
   },
   {
    "time": "2026-12-19T17:23:58Z",
@@ -284,15 +311,6 @@
    "title": "Thompson's conjecture: is a finite nonabelian simple group determined by its set of conjugacy class sizes among groups with trivial center?",
    "url": "https://vibemathed.com/problem/thompson-s-conjecture",
    "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-18T15:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "Organising an AI seminar in your mathematics department",
-   "url": "https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/",
-   "first_seen": "2026-12-18T19:39:31Z"
   }
  ]
 }
