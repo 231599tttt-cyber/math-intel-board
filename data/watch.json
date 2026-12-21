@@ -1,12 +1,20 @@
 {
- "checked_at": "2026-12-20T23:21:37Z",
+ "checked_at": "2026-12-21T05:16:29Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-21T04:19:09Z",
+   "platform": "博客",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "AI and the Infinite Beach of Mathematics",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "first_seen": "2026-12-21T05:16:29Z"
+  },
   {
    "time": "2026-12-21",
    "platform": "官方主页",
@@ -311,42 +319,6 @@
    "author": "Timothy Gowers",
    "title": "I agree, but realistically I think that the concrete actions most likely to make a difference will be bottom-up ones, such as the way that d",
    "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4wmyl2pnk2a",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Deterministic Worst-Case Bounds for Online Boolean Matrix–Vector Multiplication",
-   "url": "https://anonymath.ai/papers/108EVE0QSR3K",
-   "first_seen": "2026-12-18T08:02:00Z"
-  },
-  {
-   "time": "2026-12-18",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "The Levi Problem in Separable Banach Spaces",
-   "url": "https://anonymath.ai/papers/5Y0VAYPT5VGN",
-   "first_seen": "2026-12-18T08:02:00Z"
-  },
-  {
-   "time": "2026-12-18",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Reidemeister torsion and positive pinching in dimension five",
-   "url": "https://anonymath.ai/papers/JXWKZ6XT0P9S",
-   "first_seen": "2026-12-18T08:02:00Z"
-  },
-  {
-   "time": "2026-12-18",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Pattern matching with edits",
-   "url": "https://anonymath.ai/papers/R732C991NRV8",
    "first_seen": "2026-12-18T19:39:31Z"
   }
  ]
