@@ -1,11 +1,74 @@
 {
- "checked_at": "2026-12-21T05:16:29Z",
+ "checked_at": "2026-12-21T14:55:12Z",
  "hours": 72,
  "sources": 24,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-21T12:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "A Stranger to My Own Proof",
+   "url": "https://proofsandprompts.com/2026/12/21/a-stranger-to-my-own-proof/",
+   "first_seen": "2026-12-21T14:55:12Z"
+  },
+  {
+   "time": "2026-12-21T09:09:32Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the 21 Dec scheduled pass",
+   "url": "https://github.com/teorth/optimizationproblems/commit/5196f84308a2b310d3465a5ce19979576fbfdc22",
+   "first_seen": "2026-12-21T14:55:12Z"
+  },
+  {
+   "time": "2026-12-21T09:03:27Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1371: 6a: cite the author-provided [Qian2026] Lean formalization",
+   "url": "https://github.com/teorth/optimizationproblems/commit/c2648f9a569fa37c986f2a992d1de9e3e2039761",
+   "first_seen": "2026-12-21T14:55:12Z"
+  },
+  {
+   "time": "2026-12-21T09:01:37Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "89a: escape $C\\_{89a}$ in the row merged from #1359",
+   "url": "https://github.com/teorth/optimizationproblems/commit/a2497a92bf9256ebbaebcc3d7d54347082f4622f",
+   "first_seen": "2026-12-21T14:55:12Z"
+  },
+  {
+   "time": "2026-12-21T09:01:28Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1370: 104a: improve the lower bound to 3841/12500 = 0.30728* ([Tir2026-104a-v2])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/6ab855a6dac49c141587dc09fe521928cb4a0d67",
+   "first_seen": "2026-12-21T14:55:12Z"
+  },
+  {
+   "time": "2026-12-21T09:00:48Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1369: 57c: improve the lower bound to 123/200 = 0.615* ([Tir2026-57c-lb-v3])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/041488aa770d3c2462b7cdb1d8f652af0bc0e8fb",
+   "first_seen": "2026-12-21T14:55:12Z"
+  },
+  {
+   "time": "2026-12-21T09:00:01Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1368: 57b: improve the lower bound to 5253/10000 = 0.5253* ([Tir2026-57b-v3])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/3ff30e1853c6595b3fd5f2df8fb17afaa6366569",
+   "first_seen": "2026-12-21T14:55:12Z"
+  },
   {
    "time": "2026-12-21T04:19:09Z",
    "platform": "博客",
@@ -17,65 +80,20 @@
   },
   {
    "time": "2026-12-21",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "The sharp guarantee for selling two independent goods separately",
+   "url": "https://anonymath.ai/papers/H49CFV15DZEM",
+   "first_seen": "2026-12-21T14:55:12Z"
+  },
+  {
+   "time": "2026-12-21",
    "platform": "官方主页",
    "source": "望月新一 最新情報",
    "author": "望月新一",
    "title": "・（ 論文 ）新論文を掲載： Topics surrounding the arithmeticity of the Grothendieck-Teichmuller group. ・（ 論文 ）修正版を掲載（文献リストを更新し、Theo",
    "url": "https://www.kurims.kyoto-u.ac.jp/~motizuki/news-japanese.html#2026-12-21",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T21:35:57Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "MAINTENANCE: record the 20 Dec evening merges (#1346-#1352)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/17acb035c4fe21598e2c83649810c93ddb005643",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T21:35:15Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1352: 47a: add Palomar-registered Lean upper bound 3.588453",
-   "url": "https://github.com/teorth/optimizationproblems/commit/cf7ad092f63cae45d22536cc6670fe5d5dc65b3f",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T21:34:44Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1346: 49a: improve sunflower-free capacity upper bound (Palomar verified)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/a06c33c00ecec0d592c5725b21adc36186687718",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T21:34:35Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1351: 1c: improved upper bound C_1c <= 821507/2000000 = 0.4107535* [Iqb2026v]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/bcccc9ae825b5c3da5a2c397ef24d4fbbbdd20ff",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T21:34:25Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1350: 9a: improve lower bound to > 3.25885212667413311* ([Kamieth2026-9a])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/4bbb365589b6daf71c198665ea487ec772093ebe",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T21:33:51Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1349: 20b: record OpenAI’s reported sharp entropy bound of 1/e*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/70bde70039fe6a3eb2e370fda79958f1e121e916",
    "first_seen": "2026-12-20T23:21:37Z"
   },
   {
@@ -274,51 +292,6 @@
    "author": "Proofs Prompts",
    "title": "Organising an AI seminar in your mathematics department",
    "url": "https://proofsandprompts.com/2026/12/18/organising-an-ai-seminar-in-your-mathematics-department/",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T14:37:27Z",
-   "platform": "媒体采访",
-   "source": "Quanta Magazine",
-   "author": "Natalie Wolchover",
-   "title": "Why Does Nature Rhyme?",
-   "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T12:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "Mathematics as a longue durée activity",
-   "url": "https://proofsandprompts.com/2026/12/18/mathematics-as-a-longue-duree-activity/",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T10:26:01Z",
-   "platform": "Bluesky",
-   "source": "Timothy Gowers",
-   "author": "Timothy Gowers",
-   "title": "I disagree -- I think it's easy to underestimate.",
-   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4wrro277s2t",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T09:14:19Z",
-   "platform": "Bluesky",
-   "source": "Timothy Gowers",
-   "author": "Timothy Gowers",
-   "title": "Here's a comparison with UK population: even taking it into account London and the South East are overrepresented.",
-   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4wnrhrve22a",
-   "first_seen": "2026-12-18T19:39:31Z"
-  },
-  {
-   "time": "2026-12-18T09:00:24Z",
-   "platform": "Bluesky",
-   "source": "Timothy Gowers",
-   "author": "Timothy Gowers",
-   "title": "I agree, but realistically I think that the concrete actions most likely to make a difference will be bottom-up ones, such as the way that d",
-   "url": "https://bsky.app/profile/wtgowers.bsky.social/post/3n4wmyl2pnk2a",
    "first_seen": "2026-12-18T19:39:31Z"
   }
  ]
