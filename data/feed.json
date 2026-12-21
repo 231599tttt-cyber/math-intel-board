@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:19:33Z",
+  "updated_at": "2026-12-21T07:22:47Z",
   "items": [
     {
       "type": "stance",
@@ -64,6 +64,27 @@
       "time_source": "接口",
       "verify": "claimed",
       "id": "c2f8768b764b"
+    },
+    {
+      "platform": "媒体采访",
+      "time_source": "页面",
+      "type": "move",
+      "move": "演讲访谈",
+      "person": "Akshay Venkatesh",
+      "title_zh": "菲尔兹奖得主文卡特什 12 月 22 日在印度理工学院马德拉斯分校演讲：20 世纪那种数学图景已走到尽头",
+      "summary_zh": "他是第二届 TNQ 数学杰出讲座的主讲人。演讲前他接受《印度教徒报》采访，说数学介于科学与人文之间；在 AI 公司接连宣布解决大难题之际，更要想清楚证明是为了什么。这里依据的是对该报道的转述，原报道没能打开。",
+      "text_en": "He said the 20th-century vision of mathematics was, in a sense, at an end.",
+      "url": "https://web.matrixnews.in/news/trm7zh6lch7ww/akshay-venkatesh-to-speak-on-mathematics-at-iit-madras",
+      "time": "2026-12-21T00:44:32Z",
+      "time_evidence": "datePublished 2026-12-21T00:44:32Z",
+      "event": {
+        "label": "演讲日期",
+        "date": "2026-12-22"
+      },
+      "id": "80efa641afd3",
+      "person_title": "菲尔兹奖得主（2018）",
+      "star": "演讲访谈",
+      "fields": true
     },
     {
       "type": "proof",
@@ -647,6 +668,7 @@
       "time_source": "接口",
       "id": "5ba8f3936474",
       "person_title": "菲尔兹奖得主（2006）",
+      "star": "表态",
       "fields": true
     },
     {
@@ -884,6 +906,25 @@
       "id": "3838e6342ade"
     },
     {
+      "platform": "媒体采访",
+      "time_source": "页面",
+      "type": "stance",
+      "person": "Max Tegmark",
+      "title_zh": "MIT 物理学家泰格马克：用 Claude Code 干一个周末，进展超过我自己过去五年",
+      "summary_zh": "他说的是自己研究的物理问题，出自 12 月 16 日发布的未来生命研究所访谈。目前没有论文，也没有独立核实。",
+      "text_en": "MIT professor Max Tegmark says a single weekend working with Claude Code moved his physics research further than the previous five years did.",
+      "url": "https://cryptobriefing.com/max-tegmark-claude-code-physics-progress/",
+      "time": "2026-12-19T19:29:53Z",
+      "time_evidence": "article:published_time 2026-12-19T19:29:53+00:00",
+      "event": {
+        "label": "访谈发布于",
+        "date": "2026-12-16"
+      },
+      "id": "26ab027069fa",
+      "person_title": "MIT 物理学教授",
+      "star": "表态"
+    },
+    {
       "type": "proof",
       "person": "Jarosław Błasiok, Jeffrey Champion, Valerio Cini, Paul Lou, Giulio Malavolta",
       "platform": "Hexagon",
@@ -997,6 +1038,7 @@
       "time_source": "接口",
       "id": "2668d97f26f7",
       "person_title": "菲尔兹奖得主（2006）",
+      "star": "表态",
       "fields": true
     },
     {
@@ -1749,6 +1791,7 @@
       "time_source": "接口",
       "id": "68dfe6207217",
       "person_title": "菲尔兹奖得主（2014）",
+      "star": "新论文",
       "fields": true
     },
     {
@@ -1851,6 +1894,7 @@
       "time_source": "接口",
       "id": "7eb6e0248095",
       "person_title": "菲尔兹奖得主（2014）",
+      "star": "新论文",
       "fields": true
     },
     {
@@ -2056,6 +2100,7 @@
       "time_source": "接口",
       "id": "322e3bef09de",
       "person_title": "菲尔兹奖得主（1998）",
+      "star": "表态",
       "fields": true
     },
     {
@@ -2366,6 +2411,7 @@
       "time_source": "接口",
       "id": "cd470c910caf",
       "person_title": "菲尔兹奖得主（1998）",
+      "star": "表态",
       "fields": true
     },
     {
@@ -2483,6 +2529,22 @@
       "id": "8803d0350542"
     },
     {
+      "platform": "媒体采访",
+      "time_source": "页面",
+      "type": "stance",
+      "person": "David Baker",
+      "title_zh": "诺奖得主大卫·贝克就《自然》论文数据异常致歉：AI 筛查发现部分数字像是随机生成的",
+      "summary_zh": "被点名的是他实验室 2026 年 5 月的蛋白质设计论文，涉及两张图。贝克说正在彻查，会公布出错经过；12 月 14 日已贴出更正数据。筛查只是线索，不等于认定造假。",
+      "text_en": "I am very concerned about the data abnormalities found in one of our papers.",
+      "url": "https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/",
+      "time": "2026-12-16T16:26:57Z",
+      "time_evidence": "article:published_time 2026-12-16T16:26:57+00:00",
+      "id": "9a7bb05c9353",
+      "person_title": "诺贝尔化学奖得主（2024），蛋白质设计",
+      "star": "表态",
+      "prize": true
+    },
+    {
       "type": "stance",
       "person": "Abhishek Saha",
       "platform": "Proofs and Prompts",
@@ -2572,6 +2634,7 @@
       "verify": "claimed",
       "id": "be542f1def6f",
       "person_title": "菲尔兹奖得主（2014）",
+      "star": "新论文",
       "fields": true
     },
     {
@@ -2642,6 +2705,7 @@
       },
       "id": "30007bf2b851",
       "person_title": "菲尔兹奖得主（1998）",
+      "star": "表态",
       "fields": true
     },
     {
@@ -2670,6 +2734,7 @@
       "verify": "claimed",
       "id": "242be369999a",
       "person_title": "菲尔兹奖得主（2014）",
+      "star": "新论文",
       "fields": true
     },
     {
@@ -2825,7 +2890,9 @@
       "time": "2026-12-15T18:45:41Z",
       "platform": "Hexagon",
       "time_source": "接口",
-      "id": "9a16250b878b"
+      "id": "9a16250b878b",
+      "person_title": "Thomas Hales：证明开普勒猜想",
+      "star": "新论文"
     },
     {
       "type": "bio",
@@ -3136,7 +3203,10 @@
       "title_zh": "创业者用 Claude 七周扫了上百万篇论文，揪出 700 多篇疑似假数据，诺奖得主 Baker 有 3 篇在列",
       "summary_zh": "据 STAT 报道，27 岁的 Derik Kauffman 用 Claude 等 AI 工具做的分析，找出 500 篇数据由随机数生成、却当作真实实验结果发表的同行评审论文，其中 168 篇在 Nature Communications。2024 年诺贝尔化学奖得主 David Baker 今年 5 月的一篇 Nature 论文被点名，另有两篇随后被他人指出。目前只是被标记，尚无结论。",
       "text_en": "I would expect thousands more of these findings in the coming weeks.",
-      "id": "200016b61f53"
+      "id": "200016b61f53",
+      "person_title": "David Baker：诺贝尔化学奖得主（2024），蛋白质设计",
+      "star": "表态",
+      "prize": true
     },
     {
       "type": "stance",
@@ -3264,6 +3334,7 @@
       "platform": "arXiv",
       "id": "68a72f74d3ee",
       "person_title": "菲尔兹奖得主（2006）",
+      "star": "新论文",
       "fields": true
     },
     {
@@ -3517,87 +3588,6 @@
       "verify": "claimed",
       "time": "2026-12-14T07:45:38Z",
       "id": "74e439ea4c04"
-    },
-    {
-      "type": "proof",
-      "person": "Ryan Alweiss",
-      "platform": "Hexagon",
-      "title_zh": "Katznelson 问题有了否定答案，作者注明“100% 由 AI 生成”",
-      "summary_zh": "问题问的是：整数集合的两种“回归”性质是否一回事。Alweiss 提供题目，Codex 写出全文。页面标注：只有 AI 检查过，没有人核对。",
-      "text_en": "100% AI-generated by Codex (GPT-6.3 Astra Persistent).",
-      "url": "https://hexagonmath.org/2612.01885",
-      "time_source": "接口",
-      "verify": "claimed",
-      "time": "2026-12-14T07:15:51Z",
-      "id": "f5b391adf08f"
-    },
-    {
-      "type": "proof",
-      "person": "Gabriel Conant, James Freitag, Matthew Harrison-Trainor, Caroline Terry",
-      "platform": "Hexagon",
-      "title_zh": "四位逻辑学者贴出 ChatGPT 的论证：Vaught 猜想在一阶逻辑里是错的",
-      "summary_zh": "他们把今年已有的无穷逻辑反例转移到了普通的一阶逻辑。作者说论证由 ChatGPT 6.3 Astra 给出，目前很难读，会尽快写一个好读的版本。附有 Lean 代码，人只核对并理解了部分内容。",
-      "text_en": "This is a ChatGPT-produced argument that Vaught's conjecture is false in first-order logic.",
-      "url": "https://hexagonmath.org/2612.01919",
-      "time_source": "接口",
-      "verify": "claimed",
-      "time": "2026-12-14T07:15:34Z",
-      "id": "762e9552c0e8"
-    },
-    {
-      "type": "proof",
-      "person": "西岡暁（Akatsuki Nishioka）",
-      "platform": "Hexagon",
-      "title_zh": "东京科学大学西冈晓与 ChatGPT：求出能盖住所有“直径 1”图形的最小盖子",
-      "summary_zh": "勒贝格万能覆盖问题的“只许平移、不许转动”版本，作者说至少从 1980 年起悬而未决。答案是切掉角的单位正方形，面积约 0.988。作者写明：宽度为 1 的情形他完全理解，其余部分的技术估计还没全部过一遍。Lean 形式化由 ChatGPT 生成，正邀请他人独立审查。",
-      "text_en": "The proof was developed through an iterative collaboration between the author and ChatGPT.",
-      "url": "https://hexagonmath.org/2612.01956",
-      "time_source": "接口",
-      "event": {
-        "label": "手稿写于",
-        "date": "2026-11-23"
-      },
-      "verify": "claimed",
-      "time": "2026-12-14T06:17:05Z",
-      "id": "c8fe67b89ec7"
-    },
-    {
-      "type": "proof",
-      "person": "Liang Zhang, Xiaohua (Michael) Xuan",
-      "platform": "Hexagon",
-      "title_zh": "斯梅尔 18 个世纪难题里的第 5 题，有人提出证明",
-      "summary_zh": "问题问的是：二元多项式方程有没有整数解，能否在指数时间内判定。论证依赖 OpenAI 尚未经同行评审的 Vojta 猜想预印本。正文由人和 AI 合写，作者说全部内容已核对。",
-      "text_en": "We propose a proof based on the single-target obstruction in OpenAI's preprint on Vojta's conjecture.",
-      "url": "https://hexagonmath.org/2612.01954",
-      "time_source": "接口",
-      "verify": "claimed",
-      "time": "2026-12-14T06:16:49Z",
-      "id": "0e1eb69e5f49"
-    },
-    {
-      "type": "news",
-      "person": "Timothy Chow",
-      "platform": "MathOverflow",
-      "title_zh": "Timothy Chow：指数时间假设（ETH）也被 AI 宣布推翻",
-      "summary_zh": "他在 MathOverflow 上补充：ETH 在通信复杂性和参数复杂性里有大量有趣推论，但 Anthropic 和 OpenAI 最近都宣布了反证。",
-      "text_en": "But of course, both Anthropic and OpenAI recently announced a disproof of ETH.",
-      "url": "https://mathoverflow.net/a/519680",
-      "time": "2026-12-14T04:01:57Z",
-      "time_source": "接口",
-      "id": "56194604d437"
-    },
-    {
-      "type": "proof",
-      "person": "Tokuhiro Eto",
-      "platform": "Hexagon",
-      "title_zh": "有人写出 OpenAI 的 abc 证明导读，并重新编译核验了一遍",
-      "summary_zh": "文章以 Mason–Stothers 定理为模型，解释“算术张量几何”如何证明整数上的 abc 猜想。正文主要由 AI 生成，人核对了部分内容。",
-      "text_en": "Its model is the Mason–Stothers theorem.",
-      "url": "https://hexagonmath.org/2612.01760",
-      "time": "2026-12-14T03:19:41Z",
-      "time_source": "接口",
-      "verify": "lean",
-      "id": "65edf252beda"
     }
   ]
 }

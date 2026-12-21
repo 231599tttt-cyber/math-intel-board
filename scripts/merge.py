@@ -6,6 +6,7 @@ import argparse, datetime as dt, hashlib, html, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REQ = ["type", "person", "platform", "title_zh", "summary_zh", "text_en", "url", "time", "time_source"]
 VERIFY = {"claimed", "lean", "expert", "refuted"}
+MOVES = ("新论文", "演讲访谈", "去向", "新项目", "获奖")  # 大佬动向的细分；表态沿用 stance
 web = lambda u: isinstance(u, str) and u.startswith(("https://", "http://"))
 
 DAY = re.compile(r"\d{4}-\d\d-\d\d")
@@ -18,7 +19,7 @@ def when(s):
 def check(i, now, hours, cand):
     e = [f"缺少 {k}" for k in REQ if not (isinstance(i.get(k), str) and i[k].strip())]
     if e: return e
-    if i["type"] not in ("stance", "news", "proof", "bio", "echo"): e.append("type 只能是 stance/news/proof/bio/echo")
+    if i["type"] not in ("stance", "news", "proof", "bio", "echo", "move"): e.append("type 只能是 stance/news/proof/bio/echo/move")
     if not web(i["url"]): e.append("url 不是网页链接")
     try:
         t = when(i["time"]); a = (now - t).total_seconds() / 3600; day = bool(DAY.fullmatch(i["time"]))
@@ -30,6 +31,8 @@ def check(i, now, hours, cand):
         if a < -0.1: e.append("时间在未来")
         if a > hours: e.append(f"已过 {a:.1f} 小时，超出 {hours:g} 小时窗口")
     except ValueError as x: e.append(f"time 无效: {x}")
+    if i["type"] == "move" and not any(p.get("star") for p in people(i)): e.append("move 只收重点名单（people.json 里标 star）的人")
+    if (i["type"] == "move" or "move" in i) and i.get("move") not in MOVES: e.append("move 必须写: " + "/".join(MOVES))
     v = i.get("event")
     if v and not (isinstance(v, dict) and v.get("label") and DAY.fullmatch(v.get("date") or "")): e.append("event 要写 label 和 date（YYYY-MM-DD）")
     if i["type"] == "proof" and i.get("verify") not in VERIFY: e.append("proof 必须写 verify: " + "/".join(sorted(VERIFY)))
@@ -39,14 +42,22 @@ def check(i, now, hours, cand):
     return e
 
 PEOPLE = {n.lower(): p for p in json.loads((ROOT / "data/people.json").read_text(encoding="utf-8")) for n in [p["name"], *p.get("alias", [])]}
+def people(i): return list({p["name"]: p for n in re.split(r"[,，、（）()]", i["person"]) if (p := PEOPLE.get(n.strip().lower()))}.values())
+def kind(i):
+    """大佬动向里归哪一类。没写 move 的旧条目按类型和平台推断。"""
+    if i.get("move"): return i["move"]
+    if i["type"] == "proof" or (i["type"] == "news" and i["platform"] in ("arXiv", "Hexagon")): return "新论文"
+    if i["type"] == "news" and i["platform"] in ("媒体采访", "YouTube"): return "演讲访谈"
+    return "表态"
 def titles(items):
     """按 data/people.json 给人物补头衔。只做整名匹配，多位作者逐个查；查不到就不写。"""
     for i in items:
-        i.pop("person_title", None); i.pop("fields", None); i.pop("prize", None); names = [x.strip() for x in re.split(r"[,，、（）()]", i["person"])]
-        hit = list({p["name"]: p for n in names if (p := PEOPLE.get(n.lower()))}.values())
+        i.pop("person_title", None); i.pop("fields", None); i.pop("prize", None); i.pop("star", None)
+        hit = people(i)
         if not hit: continue
         many = len([n for n in re.split(r"[,，、]", i["person"]) if n.strip()]) > 1
         i["person_title"] = "；".join((p["name"] + "：" if many else "") + p["title"] for p in hit)
+        if i["type"] != "echo" and any(p.get("star") for p in hit): i["star"] = kind(i)
         if any("fields" in p for p in hit): i["fields"] = True
         if any("prize" in p for p in hit): i["prize"] = True
 
@@ -57,11 +68,12 @@ def render(feed):
     tm = lambda s: s + "（只有日期，钟点不明）" if DAY.fullmatch(s) else when(s).astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     tag = {"claimed": "仅声称", "lean": "Lean 已通过", "expert": "专家已核", "refuted": "有漏洞或已撤回"}
     out = []
-    for k, name in (("stance", "人物表态"), ("news", "数学家本人"), ("proof", "AI 证明"), ("bio", "生物学"), ("echo", "旧话印证")):
-        L = [i for i in feed["items"] if i["type"] == k]; out.append(f"<h2>{name}（{len(L)} 条）</h2>")
+    for k, name in (("move", "大佬动向"), ("stance", "人物表态"), ("news", "数学家本人"), ("proof", "AI 证明"), ("bio", "生物学"), ("echo", "旧话印证")):
+        L = [i for i in feed["items"] if (i.get("star") if k == "move" else i["type"] == k)]; out.append(f"<h2>{name}（{len(L)} 条）</h2>")
         if not L: out.append("<p>暂无内容。</p>")
         for i in L:
             m = [i["person"] + (f"（{i['person_title']}）" if i.get("person_title") else ""), i["platform"], "原文发布 " + tm(i["time"])]
+            if k == "move": m.append("类别：" + i["star"])
             if i.get("event"): m.append(f"{i['event']['label']} {i['event']['date']}")
             if i.get("verify"): m.append("核实状态：" + tag.get(i["verify"], i["verify"]))
             out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>")
