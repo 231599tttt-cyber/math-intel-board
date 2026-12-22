@@ -1,12 +1,83 @@
 {
- "checked_at": "2026-12-22T03:48:59Z",
+ "checked_at": "2026-12-22T11:20:50Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
  ],
  "items": [
+  {
+   "time": "2026-12-22T10:24:59Z",
+   "platform": "博客",
+   "source": "Kevin Buzzard（Xena）",
+   "author": "xenaproject",
+   "title": "The Langlands Lab",
+   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+   "first_seen": "2026-12-22T11:20:50Z"
+  },
+  {
+   "time": "2026-12-22T08:59:32Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record #1399 (41b), which arrived mid-pass and was verified",
+   "url": "https://github.com/teorth/optimizationproblems/commit/7478b96780fcf1a28d30d994c48aa4adf34c3a1d",
+   "first_seen": "2026-12-22T11:20:50Z"
+  },
+  {
+   "time": "2026-12-22T08:57:37Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the 22 Dec scheduled pass in the deferred queue",
+   "url": "https://github.com/teorth/optimizationproblems/commit/04d8498331cd67aee2b8d8d8bdc39c00b3d9833a",
+   "first_seen": "2026-12-22T11:20:50Z"
+  },
+  {
+   "time": "2026-12-22T08:51:24Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1397: 50a lower bound 1564509/2500000 = 0.6258036* [Tir2026-50a-v2]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/2ea5861d196faecf7d630c18838dfb03c2ff46dc",
+   "first_seen": "2026-12-22T11:20:50Z"
+  },
+  {
+   "time": "2026-12-22T08:51:03Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1396: 104a lower bound 30729/100000 = 0.30729* [Tir2026-104a-v3]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/23e5ca95157b65700f51f3c4e2815ac378e7ca51",
+   "first_seen": "2026-12-22T11:20:50Z"
+  },
+  {
+   "time": "2026-12-22T08:50:18Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1394: 10b upper bound 1.40489687* [Tir2026-10b-v3]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/8fe0eada129597d7cf49d91b6c479e17bf49444a",
+   "first_seen": "2026-12-22T11:20:50Z"
+  },
+  {
+   "time": "2026-12-22T07:57:37Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Nakul Tiruviluamala",
+   "title": "50a: lower bound 1564509/2500000 = 0.6258036*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/41990c135944e3bd032b8729473f32059aba1421",
+   "first_seen": "2026-12-22T11:20:50Z"
+  },
+  {
+   "time": "2026-12-22",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Yudovich’s Floquet completeness conjecture fails on the two-torus",
+   "url": "https://anonymath.ai/papers/WPY4RX54Y5M0",
+   "first_seen": "2026-12-22T11:20:50Z"
+  },
   {
    "time": "2026-12-21T21:14:51Z",
    "platform": "博客",
@@ -23,60 +94,6 @@
    "author": "Erica Klarreich",
    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T16:24:06Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "MAINTENANCE: record the 21 Dec 23b marker decision and the #1354 application",
-   "url": "https://github.com/teorth/optimizationproblems/commit/6bea031e084b9550fbbbd6401fd12701be38f753",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T16:23:24Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1354: 5a all-N bound h(N) <= N^{1/2} + (2 sqrt2/3) N^{1/4} + 4/9 [Vos26]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/0f7d46f538222c59257ee5c93bea30ee1cc71ff0",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T16:23:07Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1246: 23b lower bound 1/4* [Mar2026], [Kol2026], [Tir2026-23b-v2]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/dc4a07fbc05a72a51e2d3dfe70fc5f3a7104114b",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T16:15:05Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1236: 70a consolidation, upper 1.7419* [Tir2026-70a-v2]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/f036405a22521de8925266b66cde01616cd55c3c",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T16:14:27Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1367: 45a lower bound 0.10834 [Du2026-45a], Palomar",
-   "url": "https://github.com/teorth/optimizationproblems/commit/689b36772d39a6e6b5a15b6089d18831079f1f65",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T16:13:53Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1364: 97a lower bound 10^10/11750175505 [Du2026-97a] cleared, Palomar",
-   "url": "https://github.com/teorth/optimizationproblems/commit/03acadf066b136a9b76c48668b54eb129eb2bd62",
    "first_seen": "2026-12-21T22:29:45Z"
   },
   {
@@ -222,6 +239,15 @@
    "title": "Two shear measurements and the divisor Tate conjecture for surfaces",
    "url": "https://anonymath.ai/papers/VWPVQRFKHT9M",
    "first_seen": "2026-12-20T19:15:30Z"
+  },
+  {
+   "time": "2026-12-19T17:23:58Z",
+   "platform": "YouTube",
+   "source": "Quanta Magazine",
+   "author": "Quanta Magazine",
+   "title": "The Year Mathematics Changed Forever",
+   "url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
+   "first_seen": "2026-12-22T11:20:50Z"
   },
   {
    "time": "2026-12-19T15:00:00Z",
