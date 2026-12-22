@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:01:28Z",
+  "updated_at": "2026-12-22T01:01:45Z",
   "items": [
     {
       "type": "proof",
@@ -70,9 +70,9 @@
       "move": "新项目",
       "person": "Noam Brown",
       "platform": "媒体采访",
-      "title_zh": "德州扑克 AI 之父 Noam Brown：我读博花了 6 年研究的扑克机器人，GPT-Ada 一个周末就做出了更强的",
-      "summary_zh": "他在 OpenAI 工作。据他公布的数字，新机器人每百手赢 GTO Wizard v2 约 2.1 个大盲；模型还做通了他当年已经放弃的一个思路。他说打算开源一个版本。目前都是他自己的说法，外界还没有验证。",
-      "text_en": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada made a better one in a weekend.",
+      "title_zh": "OpenAI 的 Noam Brown：我读博花了 6 年研究的扑克机器人，GPT-Ada 一个周末就做出了更强的",
+      "summary_zh": "据他公布的数字，新机器人每百手赢 GTO Wizard v2 约 2.1 个大盲；模型还做通了他当年已经放弃的一个思路。他说打算开源一个版本。目前都是他自己的说法，外界还没有验证。",
+      "text_en": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend.",
       "url": "https://news.sulat.com/2026/12/22/openai-voyager/",
       "time": "2026-12-21T18:20:00Z",
       "time_source": "页面",
@@ -98,7 +98,7 @@
       "type": "stance",
       "person": "Russell Impagliazzo",
       "platform": "媒体采访",
-      "title_zh": "指数时间假设的提出者 Impagliazzo：得知它被 AI 推翻时“我非常恐慌”，下一个假设也撑不到春天",
+      "title_zh": "指数时间假设提出者之一 Impagliazzo：得知它被 AI 推翻时“我非常恐慌”，下一个假设也撑不到春天",
       "summary_zh": "《量子杂志》长文讲述 10 月 OpenAI 和 Anthropic 推翻 ETH 的经过。他说一大套建立在它上面的理论都塌了，“我们回到了原点”。四根“难度支柱”只剩正交向量假设一根，他猜这根也快倒了。MIT 的 Vassilevska Williams 说：“我们得重新评估所有信念。”",
       "text_en": "My guess is orthogonal vectors won’t last until spring.",
       "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
@@ -128,7 +128,7 @@
       "person": "alkjfao",
       "platform": "GitHub",
       "title_zh": "多柱汉诺塔最少要走几步？悬了几十年的 Frame–Stewart 猜想给出 Lean 证明，已被标为“已解决”",
-      "summary_zh": "柱子多于三根时，大家一直用一种固定办法搬盘子，但没人能证明它在任意柱数下都最快。这位日本开发者借助 AI 给出了证明，谷歌 DeepMind 的猜想库 12 月 21 日收录。作者注明还没有独立的人工审查。",
+      "summary_zh": "柱子多于三根时，大家一直用一种固定办法搬盘子，但没人能证明它在任意柱数下都最快。这位开发者借助 AI 给出了证明，谷歌 DeepMind 的猜想库 12 月 21 日收录。作者注明还没有独立的人工审查。",
       "text_en": "I proved the general Frame–Stewart conjecture in Lean and would like to mark it as solved in Formal Conjectures.",
       "url": "https://github.com/google-deepmind/formal-conjectures/commit/a24a8eaccb23a848f401cf749182bcf0ea3b0780",
       "time": "2026-12-21T16:16:52Z",
