@@ -1,12 +1,92 @@
 {
- "checked_at": "2026-12-23T07:04:52Z",
+ "checked_at": "2026-12-23T20:01:16Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
-  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0"
+  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
  ],
  "items": [
+  {
+   "time": "2026-12-23T15:18:59Z",
+   "platform": "媒体采访",
+   "source": "Quanta Magazine",
+   "author": "Emily Buder",
+   "title": "The Year Mathematics Changed Forever",
+   "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T15:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "“Be a Grothendieck!”—On AI and Mathematics",
+   "url": "https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T12:00:00Z",
+   "platform": "Proofs and Prompts",
+   "source": "全部文章",
+   "author": "Proofs Prompts",
+   "title": "Who turned mathematics into a benchmark?",
+   "url": "https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T09:15:42Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the 23 Dec scheduled pass in the deferred queue",
+   "url": "https://github.com/teorth/optimizationproblems/commit/7ff9fcd4966d3843f076be4083b03a1cf319efc3",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T09:05:48Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1391: 90a consolidation, upper bound 12899* [Zhou2026-90a-v2], carrying #1398",
+   "url": "https://github.com/teorth/optimizationproblems/commit/b56304860d56975cd985202964c7ae6b73acc1a8",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T08:56:48Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1428: 57a lower bound 471/1000 = 0.471* for Bloch's constant [Choi2026-57a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/8955e6e4a1f8d342c9aa996738096375a2e71c05",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T08:56:29Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1424: 47a lower bound > 1.7085241729946* [Tir2026-47a-v5]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/602f1a40fad111a80eaa92da1524294bdaf12286",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T08:55:56Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1422: 1a upper bound 1.502640212416471052* [Geb2026K]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/da0eb48f3f78e0313e134d5a1f91fb56e0735cb2",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T08:55:32Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1419: 10c upper bound 2.69668845* [Smi2026-10cB], and orders 13, 14, 16",
+   "url": "https://github.com/teorth/optimizationproblems/commit/fd6fb67b4d68bea0fc68a9742e0738fe8a65637d",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
   {
    "time": "2026-12-23T00:09:59Z",
    "platform": "GitHub",
@@ -15,6 +95,33 @@
    "title": "data: 872 and 1017 Lean (formal-conjectures links); 985 last_update to page date; maintenance: update deferred queue",
    "url": "https://github.com/teorth/erdosproblems/commit/7a51fa1f4f083c82c1855cca5007e551296bc1fa",
    "first_seen": "2026-12-23T00:20:40Z"
+  },
+  {
+   "time": "2026-12-23",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Constant-thin perfect matchings",
+   "url": "https://anonymath.ai/papers/BAQA0FGD4FQG",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Logarithmic distortion for ordinal matching",
+   "url": "https://anonymath.ai/papers/EFD6MAE9N651",
+   "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "For a Few Moments More",
+   "url": "https://anonymath.ai/papers/PQ16WFES9DQ5",
+   "first_seen": "2026-12-23T20:01:16Z"
   },
   {
    "time": "2026-12-22T21:26:43Z",
@@ -59,60 +166,6 @@
    "author": "xenaproject",
    "title": "The Langlands Lab",
    "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-   "first_seen": "2026-12-22T11:20:50Z"
-  },
-  {
-   "time": "2026-12-22T08:59:32Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record #1399 (41b), which arrived mid-pass and was verified",
-   "url": "https://github.com/teorth/optimizationproblems/commit/7478b96780fcf1a28d30d994c48aa4adf34c3a1d",
-   "first_seen": "2026-12-22T11:20:50Z"
-  },
-  {
-   "time": "2026-12-22T08:57:37Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the 22 Dec scheduled pass in the deferred queue",
-   "url": "https://github.com/teorth/optimizationproblems/commit/04d8498331cd67aee2b8d8d8bdc39c00b3d9833a",
-   "first_seen": "2026-12-22T11:20:50Z"
-  },
-  {
-   "time": "2026-12-22T08:51:24Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1397: 50a lower bound 1564509/2500000 = 0.6258036* [Tir2026-50a-v2]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/2ea5861d196faecf7d630c18838dfb03c2ff46dc",
-   "first_seen": "2026-12-22T11:20:50Z"
-  },
-  {
-   "time": "2026-12-22T08:51:03Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1396: 104a lower bound 30729/100000 = 0.30729* [Tir2026-104a-v3]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/23e5ca95157b65700f51f3c4e2815ac378e7ca51",
-   "first_seen": "2026-12-22T11:20:50Z"
-  },
-  {
-   "time": "2026-12-22T08:50:18Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1394: 10b upper bound 1.40489687* [Tir2026-10b-v3]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/8fe0eada129597d7cf49d91b6c479e17bf49444a",
-   "first_seen": "2026-12-22T11:20:50Z"
-  },
-  {
-   "time": "2026-12-22T07:57:37Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Nakul Tiruviluamala",
-   "title": "50a: lower bound 1564509/2500000 = 0.6258036*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/41990c135944e3bd032b8729473f32059aba1421",
    "first_seen": "2026-12-22T11:20:50Z"
   },
   {
@@ -171,21 +224,12 @@
   },
   {
    "time": "2026-12-22",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Degree thresholds for tight Hamilton cycles",
-   "url": "https://anonymath.ai/papers/N9PQSKCQS469",
-   "first_seen": "2026-12-22T19:09:09Z"
-  },
-  {
-   "time": "2026-12-22",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Yudovich’s Floquet completeness conjecture fails on the two-torus",
-   "url": "https://anonymath.ai/papers/WPY4RX54Y5M0",
-   "first_seen": "2026-12-22T11:20:50Z"
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Al-Jiddah Conjecture 7.1(a): convergence of smoothed birth fronts to volume-time leaves",
+   "url": "https://vibemathed.com/problem/al-jiddah-conjecture-7-1-a-convergence-of-smoothed-birth-fronts-in-the-slab-sett",
+   "first_seen": "2026-12-23T20:01:16Z"
   },
   {
    "time": "2026-12-21T21:14:51Z",
@@ -234,39 +278,12 @@
   },
   {
    "time": "2026-12-21",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "The sharp guarantee for selling two independent goods separately",
-   "url": "https://anonymath.ai/papers/H49CFV15DZEM",
-   "first_seen": "2026-12-21T14:55:12Z"
-  },
-  {
-   "time": "2026-12-21",
    "platform": "官方主页",
    "source": "望月新一 最新情報",
    "author": "望月新一",
    "title": "・（ 論文 ）新論文を掲載： Topics surrounding the arithmeticity of the Grothendieck-Teichmuller group. ・（ 論文 ）修正版を掲載（文献リストを更新し、Theo",
    "url": "https://www.kurims.kyoto-u.ac.jp/~motizuki/news-japanese.html#2026-12-21",
    "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T15:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
-   "url": "https://proofsandprompts.com/2026/12/20/un-cri-de-coeur-chiffre-why-restricting-llm-usage-for-cryptography-research-is-bad/",
-   "first_seen": "2026-12-20T19:15:30Z"
-  },
-  {
-   "time": "2026-12-20T12:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "The Industrialization of Mathematics",
-   "url": "https://proofsandprompts.com/2026/12/20/the-industrialization-of-mathematics/",
-   "first_seen": "2026-12-20T14:20:59Z"
   }
  ]
 }
