@@ -79,10 +79,17 @@ def render(feed):
             out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>")
             if i.get("then"): t = i["then"]; out.append(f"<p>当年说过（{h(t['date'])}）：{h(t['quote_zh'])}<br>{h(t['quote_en'])}<br>{a(t['url'], '当年出处')}</p>")
             out.append(f"<blockquote>{h(i['text_en'])}</blockquote><p>原文：{a(i['url'], i['url'])}</p></article>")
+    M = feed.get("meetings") or []
+    if M:
+        out.append(f"<h2>会议讲座（未来 30 天，{len(M)} 场）</h2><p>只收本人到场发言的活动，定时自动核对主办方原页。时间带主办方所在时区。</p>")
+        for m in M:
+            t = m["start"] + ("" if DAY.fullmatch(m["start"]) else f"（{tm(m['start'])}）") + (f" 至 {m['end']}" if m.get("end") else "")
+            out.append(f"<article><h3>{h(m['title_zh'] or m['title'])}</h3><p>{h('｜'.join(x for x in (m['person'] + '（' + m['person_title'] + '）', m['kind'], '与 AI 有关' if m['ai'] else '', '官方日程有改动，待核对' if m.get('recheck') else '') if x))}</p>"
+                       f"<p>时间：{h(t)}<br>地点：{h(m['place'])}<br>主办：{h(m['org'])}</p><p>{h(m['why_zh'])}</p><p>原题：{h(m['title'])}<br>原文：{a(m['url'], m['url'])}</p></article>")
     wf = ROOT / "data/watch.json"
     if wf.exists():
         w = json.loads(wf.read_text(encoding="utf-8")); W = w.get("items", [])[:30]
-        out.insert(0, f"<h2>刚刚更新：自动巡查（{len(W)} 条，未经人工核实）</h2><p>每小时自动检查重点来源，上次巡查：{tm(w['checked_at'])}。下面是原始提醒，正式内容以后面各栏为准。</p>"
+        out.insert(0, f"<h2>刚刚更新：自动巡查（{len(W)} 条，未经人工核实）</h2><p>定时自动检查重点来源，上次巡查：{tm(w['checked_at'])}。下面是原始提醒，正式内容以后面各栏为准。</p>"
                    + ("<ul>" + "".join(f"<li>{h(tm(x['time']))}｜{h(x['platform'])}/{h(x['source'])}｜{a(x['url'], x['title'])}</li>" for x in W) + "</ul>" if W else "<p>暂无新动态。</p>"))
     up = f"抓取时间：{tm(feed['updated_at'])}。" if feed["updated_at"] else "还没有抓取过。"
     return ('<!DOCTYPE html>\n<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>数学情报：文字版</title>'
@@ -107,7 +114,7 @@ def main():
         i["id"] = hashlib.sha1("|".join(key(i)).encode()).hexdigest()[:12]; d[key(i)] = i
     keep = [i for i in d.values() if now - when(i["time"]) <= dt.timedelta(days=a.keep_days)]
     titles(keep); keep.sort(key=lambda i: when(i["time"]), reverse=True)
-    feed = {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": keep}
+    feed = {**feed, "updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": keep}  # 保留 meetings 等其他字段
     f.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"); page.write_text(render(feed), encoding="utf-8")
     print(f"合并 {len(new)} 条（新增 {len(d) - before}），现有 {len(keep)} 条")
 if __name__ == "__main__": main()

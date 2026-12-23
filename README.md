@@ -14,7 +14,10 @@
 ```
 python scripts/fetch_candidates.py --hours 24 --out candidates.json
 python scripts/merge.py new_items.json --candidates candidates.json
+python scripts/meetings.py --write
 ```
+
+最后一条更新「会议讲座」：读 `data/meeting_sources.json` 里的日历、播客和人工核实过的活动，重新核对主办方原页，写进 `feed.json` 的 `meetings`。
 
 人物头衔在 `data/people.json`，合并时自动写进条目的 `person_title`。
 

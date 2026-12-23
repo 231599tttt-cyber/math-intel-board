@@ -1,7 +1,8 @@
 name: 每小时自动巡查
 on:
   schedule:
-    - cron: "7 * * * *"
+    # GitHub 忙的时候会漏掉定时任务，实际隔几小时才跑一次。所以多排几次，50 分钟内跑过的就跳过
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,16 +18,32 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: 一小时内跑过就跳过
+        id: due
+        run: |
+          python - >> "$GITHUB_OUTPUT" <<'PY'
+          import datetime as d, json
+          t = d.datetime.fromisoformat(json.load(open("data/watch.json", encoding="utf-8"))["checked_at"].replace("Z", "+00:00"))
+          print("run=" + ("true" if "${{ github.event_name }}" != "schedule" or d.datetime.now(d.timezone.utc) - t > d.timedelta(minutes=50) else "false"))
+          PY
+      - name: 核对会议讲座
+        if: steps.due.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          PYTHONUTF8: "1"
+        run: python scripts/meetings.py --write
       - name: 巡查重点来源
+        if: steps.due.outputs.run == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PYTHONUTF8: "1"
         run: python scripts/watch.py
       - name: 有新内容就提交
+        if: steps.due.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/watch.json read.html
+          git add data/watch.json data/feed.json read.html
           if git diff --cached --quiet; then echo "没有变化"; exit 0; fi
           git commit -m "自动巡查 $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
