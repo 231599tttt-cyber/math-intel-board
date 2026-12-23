@@ -1,11 +1,38 @@
 {
- "checked_at": "2026-12-22T19:09:09Z",
+ "checked_at": "2026-12-23T00:20:40Z",
  "hours": 72,
  "sources": 24,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-23T00:09:59Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "data: 872 and 1017 Lean (formal-conjectures links); 985 last_update to page date; maintenance: update deferred queue",
+   "url": "https://github.com/teorth/erdosproblems/commit/7a51fa1f4f083c82c1855cca5007e551296bc1fa",
+   "first_seen": "2026-12-23T00:20:40Z"
+  },
+  {
+   "time": "2026-12-22T21:26:43Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Tyler Wildberger",
+   "title": "Problem 833: record Palomar-registered Lean 4 formalization",
+   "url": "https://github.com/teorth/erdosproblems/commit/d8776b2b19efaa81074033dfaa1e21baf04ae707",
+   "first_seen": "2026-12-23T00:20:40Z"
+  },
+  {
+   "time": "2026-12-22T18:38:57Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Tyler Wildberger",
+   "title": "Problem 800: record Palomar-registered Lean 4 formalization",
+   "url": "https://github.com/teorth/erdosproblems/commit/b4266fcda49121307229a6b83c4d131dbf617157",
+   "first_seen": "2026-12-23T00:20:40Z"
+  },
   {
    "time": "2026-12-22T15:00:00Z",
    "platform": "Proofs and Prompts",
@@ -88,6 +115,33 @@
    "first_seen": "2026-12-22T11:20:50Z"
   },
   {
+   "time": "2026-12-22T06:07:54Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Tyler Wildberger",
+   "title": "Problem 381: pin formal_status.url to registered Palomar commit a601973abc71e3b361d15efcf1cb029a744bf16b",
+   "url": "https://github.com/teorth/erdosproblems/commit/33e19c6fbd3edf5399d8c3d6e39839b5ff7ba3bf",
+   "first_seen": "2026-12-23T00:20:40Z"
+  },
+  {
+   "time": "2026-12-22T06:06:56Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Tyler Wildberger",
+   "title": "Pin Palomar-registered formal_status.url entries to exact commit SHAs",
+   "url": "https://github.com/teorth/erdosproblems/commit/a60b701b569641818d3f2ecf0eba398c8c235166",
+   "first_seen": "2026-12-23T00:20:40Z"
+  },
+  {
+   "time": "2026-12-22T04:10:38Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdős problem 1008 to OEIS A403993",
+   "url": "https://github.com/teorth/erdosproblems/commit/502e413fa08ac3823e0d0ee3d1e0cb36d8d13067",
+   "first_seen": "2026-12-23T00:20:40Z"
+  },
+  {
    "time": "2026-12-22",
    "platform": "Anonymath",
    "source": "最新论文",
@@ -151,15 +205,6 @@
    "first_seen": "2026-12-21T22:29:45Z"
   },
   {
-   "time": "2026-12-21T15:45:27Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "manman4",
-   "title": "Link Erdős problem 1024 to OEIS A401266",
-   "url": "https://github.com/teorth/erdosproblems/commit/22b81975fb10c9c2f894b086ba1bd6253245faa6",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
    "time": "2026-12-21T15:00:00Z",
    "platform": "Proofs and Prompts",
    "source": "全部文章",
@@ -187,33 +232,6 @@
    "first_seen": "2026-12-21T05:16:29Z"
   },
   {
-   "time": "2026-12-21T02:59:04Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "TWildberger",
-   "title": "Problem 1012: record Palomar-registered Lean 4 formalization (PALOMAR-2026-12-20-000115)",
-   "url": "https://github.com/teorth/erdosproblems/commit/9c2d12ff9deb0b01f4c387a8e85b4f6619b14e75",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T02:58:59Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "TWildberger",
-   "title": "Problem 916: record Palomar-registered Lean 4 formalization (PALOMAR-2026-12-20-000034)",
-   "url": "https://github.com/teorth/erdosproblems/commit/446c508cc0b3ba47537cdf4ad5b5a73530d625c2",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T02:58:53Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "TWildberger",
-   "title": "Problem 320: record Palomar-registered Lean 4 formalization (PALOMAR-2026-12-20-000035)",
-   "url": "https://github.com/teorth/erdosproblems/commit/af426134ce6bcc97f39912e6f5ac103f6e6905b1",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
    "time": "2026-12-21",
    "platform": "Anonymath",
    "source": "最新论文",
@@ -229,24 +247,6 @@
    "author": "望月新一",
    "title": "・（ 論文 ）新論文を掲載： Topics surrounding the arithmeticity of the Grothendieck-Teichmuller group. ・（ 論文 ）修正版を掲載（文献リストを更新し、Theo",
    "url": "https://www.kurims.kyoto-u.ac.jp/~motizuki/news-japanese.html#2026-12-21",
-   "first_seen": "2026-12-20T23:21:37Z"
-  },
-  {
-   "time": "2026-12-20T21:20:03Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "teorth",
-   "title": "data: record formal_status Lean for 1198, linked by formal-conjectures",
-   "url": "https://github.com/teorth/erdosproblems/commit/54dc9ac3be27e86eecbdded8f60ea3c2520fcb7f",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-20T21:18:46Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "teorth",
-   "title": "maintenance: release #742, #759, #765, #766, #773 (now on Palomar); #739 held as partial; park #778",
-   "url": "https://github.com/teorth/erdosproblems/commit/75beb773dea85a2a3a95cfb6f7c4a0cc54ee175b",
    "first_seen": "2026-12-20T23:21:37Z"
   },
   {
