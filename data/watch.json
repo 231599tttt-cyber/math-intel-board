@@ -1,9 +1,10 @@
 {
- "checked_at": "2026-12-23T00:20:40Z",
+ "checked_at": "2026-12-23T07:04:52Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
+  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0"
  ],
  "items": [
   {
@@ -266,24 +267,6 @@
    "title": "The Industrialization of Mathematics",
    "url": "https://proofsandprompts.com/2026/12/20/the-industrialization-of-mathematics/",
    "first_seen": "2026-12-20T14:20:59Z"
-  },
-  {
-   "time": "2026-12-20T03:44:46Z",
-   "platform": "博客",
-   "source": "Terence Tao（陶哲轩）",
-   "author": "Terence Tao",
-   "title": "Lean kernel challenge – stage 1 report",
-   "url": "https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/",
-   "first_seen": "2026-12-20T07:54:17Z"
-  },
-  {
-   "time": "2026-12-20T01:14:40Z",
-   "platform": "GitHub",
-   "source": "OpenAI 数学证明",
-   "author": "Dan Roberts",
-   "title": "Add December 19 mathematics manuscripts and Lean formalizations",
-   "url": "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
-   "first_seen": "2026-12-20T01:48:06Z"
   }
  ]
 }
