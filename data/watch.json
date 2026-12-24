@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T14:09:37Z",
+ "checked_at": "2026-12-24T20:02:25Z",
  "hours": 72,
  "sources": 24,
  "errors": [
@@ -247,24 +247,6 @@
    "author": "Terence Tao",
    "title": "Frankenstein; or, What Not To Do When Creating New Gods",
    "url": "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T16:25:56Z",
-   "platform": "媒体采访",
-   "source": "Quanta Magazine",
-   "author": "Erica Klarreich",
-   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-   "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T15:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "The Three Futures of Mathematics",
-   "url": "https://proofsandprompts.com/2026/12/21/the-three-futures-of-mathematics/",
    "first_seen": "2026-12-21T22:29:45Z"
   }
  ]
