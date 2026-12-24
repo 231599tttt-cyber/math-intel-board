@@ -1,11 +1,74 @@
 {
- "checked_at": "2026-12-24T06:22:20Z",
+ "checked_at": "2026-12-24T14:09:37Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable"
+  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-24T12:26:56Z",
+   "platform": "博客",
+   "source": "加藤文元（note）",
+   "author": "",
+   "title": "数学の摩天楼とAIの道具箱――ブリコラージュ数学の創造性",
+   "url": "https://note.com/katobungen/n/n860a7e4a27cb",
+   "first_seen": "2026-12-24T14:09:37Z"
+  },
+  {
+   "time": "2026-12-24T09:03:36Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the 24 Dec scheduled pass",
+   "url": "https://github.com/teorth/optimizationproblems/commit/25e9ad2aa3e576a01d1b0b3842cfb8de92581ec7",
+   "first_seen": "2026-12-24T14:09:37Z"
+  },
+  {
+   "time": "2026-12-24T08:59:27Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Record four independent replays sitting unused in merged threads, markers kept",
+   "url": "https://github.com/teorth/optimizationproblems/commit/743ab360679324a9cd67a6d8dc60a621a273e832",
+   "first_seen": "2026-12-24T14:09:37Z"
+  },
+  {
+   "time": "2026-12-24T08:52:40Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1456: 109a: record the upper bound 0.6595027* [Gup2026-109a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/bb6823824c497ebf018f8e5447d7dc32eb92600f",
+   "first_seen": "2026-12-24T14:09:37Z"
+  },
+  {
+   "time": "2026-12-24T08:52:02Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1455: 1b: record the upper bound 0.380854836238248473341* [Maj2026-1b]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/5d56c1936de0a5e04374414426057d78a9638c07",
+   "first_seen": "2026-12-24T14:09:37Z"
+  },
+  {
+   "time": "2026-12-24T08:51:09Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1454: 111a: record the upper bound 300/11 = 27.2727273* [Gup2026-111a-v3]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/7e6e057affb5ca69a0b9db8c7081f918c24ebdca",
+   "first_seen": "2026-12-24T14:09:37Z"
+  },
+  {
+   "time": "2026-12-24T08:40:03Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Manan Gupta",
+   "title": "109a: upper bound 0.6595027* (from 0.66387*)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/9ae8191f364871cd6dd9b72d48db1657a5e04366",
+   "first_seen": "2026-12-24T14:09:37Z"
+  },
   {
    "time": "2026-12-24T04:20:52Z",
    "platform": "GitHub",
@@ -16,58 +79,22 @@
    "first_seen": "2026-12-24T06:22:20Z"
   },
   {
-   "time": "2026-12-24T04:17:39Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "MAINTENANCE, CONTRIBUTING: record the 23 Dec maintainer session",
-   "url": "https://github.com/teorth/optimizationproblems/commit/144a5078a8fff38638d0b29a8eb978769314a5c5",
-   "first_seen": "2026-12-24T06:22:20Z"
+   "time": "2026-12-24",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Sharp Bounds for Approximate Locally Decodable Codes via Gaussian Estimation",
+   "url": "https://anonymath.ai/papers/DWZ3J0NEYZFS",
+   "first_seen": "2026-12-24T14:09:37Z"
   },
   {
-   "time": "2026-12-24T04:16:29Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "progress.md: restore newest-first order among the 18-23 Dec entries",
-   "url": "https://github.com/teorth/optimizationproblems/commit/592266e0a03fd94f8d3ebd03acb85af6d8a014cf",
-   "first_seen": "2026-12-24T06:22:20Z"
-  },
-  {
-   "time": "2026-12-24T04:15:31Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "6a: round 65283/161507 to nearest beside \\approx (…582161, not …582160)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/b275b192abddb2060433a8ac9c308afdf2ecb1ac",
-   "first_seen": "2026-12-24T06:22:20Z"
-  },
-  {
-   "time": "2026-12-24T04:15:05Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1449: 4b: Record the Furstenberg–Sárközy upper bound of 0.9999872215",
-   "url": "https://github.com/teorth/optimizationproblems/commit/69a49659ae84d8630ca818f717153fd85d2078cf",
-   "first_seen": "2026-12-24T06:22:20Z"
-  },
-  {
-   "time": "2026-12-24T04:14:12Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1442: 57a: record the Lean-formalized Bloch lower bound 229/500 = 0.458 [Zeng2026-57a-458]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/82efd1f71a990486dc8ba88961ad5a77d8e65907",
-   "first_seen": "2026-12-24T06:22:20Z"
-  },
-  {
-   "time": "2026-12-24T04:13:35Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1451: 111a: new constant, maximum number of triangulations of a planar point set; upper bound 5879/210 = 27.9952...* (from 30)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/b68822e8e2c1f0a39e5d1fc5d3b7b88006fa43c1",
-   "first_seen": "2026-12-24T06:22:20Z"
+   "time": "2026-12-24",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "The Degree of Generalized Verschiebung in Arbitrary Rank and Genus",
+   "url": "https://anonymath.ai/papers/ZFXBVAAANW2A",
+   "first_seen": "2026-12-24T14:09:37Z"
   },
   {
    "time": "2026-12-23T17:19:00Z",
@@ -206,24 +233,6 @@
   },
   {
    "time": "2026-12-22",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "A Counterexample to Geller’s Conjecture on K2 Injectivity",
-   "url": "https://anonymath.ai/papers/JHEF8E66RGFR",
-   "first_seen": "2026-12-22T19:09:09Z"
-  },
-  {
-   "time": "2026-12-22",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Short proofs for long contractions",
-   "url": "https://anonymath.ai/papers/MZEW5RJXK6D8",
-   "first_seen": "2026-12-22T19:09:09Z"
-  },
-  {
-   "time": "2026-12-22",
    "platform": "证明核验",
    "source": "Vibemathed：AI 解题目录",
    "author": "",
@@ -257,15 +266,6 @@
    "title": "The Three Futures of Mathematics",
    "url": "https://proofsandprompts.com/2026/12/21/the-three-futures-of-mathematics/",
    "first_seen": "2026-12-21T22:29:45Z"
-  },
-  {
-   "time": "2026-12-21T12:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "A Stranger to My Own Proof",
-   "url": "https://proofsandprompts.com/2026/12/21/a-stranger-to-my-own-proof/",
-   "first_seen": "2026-12-21T14:55:12Z"
   }
  ]
 }
