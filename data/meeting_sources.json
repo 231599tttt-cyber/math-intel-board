@@ -126,6 +126,19 @@
    "name": "Masahito Yamazaki",
    "title": "东京大学教授，理论物理与数学",
    "zh": "山崎雅人"
+  },
+  {
+   "name": "Vint Cerf",
+   "title": "图灵奖得主（2004），互联网协议发明人",
+   "zh": "瑟夫",
+   "alias": [
+    "Vinton Cerf"
+   ]
+  },
+  {
+   "name": "Philippe Aghion",
+   "title": "诺贝尔经济学奖得主（2025）",
+   "zh": "阿吉翁"
   }
  ],
  "ambiguous": {
@@ -1397,6 +1410,92 @@
     ]
    ],
    "evidence": "6–8 Jan 2027，受邀讲者名单有 Masahito Yamazaki；日程未公布"
+  },
+  {
+   "people": [
+    "Vint Cerf"
+   ],
+   "kind": "圆桌对谈",
+   "title": "From the Internet to Advanced Intelligence",
+   "title_zh": "图灵奖得主瑟夫：从互联网到高级智能",
+   "start": "2027-01-19T14:45:00+01:00",
+   "end": "2027-01-19T15:05:00+01:00",
+   "tz": "Europe/Zurich",
+   "place": "达沃斯 Grandhotel Belvédère",
+   "org": "SUMMIT 333",
+   "url": "https://luma.com/be3rm8zh",
+   "ai": true,
+   "why_zh": "互联网协议的发明人谈怎样管住 AI，是当天 AI 安全茶会的开场对谈。要申请，票价很高。",
+   "time_source": "页面",
+   "verified_at": "2026-12-24T05:33:57Z",
+   "checks": [
+    [
+     "https://luma.com/be3rm8zh",
+     [
+      "Vint Cerf",
+      "From the Internet to Advanced Intelligence"
+     ]
+    ]
+   ],
+   "evidence": "2:45–3:05 · Opening fireside chat with Vint Cerf；活动日期 2027-01-19"
+  },
+  {
+   "people": [
+    "Philippe Aghion"
+   ],
+   "kind": "圆桌对谈",
+   "title": "Leading Industry at AI Speed: Building for Decades",
+   "title_zh": "诺贝尔奖得主阿吉翁：AI 跑得太快，做长期生意的工业怎么办",
+   "start": "2027-01-18T17:00:00+01:00",
+   "end": "2027-01-18T17:55:00+01:00",
+   "tz": "Europe/Zurich",
+   "place": "达沃斯 AI House，Promenade 67",
+   "org": "AI House Davos",
+   "url": "https://www.aihousedavos.com/program/cmx4t8p3b002sua3pt51rszvx",
+   "ai": true,
+   "why_zh": "他因研究创新怎样带来经济增长而得奖，这场谈 AI 时代的增长从哪里来。要登录申请。",
+   "time_source": "页面",
+   "verified_at": "2026-12-24T05:33:57Z",
+   "checks": [
+    [
+     "https://www.aihousedavos.com/program/cmx4t8p3b002sua3pt51rszvx",
+     [
+      "Philippe Aghion",
+      "Monday, January 18, 2027",
+      "17:00"
+     ]
+    ]
+   ],
+   "evidence": "Monday, January 18, 17:00–17:55"
+  },
+  {
+   "people": [
+    "Max Tegmark"
+   ],
+   "kind": "圆桌对谈",
+   "title": "Business and Pro-Human Values in the Next Phase of AI",
+   "title_zh": "MIT 泰格马克：AI 下一阶段，企业怎样站在人这一边",
+   "start": "2027-01-20T07:30:00+01:00",
+   "end": "2027-01-20T09:00:00+01:00",
+   "tz": "Europe/Zurich",
+   "place": "达沃斯 Human Change House，Promenade 63",
+   "org": "Human Change House",
+   "url": "https://davos2027.humanchange.com/speakers/max-tegmark",
+   "ai": true,
+   "why_zh": "与《社交困境》的哈里斯等人同台，只限受邀者。",
+   "time_source": "页面",
+   "verified_at": "2026-12-24T05:33:57Z",
+   "checks": [
+    [
+     "https://davos2027.humanchange.com/speakers/max-tegmark",
+     [
+      "Max Tegmark",
+      "Business and Pro-Human Values in the Next Phase of AI",
+      "Wednesday 20 January 2027, 07:30"
+     ]
+    ]
+   ],
+   "evidence": "Wednesday 20 January 2027, 07:30-09:00 CET, Invitation only"
   }
  ]
 }
