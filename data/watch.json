@@ -1,11 +1,83 @@
 {
- "checked_at": "2026-12-24T00:10:54Z",
+ "checked_at": "2026-12-24T06:22:20Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable"
  ],
  "items": [
+  {
+   "time": "2026-12-24T04:20:52Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "teorth",
+   "title": "maintenance: park #800 (99); note the 2026-12-21 edit of the 620 page on #479",
+   "url": "https://github.com/teorth/erdosproblems/commit/0906453db2e225e9682bf2b7b265b1c8dadf3bff",
+   "first_seen": "2026-12-24T06:22:20Z"
+  },
+  {
+   "time": "2026-12-24T04:17:39Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "MAINTENANCE, CONTRIBUTING: record the 23 Dec maintainer session",
+   "url": "https://github.com/teorth/optimizationproblems/commit/144a5078a8fff38638d0b29a8eb978769314a5c5",
+   "first_seen": "2026-12-24T06:22:20Z"
+  },
+  {
+   "time": "2026-12-24T04:16:29Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "progress.md: restore newest-first order among the 18-23 Dec entries",
+   "url": "https://github.com/teorth/optimizationproblems/commit/592266e0a03fd94f8d3ebd03acb85af6d8a014cf",
+   "first_seen": "2026-12-24T06:22:20Z"
+  },
+  {
+   "time": "2026-12-24T04:15:31Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "6a: round 65283/161507 to nearest beside \\approx (…582161, not …582160)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/b275b192abddb2060433a8ac9c308afdf2ecb1ac",
+   "first_seen": "2026-12-24T06:22:20Z"
+  },
+  {
+   "time": "2026-12-24T04:15:05Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1449: 4b: Record the Furstenberg–Sárközy upper bound of 0.9999872215",
+   "url": "https://github.com/teorth/optimizationproblems/commit/69a49659ae84d8630ca818f717153fd85d2078cf",
+   "first_seen": "2026-12-24T06:22:20Z"
+  },
+  {
+   "time": "2026-12-24T04:14:12Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1442: 57a: record the Lean-formalized Bloch lower bound 229/500 = 0.458 [Zeng2026-57a-458]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/82efd1f71a990486dc8ba88961ad5a77d8e65907",
+   "first_seen": "2026-12-24T06:22:20Z"
+  },
+  {
+   "time": "2026-12-24T04:13:35Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1451: 111a: new constant, maximum number of triangulations of a planar point set; upper bound 5879/210 = 27.9952...* (from 30)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/b68822e8e2c1f0a39e5d1fc5d3b7b88006fa43c1",
+   "first_seen": "2026-12-24T06:22:20Z"
+  },
+  {
+   "time": "2026-12-23T17:19:00Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdős problem 471 to OEIS A404042",
+   "url": "https://github.com/teorth/erdosproblems/commit/9e4663083ac6d838dd86cd96d8f72f3248517c30",
+   "first_seen": "2026-12-24T06:22:20Z"
+  },
   {
    "time": "2026-12-23T15:18:59Z",
    "platform": "媒体采访",
@@ -14,6 +86,15 @@
    "title": "The Year Mathematics Changed Forever",
    "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
    "first_seen": "2026-12-23T20:01:16Z"
+  },
+  {
+   "time": "2026-12-23T15:15:13Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "8crsk",
+   "title": "Problem 52: record Palomar-registered Lean 4 formalization",
+   "url": "https://github.com/teorth/erdosproblems/commit/9b47811847f206674af9921d322f2922e27f5138",
+   "first_seen": "2026-12-24T06:22:20Z"
   },
   {
    "time": "2026-12-23T15:00:00Z",
@@ -34,58 +115,13 @@
    "first_seen": "2026-12-23T20:01:16Z"
   },
   {
-   "time": "2026-12-23T09:15:42Z",
+   "time": "2026-12-23T11:36:54Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the 23 Dec scheduled pass in the deferred queue",
-   "url": "https://github.com/teorth/optimizationproblems/commit/7ff9fcd4966d3843f076be4083b03a1cf319efc3",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23T09:05:48Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1391: 90a consolidation, upper bound 12899* [Zhou2026-90a-v2], carrying #1398",
-   "url": "https://github.com/teorth/optimizationproblems/commit/b56304860d56975cd985202964c7ae6b73acc1a8",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23T08:56:48Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1428: 57a lower bound 471/1000 = 0.471* for Bloch's constant [Choi2026-57a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/8955e6e4a1f8d342c9aa996738096375a2e71c05",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23T08:56:29Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1424: 47a lower bound > 1.7085241729946* [Tir2026-47a-v5]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/602f1a40fad111a80eaa92da1524294bdaf12286",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23T08:55:56Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1422: 1a upper bound 1.502640212416471052* [Geb2026K]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/da0eb48f3f78e0313e134d5a1f91fb56e0735cb2",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23T08:55:32Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1419: 10c upper bound 2.69668845* [Smi2026-10cB], and orders 13, 14, 16",
-   "url": "https://github.com/teorth/optimizationproblems/commit/fd6fb67b4d68bea0fc68a9742e0738fe8a65637d",
-   "first_seen": "2026-12-23T20:01:16Z"
+   "source": "Erdős 问题数据库",
+   "author": "Taksh",
+   "title": "triage: act in apply mode only when nothing is lost",
+   "url": "https://github.com/teorth/erdosproblems/commit/443bc2e0f3bccb05953075f73de364d53d7cfdb9",
+   "first_seen": "2026-12-24T06:22:20Z"
   },
   {
    "time": "2026-12-23T00:09:59Z",
@@ -133,15 +169,6 @@
    "first_seen": "2026-12-23T00:20:40Z"
   },
   {
-   "time": "2026-12-22T18:38:57Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Tyler Wildberger",
-   "title": "Problem 800: record Palomar-registered Lean 4 formalization",
-   "url": "https://github.com/teorth/erdosproblems/commit/b4266fcda49121307229a6b83c4d131dbf617157",
-   "first_seen": "2026-12-23T00:20:40Z"
-  },
-  {
    "time": "2026-12-22T15:00:00Z",
    "platform": "Proofs and Prompts",
    "source": "全部文章",
@@ -167,33 +194,6 @@
    "title": "The Langlands Lab",
    "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
    "first_seen": "2026-12-22T11:20:50Z"
-  },
-  {
-   "time": "2026-12-22T06:07:54Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Tyler Wildberger",
-   "title": "Problem 381: pin formal_status.url to registered Palomar commit a601973abc71e3b361d15efcf1cb029a744bf16b",
-   "url": "https://github.com/teorth/erdosproblems/commit/33e19c6fbd3edf5399d8c3d6e39839b5ff7ba3bf",
-   "first_seen": "2026-12-23T00:20:40Z"
-  },
-  {
-   "time": "2026-12-22T06:06:56Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Tyler Wildberger",
-   "title": "Pin Palomar-registered formal_status.url entries to exact commit SHAs",
-   "url": "https://github.com/teorth/erdosproblems/commit/a60b701b569641818d3f2ecf0eba398c8c235166",
-   "first_seen": "2026-12-23T00:20:40Z"
-  },
-  {
-   "time": "2026-12-22T04:10:38Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "manman4",
-   "title": "Link Erdős problem 1008 to OEIS A403993",
-   "url": "https://github.com/teorth/erdosproblems/commit/502e413fa08ac3823e0d0ee3d1e0cb36d8d13067",
-   "first_seen": "2026-12-23T00:20:40Z"
   },
   {
    "time": "2026-12-22",
@@ -266,15 +266,6 @@
    "title": "A Stranger to My Own Proof",
    "url": "https://proofsandprompts.com/2026/12/21/a-stranger-to-my-own-proof/",
    "first_seen": "2026-12-21T14:55:12Z"
-  },
-  {
-   "time": "2026-12-21T04:19:09Z",
-   "platform": "博客",
-   "source": "Terence Tao（陶哲轩）",
-   "author": "Terence Tao",
-   "title": "AI and the Infinite Beach of Mathematics",
-   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-   "first_seen": "2026-12-21T05:16:29Z"
   }
  ]
 }
