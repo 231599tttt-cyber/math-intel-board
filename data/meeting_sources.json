@@ -139,6 +139,18 @@
    "name": "Philippe Aghion",
    "title": "诺贝尔经济学奖得主（2025）",
    "zh": "阿吉翁"
+  },
+  {
+   "name": "Grant Sanderson",
+   "title": "3Blue1Brown 频道创办人，数学科普"
+  },
+  {
+   "name": "Gitta Kutyniok",
+   "title": "慕尼黑大学 AI 数学基础讲席教授"
+  },
+  {
+   "name": "Daniel Litt",
+   "title": "多伦多大学助理教授，代数几何"
   }
  ],
  "ambiguous": {
@@ -1496,6 +1508,66 @@
     ]
    ],
    "evidence": "Wednesday 20 January 2027, 07:30-09:00 CET, Invitation only"
+  },
+  {
+   "people": [
+    "Gitta Kutyniok"
+   ],
+   "kind": "公开演讲",
+   "title": "CRM-PIMS-AARMS-Fields Invited Address: Why Does Modern AI Work and Where Does It Fail? A Mathematical Perspective",
+   "title_zh": "慕尼黑大学库蒂尼奥克：现代 AI 为什么管用，又在哪里失灵？",
+   "start": "2027-01-12T09:00:00-06:00",
+   "end": "2027-01-12T09:50:00-06:00",
+   "tz": "America/Chicago",
+   "place": "芝加哥 McCormick Place Lakeside Center，E450",
+   "org": "加拿大 CRM、PIMS、AARMS、Fields 研究所（联合数学会议 JMM 2027）",
+   "url": "https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-speakers",
+   "ai": true,
+   "why_zh": "从数学角度讲 AI 能做什么、做不到什么。",
+   "time_source": "页面",
+   "verified_at": "2026-12-24T08:02:00Z",
+   "browser": true,
+   "evidence": "Tuesday, January 12, 2027 - 9:00 a.m. - 9:50 a.m."
+  },
+  {
+   "people": [
+    "Daniel Litt"
+   ],
+   "kind": "讲座/报告",
+   "title": "AMS Current Events Bulletin Lecture I: Differential Equations and Irrationality",
+   "title_zh": "多伦多大学利特：微分方程与无理数",
+   "start": "2027-01-14T13:00:00-06:00",
+   "end": "2027-01-14T13:50:00-06:00",
+   "tz": "America/Chicago",
+   "place": "芝加哥 McCormick Place Lakeside Center，E350",
+   "org": "美国数学会 AMS（联合数学会议 JMM 2027）",
+   "url": "https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-speakers",
+   "ai": false,
+   "why_zh": "他常公开评论 AI 做数学；这一场讲数学本身，不是谈 AI。",
+   "time_source": "页面",
+   "verified_at": "2026-12-24T08:02:00Z",
+   "browser": true,
+   "evidence": "Thursday, January 14, 2027 - 1:00 p.m. - 1:50 p.m."
+  },
+  {
+   "people": [
+    "Grant Sanderson"
+   ],
+   "kind": "公开演讲",
+   "title": "MAA-AMS-SIAM Gerald and Judith Porter Public Lecture: Finding the Hidden Circle",
+   "title_zh": "3Blue1Brown 桑德森：找出藏起来的圆（公众讲座）",
+   "start": "2027-01-15T11:00:00-06:00",
+   "end": "2027-01-15T11:50:00-06:00",
+   "tz": "America/Chicago",
+   "place": "芝加哥 McCormick Place Lakeside Center，E450",
+   "org": "MAA、AMS、SIAM（联合数学会议 JMM 2027）",
+   "url": "https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-speakers",
+   "ai": false,
+   "why_zh": "知名数学动画作者的公众讲座，内容适合大众。",
+   "time_source": "页面",
+   "verified_at": "2026-12-24T08:02:00Z",
+   "browser": true,
+   "evidence": "Friday, January 15, 2027 - 11:00 a.m. - 11:50 a.m."
   }
  ]
 }
