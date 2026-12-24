@@ -40,7 +40,7 @@
  {"name": "Maryna Viazovska", "title": "菲尔兹奖得主（2022）", "fields": 2022, "alias": ["Maryna S. Viazovska"], "star": true, "area": "数学", "zh": "维亚佐夫斯卡"},
  {"name": "Yu Deng", "title": "菲尔兹奖得主（2026）", "fields": 2026, "star": true, "area": "数学", "zh": "邓煜", "q": "mathematician"},
  {"name": "John Pardon", "title": "菲尔兹奖得主（2026）", "fields": 2026, "star": true, "area": "数学", "q": "mathematician"},
- {"name": "Jacob Tsimerman", "title": "菲尔兹奖得主（2026），已宣布加入 OpenAI", "fields": 2026, "star": true, "area": "数学"},
+ {"name": "Jacob Tsimerman", "title": "菲尔兹奖得主（2026），数学 AI 安全研究所创办人", "fields": 2026, "star": true, "area": "数学"},
  {"name": "Hong Wang", "title": "菲尔兹奖得主（2026）", "fields": 2026, "star": true, "area": "数学", "zh": "王虹", "q": "mathematician"},
  {"name": "John Baez", "title": "加州大学河滨分校教授", "alias": ["John Carlos Baez"]},
  {"name": "Scott Aaronson", "title": "得州大学奥斯汀分校讲席教授，量子计算理论"},

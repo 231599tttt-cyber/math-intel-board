@@ -121,6 +121,11 @@
    "name": "Konstantin Novoselov",
    "title": "诺贝尔物理学奖得主（2010）",
    "zh": "诺沃肖洛夫"
+  },
+  {
+   "name": "Masahito Yamazaki",
+   "title": "东京大学教授，理论物理与数学",
+   "zh": "山崎雅人"
   }
  ],
  "ambiguous": {
@@ -1336,6 +1341,62 @@
    "verified_at": "2026-12-23T13:20:00Z",
    "browser": true,
    "evidence": "VENDREDI 22 JANVIER 2027，12:30–13:00 Conférence de clôture Alain ASPECT（初步日程）"
+  },
+  {
+   "people": [
+    "Yann LeCun"
+   ],
+   "kind": "公开演讲",
+   "title": "Lenovo Tech World @ CES 2027",
+   "title_zh": "图灵奖得主杨立昆：联想 CES 大会同台嘉宾",
+   "start": "2027-01-06T17:00:00-08:00",
+   "end": null,
+   "tz": "America/Los_Angeles",
+   "place": "拉斯维加斯 Sphere，全球直播",
+   "org": "联想",
+   "url": "https://news.lenovo.com/pressroom/press-releases/tech-world-ces-2027-yann-lecun-lisa-su-lip-bu-tan-david-beckham-sphere/",
+   "ai": true,
+   "why_zh": "他和联想、AMD、英特尔的掌门人同台，主题是 AI。这是企业发布会，他讲多久没公布。",
+   "time_source": "页面",
+   "verified_at": "2026-12-24T02:05:00Z",
+   "checks": [
+    [
+     "https://news.lenovo.com/pressroom/press-releases/tech-world-ces-2027-yann-lecun-lisa-su-lip-bu-tan-david-beckham-sphere/",
+     [
+      "Yann LeCun",
+      "January 6, at 5 p.m. Pacific"
+     ]
+    ]
+   ],
+   "evidence": "Wednesday, January 6, at 5 p.m. Pacific at Sphere in Las Vegas"
+  },
+  {
+   "people": [
+    "Masahito Yamazaki"
+   ],
+   "kind": "研讨会/工作坊",
+   "title": "Mathematical and Statistical Physics in the age of Artificial Intelligence",
+   "title_zh": "东京大学山崎雅人：AI 时代的数学物理（具体场次未公布）",
+   "start": "2027-01-06",
+   "end": "2027-01-08",
+   "tz": "Europe/Budapest",
+   "place": "布达佩斯 Nokia，同时线上",
+   "org": "厄特沃什·罗兰物理学会",
+   "url": "https://indico.global/event/19417/",
+   "ai": true,
+   "why_zh": "三天都在谈怎样用 AI 做出数学物理成果，他是受邀讲者。现场和线上报名都已截止。",
+   "time_source": "页面",
+   "verified_at": "2026-12-24T02:05:00Z",
+   "checks": [
+    [
+     "https://indico.global/event/19417/",
+     [
+      "Masahito Yamazaki",
+      "6–8 Jan 2027"
+     ]
+    ]
+   ],
+   "evidence": "6–8 Jan 2027，受邀讲者名单有 Masahito Yamazaki；日程未公布"
   }
  ]
 }
