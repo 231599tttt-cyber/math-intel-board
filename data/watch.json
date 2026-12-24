@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-23T20:01:16Z",
+ "checked_at": "2026-12-24T00:10:54Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
+  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
   {
@@ -275,15 +275,6 @@
    "title": "AI and the Infinite Beach of Mathematics",
    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
    "first_seen": "2026-12-21T05:16:29Z"
-  },
-  {
-   "time": "2026-12-21",
-   "platform": "官方主页",
-   "source": "望月新一 最新情報",
-   "author": "望月新一",
-   "title": "・（ 論文 ）新論文を掲載： Topics surrounding the arithmeticity of the Grothendieck-Teichmuller group. ・（ 論文 ）修正版を掲載（文献リストを更新し、Theo",
-   "url": "https://www.kurims.kyoto-u.ac.jp/~motizuki/news-japanese.html#2026-12-21",
-   "first_seen": "2026-12-20T23:21:37Z"
   }
  ]
 }
