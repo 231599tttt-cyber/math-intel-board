@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T20:02:25Z",
+ "checked_at": "2026-12-25T00:04:24Z",
  "hours": 72,
  "sources": 24,
  "errors": [
@@ -224,30 +224,12 @@
   },
   {
    "time": "2026-12-22",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Sharp Capacity Bounds for Stable Matching with Families",
-   "url": "https://anonymath.ai/papers/GGGYEKKAYPVZ",
-   "first_seen": "2026-12-22T19:09:09Z"
-  },
-  {
-   "time": "2026-12-22",
    "platform": "证明核验",
    "source": "Vibemathed：AI 解题目录",
    "author": "",
    "title": "Al-Jiddah Conjecture 7.1(a): convergence of smoothed birth fronts to volume-time leaves",
    "url": "https://vibemathed.com/problem/al-jiddah-conjecture-7-1-a-convergence-of-smoothed-birth-fronts-in-the-slab-sett",
    "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-21T21:14:51Z",
-   "platform": "博客",
-   "source": "Terence Tao（陶哲轩）",
-   "author": "Terence Tao",
-   "title": "Frankenstein; or, What Not To Do When Creating New Gods",
-   "url": "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/",
-   "first_seen": "2026-12-21T22:29:45Z"
   }
  ]
 }
