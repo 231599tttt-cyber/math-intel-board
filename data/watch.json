@@ -1,8 +1,10 @@
 {
- "checked_at": "2026-12-25T00:04:24Z",
+ "checked_at": "2026-12-25T05:46:41Z",
  "hours": 72,
  "sources": 24,
  "errors": [
+  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
+  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
