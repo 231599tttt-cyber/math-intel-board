@@ -1,13 +1,74 @@
 {
- "checked_at": "2026-12-25T05:46:41Z",
+ "checked_at": "2026-12-25T12:41:45Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
-  "AI 公司/Google DeepMind（筛数学）: ParseError: not well-formed (invalid token): line 1, column 0",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-25T11:08:07Z",
+   "platform": "博客",
+   "source": "加藤文元（note）",
+   "author": "",
+   "title": "IUT理論はいかにしてabc予想を証明しようとしているか（5）楕円曲線の退化をqで測る",
+   "url": "https://note.com/katobungen/n/n66b021488a51",
+   "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25T09:11:40Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the 25 Dec scheduled pass",
+   "url": "https://github.com/teorth/optimizationproblems/commit/0252d21c8a4dc44298e489a7945e2aa716ed4b7d",
+   "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25T09:05:08Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "progress.md: restore newest-first order among the 24-25 Dec entries",
+   "url": "https://github.com/teorth/optimizationproblems/commit/63b08c3010f8aac91a9b1b08c08cb3cf743fba61",
+   "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25T09:04:29Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "89a: the stale-replay-clause correction the maintainer asked for has been posted",
+   "url": "https://github.com/teorth/optimizationproblems/commit/f9cb1b7c92d0d8727135e990671c1d5ca697779e",
+   "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25T09:03:41Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Record two independent replays sitting unused in merged threads, markers kept",
+   "url": "https://github.com/teorth/optimizationproblems/commit/5a2f1a58888b239cca97049d402319a1b1d94a94",
+   "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25T09:00:25Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1475: 98a: record a proposed lower bound >1.57802* with shared moduli [A2026d]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/9966e9da9c70dd923b25fc8c651b864c8461d3ed",
+   "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25T09:00:18Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1474: 93a: upper bound <= 3032264037608396357881/10^22* [Col2026-93a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/0506465b14b1b2eacef4f711c8d17fc2d554c365",
+   "first_seen": "2026-12-25T12:41:45Z"
+  },
   {
    "time": "2026-12-24T12:26:56Z",
    "platform": "博客",
@@ -15,60 +76,6 @@
    "author": "",
    "title": "数学の摩天楼とAIの道具箱――ブリコラージュ数学の創造性",
    "url": "https://note.com/katobungen/n/n860a7e4a27cb",
-   "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24T09:03:36Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the 24 Dec scheduled pass",
-   "url": "https://github.com/teorth/optimizationproblems/commit/25e9ad2aa3e576a01d1b0b3842cfb8de92581ec7",
-   "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24T08:59:27Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Record four independent replays sitting unused in merged threads, markers kept",
-   "url": "https://github.com/teorth/optimizationproblems/commit/743ab360679324a9cd67a6d8dc60a621a273e832",
-   "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24T08:52:40Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1456: 109a: record the upper bound 0.6595027* [Gup2026-109a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/bb6823824c497ebf018f8e5447d7dc32eb92600f",
-   "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24T08:52:02Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1455: 1b: record the upper bound 0.380854836238248473341* [Maj2026-1b]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/5d56c1936de0a5e04374414426057d78a9638c07",
-   "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24T08:51:09Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1454: 111a: record the upper bound 300/11 = 27.2727273* [Gup2026-111a-v3]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/7e6e057affb5ca69a0b9db8c7081f918c24ebdca",
-   "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24T08:40:03Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Manan Gupta",
-   "title": "109a: upper bound 0.6595027* (from 0.66387*)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/9ae8191f364871cd6dd9b72d48db1657a5e04366",
    "first_seen": "2026-12-24T14:09:37Z"
   },
   {
@@ -205,33 +212,6 @@
    "title": "One Thousand Hours",
    "url": "https://proofsandprompts.com/2026/12/22/one-thousand-hours/",
    "first_seen": "2026-12-22T19:09:09Z"
-  },
-  {
-   "time": "2026-12-22T12:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "A proposal for collaborative mathematics",
-   "url": "https://proofsandprompts.com/2026/12/22/a-proposal-for-collaborative-mathematics/",
-   "first_seen": "2026-12-22T19:09:09Z"
-  },
-  {
-   "time": "2026-12-22T10:24:59Z",
-   "platform": "博客",
-   "source": "Kevin Buzzard（Xena）",
-   "author": "xenaproject",
-   "title": "The Langlands Lab",
-   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-   "first_seen": "2026-12-22T11:20:50Z"
-  },
-  {
-   "time": "2026-12-22",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Al-Jiddah Conjecture 7.1(a): convergence of smoothed birth fronts to volume-time leaves",
-   "url": "https://vibemathed.com/problem/al-jiddah-conjecture-7-1-a-convergence-of-smoothed-birth-fronts-in-the-slab-sett",
-   "first_seen": "2026-12-23T20:01:16Z"
   }
  ]
 }
