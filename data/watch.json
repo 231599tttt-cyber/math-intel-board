@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T12:41:45Z",
+ "checked_at": "2026-12-25T19:05:31Z",
  "hours": 72,
  "sources": 24,
  "errors": [
@@ -70,6 +70,24 @@
    "first_seen": "2026-12-25T12:41:45Z"
   },
   {
+   "time": "2026-12-25",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "The phase exponent for optimal Twenty Questions",
+   "url": "https://anonymath.ai/papers/THHTVDRFJMJN",
+   "first_seen": "2026-12-25T19:05:31Z"
+  },
+  {
+   "time": "2026-12-24T16:56:53Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Tyler Wildberger",
+   "title": "Problems 96, 603, 903: record Lean 4 formalizations (PALOMAR-2026-12-24-000203)",
+   "url": "https://github.com/teorth/erdosproblems/commit/c0afb08aefb1354a664f8b26d7e35d47555cea8f",
+   "first_seen": "2026-12-25T19:05:31Z"
+  },
+  {
    "time": "2026-12-24T12:26:56Z",
    "platform": "博客",
    "source": "加藤文元（note）",
@@ -77,6 +95,24 @@
    "title": "数学の摩天楼とAIの道具箱――ブリコラージュ数学の創造性",
    "url": "https://note.com/katobungen/n/n860a7e4a27cb",
    "first_seen": "2026-12-24T14:09:37Z"
+  },
+  {
+   "time": "2026-12-24T05:35:08Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Tyler Wildberger",
+   "title": "Problem 97: record Lean 4 formalization (PALOMAR-2026-12-24-000074)",
+   "url": "https://github.com/teorth/erdosproblems/commit/cc9f379a1c7ad582d07cd6f154f304d51fdcd590",
+   "first_seen": "2026-12-25T19:05:31Z"
+  },
+  {
+   "time": "2026-12-24T04:21:18Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "teorth",
+   "title": "data: record formal_status Lean for 822, linked by formal-conjectures",
+   "url": "https://github.com/teorth/erdosproblems/commit/cc6f6cbeaaf895072dfb104307209c80c8069f1b",
+   "first_seen": "2026-12-25T19:05:31Z"
   },
   {
    "time": "2026-12-24T04:20:52Z",
@@ -151,24 +187,6 @@
    "first_seen": "2026-12-23T20:01:16Z"
   },
   {
-   "time": "2026-12-23T11:36:54Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Taksh",
-   "title": "triage: act in apply mode only when nothing is lost",
-   "url": "https://github.com/teorth/erdosproblems/commit/443bc2e0f3bccb05953075f73de364d53d7cfdb9",
-   "first_seen": "2026-12-24T06:22:20Z"
-  },
-  {
-   "time": "2026-12-23T00:09:59Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Terence Tao",
-   "title": "data: 872 and 1017 Lean (formal-conjectures links); 985 last_update to page date; maintenance: update deferred queue",
-   "url": "https://github.com/teorth/erdosproblems/commit/7a51fa1f4f083c82c1855cca5007e551296bc1fa",
-   "first_seen": "2026-12-23T00:20:40Z"
-  },
-  {
    "time": "2026-12-23",
    "platform": "Anonymath",
    "source": "最新论文",
@@ -194,24 +212,6 @@
    "title": "For a Few Moments More",
    "url": "https://anonymath.ai/papers/PQ16WFES9DQ5",
    "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-22T21:26:43Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Tyler Wildberger",
-   "title": "Problem 833: record Palomar-registered Lean 4 formalization",
-   "url": "https://github.com/teorth/erdosproblems/commit/d8776b2b19efaa81074033dfaa1e21baf04ae707",
-   "first_seen": "2026-12-23T00:20:40Z"
-  },
-  {
-   "time": "2026-12-22T15:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
-   "title": "One Thousand Hours",
-   "url": "https://proofsandprompts.com/2026/12/22/one-thousand-hours/",
-   "first_seen": "2026-12-22T19:09:09Z"
   }
  ]
 }
