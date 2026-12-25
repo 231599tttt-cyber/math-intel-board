@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-25T19:05:31Z",
+ "checked_at": "2026-12-25T23:25:56Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
  ],
  "items": [
   {
@@ -68,6 +68,15 @@
    "title": "Merge #1474: 93a: upper bound <= 3032264037608396357881/10^22* [Col2026-93a]",
    "url": "https://github.com/teorth/optimizationproblems/commit/0506465b14b1b2eacef4f711c8d17fc2d554c365",
    "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "When does a loop contract?",
+   "url": "https://anonymath.ai/papers/27ZR2PPARTJ5",
+   "first_seen": "2026-12-25T23:25:56Z"
   },
   {
    "time": "2026-12-25",
@@ -202,15 +211,6 @@
    "author": "匿名",
    "title": "Logarithmic distortion for ordinal matching",
    "url": "https://anonymath.ai/papers/EFD6MAE9N651",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "For a Few Moments More",
-   "url": "https://anonymath.ai/papers/PQ16WFES9DQ5",
    "first_seen": "2026-12-23T20:01:16Z"
   }
  ]
