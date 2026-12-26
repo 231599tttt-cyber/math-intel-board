@@ -1,64 +1,107 @@
 {
- "checked_at": "2026-12-26T16:30:52Z",
+ "checked_at": "2026-12-26T20:21:08Z",
  "hours": 72,
  "sources": 22,
- "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "items": [
   {
-   "time": "2026-12-26T09:19:08Z",
+   "time": "2026-12-26T17:36:16Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the 26 Dec scheduled pass",
-   "url": "https://github.com/teorth/optimizationproblems/commit/ad40c0f897cec38762d6f4980717d9ea52bd9bce",
-   "first_seen": "2026-12-26T10:19:39Z"
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "data: 885, 956, 1153, 1199 Lean (formal-conjectures links); maintenance: unpark #778 (merged)",
+   "url": "https://github.com/teorth/erdosproblems/commit/a9442af150d204cc94682d6099ac03df507d9d03",
+   "first_seen": "2026-12-26T20:21:08Z"
   },
   {
-   "time": "2026-12-26T09:05:26Z",
+   "time": "2026-12-26T17:28:34Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1530: 108a: two-anchor disjoint-CRT lower bound C_108a >= 1.08197291841* [Col2026-108a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/206142e13ba5b8dc2e9ea0c360371991745b6c31",
-   "first_seen": "2026-12-26T10:19:39Z"
+   "author": "Terence Tao",
+   "title": "MAINTENANCE: 26 Dec maintainer session; standing decisions on family numbering and same-author bursts",
+   "url": "https://github.com/teorth/optimizationproblems/commit/ce3f5bfc89f32f8264a8f468eabc867f92e5a777",
+   "first_seen": "2026-12-26T20:21:08Z"
   },
   {
-   "time": "2026-12-26T09:03:47Z",
+   "time": "2026-12-26T17:27:26Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "progress.md: restore newest-first order among the 25-26 Dec entries",
-   "url": "https://github.com/teorth/optimizationproblems/commit/497744873fe19652d00c2a165cc96be81b6d2d7c",
-   "first_seen": "2026-12-26T10:19:39Z"
+   "author": "Terence Tao",
+   "title": "scripts: W15 progress date order, close the W6/W7 short-cell hole, post-merge comments in triage",
+   "url": "https://github.com/teorth/optimizationproblems/commit/eb0d694377227e36256979975e4f1fe415dfc520",
+   "first_seen": "2026-12-26T20:21:08Z"
   },
   {
-   "time": "2026-12-26T09:00:30Z",
+   "time": "2026-12-26T17:14:16Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1529: 22a: improve lower bound to >= 3069/500 = 6.138* [Col2026-22a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/27318f098fe2ffec80c6ef8a091391d37bb0e97c",
-   "first_seen": "2026-12-26T10:19:39Z"
+   "author": "Terence Tao",
+   "title": "97a, 13a: record @fortunto2's AI-run checks of [Col2026-97a] and [dW2026-13a] (not counted)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/99acb347fb1e679a629d0a5024828fa4663f849d",
+   "first_seen": "2026-12-26T20:21:08Z"
   },
   {
-   "time": "2026-12-26T09:00:15Z",
+   "time": "2026-12-26T17:13:48Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1527: 31b: add seven auxiliary upper bounds for alphabets of size 5-11",
-   "url": "https://github.com/teorth/optimizationproblems/commit/86c4529d6fc0274f886457afbb977c856bd55ec8",
-   "first_seen": "2026-12-26T10:19:39Z"
+   "author": "Terence Tao",
+   "title": "Merge #1490: dimension-free Euclidean Steiner ratio as 43b",
+   "url": "https://github.com/teorth/optimizationproblems/commit/5f7b47079295b4c7deb689b1a25327741466cc98",
+   "first_seen": "2026-12-26T20:21:08Z"
   },
   {
-   "time": "2026-12-26T09:00:11Z",
+   "time": "2026-12-26T17:12:47Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1524: 47a: improve lower bound to >1.709129039* ([Tir2026-47a-v6])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/8c6526893093ca4722c11f91af761939c5be2576",
-   "first_seen": "2026-12-26T10:19:39Z"
+   "author": "Terence Tao",
+   "title": "Merge #1538: three-dimensional Lieb-Oxford constant, numbered 116a",
+   "url": "https://github.com/teorth/optimizationproblems/commit/550c6944c40582271e8ac3bd43ee2770021d9f68",
+   "first_seen": "2026-12-26T20:21:08Z"
+  },
+  {
+   "time": "2026-12-26T17:12:27Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1491: kagome lattice bond percolation threshold, numbered 115a",
+   "url": "https://github.com/teorth/optimizationproblems/commit/5d038aae1541fdd70ea35b5e2e9307c6ae2db8d6",
+   "first_seen": "2026-12-26T20:21:08Z"
+  },
+  {
+   "time": "2026-12-26T01:25:45Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "rexhaxyz",
+   "title": "Change formal status to 'Lean' in problems.yaml",
+   "url": "https://github.com/teorth/erdosproblems/commit/219a9d56a7e1675fadea4234d322ab966c19768c",
+   "first_seen": "2026-12-26T20:21:08Z"
+  },
+  {
+   "time": "2026-12-25T19:43:23Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Juan Rusakiewicz Serna",
+   "title": "Problem 1176: record Lean 4 formalization (PALOMAR-2026-12-25-000081 v2)",
+   "url": "https://github.com/teorth/erdosproblems/commit/fe73bac168835928bd0ac88272b984c2cb83a0af",
+   "first_seen": "2026-12-26T20:21:08Z"
+  },
+  {
+   "time": "2026-12-25T15:53:12Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Sangyoon Kwon",
+   "title": "Problem 1002: record Palomar-registered Lean 4 formalization",
+   "url": "https://github.com/teorth/erdosproblems/commit/a11148ca9dd5bf91f57496b25a6b058c1dee13b2",
+   "first_seen": "2026-12-26T20:21:08Z"
+  },
+  {
+   "time": "2026-12-25T15:48:01Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "jmepitt84",
+   "title": "Problem 434: link A002620, A130518, A130519, A130520",
+   "url": "https://github.com/teorth/erdosproblems/commit/89b3f42e717ef50a0b7757592398e7dc59bb4987",
+   "first_seen": "2026-12-26T20:21:08Z"
   },
   {
    "time": "2026-12-25T11:08:07Z",
@@ -68,6 +111,15 @@
    "title": "IUT理論はいかにしてabc予想を証明しようとしているか（5）楕円曲線の退化をqで測る",
    "url": "https://note.com/katobungen/n/n66b021488a51",
    "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25T09:07:37Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Taksh Kothari",
+   "title": "Keep the current page when an invalid page size is committed",
+   "url": "https://github.com/teorth/erdosproblems/commit/4b1c1952048b5c7cd9bd248fdf1c278b9ed2d9e6",
+   "first_seen": "2026-12-26T20:21:08Z"
   },
   {
    "time": "2026-12-25",
@@ -88,15 +140,6 @@
    "first_seen": "2026-12-25T19:05:31Z"
   },
   {
-   "time": "2026-12-24T16:56:53Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Tyler Wildberger",
-   "title": "Problems 96, 603, 903: record Lean 4 formalizations (PALOMAR-2026-12-24-000203)",
-   "url": "https://github.com/teorth/erdosproblems/commit/c0afb08aefb1354a664f8b26d7e35d47555cea8f",
-   "first_seen": "2026-12-25T19:05:31Z"
-  },
-  {
    "time": "2026-12-24T12:26:56Z",
    "platform": "博客",
    "source": "加藤文元（note）",
@@ -104,33 +147,6 @@
    "title": "数学の摩天楼とAIの道具箱――ブリコラージュ数学の創造性",
    "url": "https://note.com/katobungen/n/n860a7e4a27cb",
    "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24T05:35:08Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Tyler Wildberger",
-   "title": "Problem 97: record Lean 4 formalization (PALOMAR-2026-12-24-000074)",
-   "url": "https://github.com/teorth/erdosproblems/commit/cc9f379a1c7ad582d07cd6f154f304d51fdcd590",
-   "first_seen": "2026-12-25T19:05:31Z"
-  },
-  {
-   "time": "2026-12-24T04:21:18Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "teorth",
-   "title": "data: record formal_status Lean for 822, linked by formal-conjectures",
-   "url": "https://github.com/teorth/erdosproblems/commit/cc6f6cbeaaf895072dfb104307209c80c8069f1b",
-   "first_seen": "2026-12-25T19:05:31Z"
-  },
-  {
-   "time": "2026-12-24T04:20:52Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "teorth",
-   "title": "maintenance: park #800 (99); note the 2026-12-21 edit of the 620 page on #479",
-   "url": "https://github.com/teorth/erdosproblems/commit/0906453db2e225e9682bf2b7b265b1c8dadf3bff",
-   "first_seen": "2026-12-24T06:22:20Z"
   },
   {
    "time": "2026-12-24",
@@ -149,15 +165,6 @@
    "title": "The Degree of Generalized Verschiebung in Arbitrary Rank and Genus",
    "url": "https://anonymath.ai/papers/ZFXBVAAANW2A",
    "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-23T17:19:00Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "manman4",
-   "title": "Link Erdős problem 471 to OEIS A404042",
-   "url": "https://github.com/teorth/erdosproblems/commit/9e4663083ac6d838dd86cd96d8f72f3248517c30",
-   "first_seen": "2026-12-24T06:22:20Z"
   }
  ]
 }
