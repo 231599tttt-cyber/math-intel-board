@@ -1,11 +1,65 @@
 {
- "checked_at": "2026-12-26T03:19:08Z",
+ "checked_at": "2026-12-26T10:19:39Z",
  "hours": 72,
- "sources": 24,
+ "sources": 22,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-26T09:19:08Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the 26 Dec scheduled pass",
+   "url": "https://github.com/teorth/optimizationproblems/commit/ad40c0f897cec38762d6f4980717d9ea52bd9bce",
+   "first_seen": "2026-12-26T10:19:39Z"
+  },
+  {
+   "time": "2026-12-26T09:05:26Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1530: 108a: two-anchor disjoint-CRT lower bound C_108a >= 1.08197291841* [Col2026-108a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/206142e13ba5b8dc2e9ea0c360371991745b6c31",
+   "first_seen": "2026-12-26T10:19:39Z"
+  },
+  {
+   "time": "2026-12-26T09:03:47Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "progress.md: restore newest-first order among the 25-26 Dec entries",
+   "url": "https://github.com/teorth/optimizationproblems/commit/497744873fe19652d00c2a165cc96be81b6d2d7c",
+   "first_seen": "2026-12-26T10:19:39Z"
+  },
+  {
+   "time": "2026-12-26T09:00:30Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1529: 22a: improve lower bound to >= 3069/500 = 6.138* [Col2026-22a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/27318f098fe2ffec80c6ef8a091391d37bb0e97c",
+   "first_seen": "2026-12-26T10:19:39Z"
+  },
+  {
+   "time": "2026-12-26T09:00:15Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1527: 31b: add seven auxiliary upper bounds for alphabets of size 5-11",
+   "url": "https://github.com/teorth/optimizationproblems/commit/86c4529d6fc0274f886457afbb977c856bd55ec8",
+   "first_seen": "2026-12-26T10:19:39Z"
+  },
+  {
+   "time": "2026-12-26T09:00:11Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1524: 47a: improve lower bound to >1.709129039* ([Tir2026-47a-v6])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/8c6526893093ca4722c11f91af761939c5be2576",
+   "first_seen": "2026-12-26T10:19:39Z"
+  },
   {
    "time": "2026-12-25T11:08:07Z",
    "platform": "博客",
@@ -13,60 +67,6 @@
    "author": "",
    "title": "IUT理論はいかにしてabc予想を証明しようとしているか（5）楕円曲線の退化をqで測る",
    "url": "https://note.com/katobungen/n/n66b021488a51",
-   "first_seen": "2026-12-25T12:41:45Z"
-  },
-  {
-   "time": "2026-12-25T09:11:40Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the 25 Dec scheduled pass",
-   "url": "https://github.com/teorth/optimizationproblems/commit/0252d21c8a4dc44298e489a7945e2aa716ed4b7d",
-   "first_seen": "2026-12-25T12:41:45Z"
-  },
-  {
-   "time": "2026-12-25T09:05:08Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "progress.md: restore newest-first order among the 24-25 Dec entries",
-   "url": "https://github.com/teorth/optimizationproblems/commit/63b08c3010f8aac91a9b1b08c08cb3cf743fba61",
-   "first_seen": "2026-12-25T12:41:45Z"
-  },
-  {
-   "time": "2026-12-25T09:04:29Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "89a: the stale-replay-clause correction the maintainer asked for has been posted",
-   "url": "https://github.com/teorth/optimizationproblems/commit/f9cb1b7c92d0d8727135e990671c1d5ca697779e",
-   "first_seen": "2026-12-25T12:41:45Z"
-  },
-  {
-   "time": "2026-12-25T09:03:41Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Record two independent replays sitting unused in merged threads, markers kept",
-   "url": "https://github.com/teorth/optimizationproblems/commit/5a2f1a58888b239cca97049d402319a1b1d94a94",
-   "first_seen": "2026-12-25T12:41:45Z"
-  },
-  {
-   "time": "2026-12-25T09:00:25Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1475: 98a: record a proposed lower bound >1.57802* with shared moduli [A2026d]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/9966e9da9c70dd923b25fc8c651b864c8461d3ed",
-   "first_seen": "2026-12-25T12:41:45Z"
-  },
-  {
-   "time": "2026-12-25T09:00:18Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1474: 93a: upper bound <= 3032264037608396357881/10^22* [Col2026-93a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/0506465b14b1b2eacef4f711c8d17fc2d554c365",
    "first_seen": "2026-12-25T12:41:45Z"
   },
   {
@@ -180,8 +180,8 @@
   {
    "time": "2026-12-23T15:00:00Z",
    "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
+   "source": "全部文章（取作者全名）",
+   "author": "Gil Kalai",
    "title": "“Be a Grothendieck!”—On AI and Mathematics",
    "url": "https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/",
    "first_seen": "2026-12-23T20:01:16Z"
@@ -189,8 +189,8 @@
   {
    "time": "2026-12-23T12:00:00Z",
    "platform": "Proofs and Prompts",
-   "source": "全部文章",
-   "author": "Proofs Prompts",
+   "source": "全部文章（取作者全名）",
+   "author": "Simon Machado",
    "title": "Who turned mathematics into a benchmark?",
    "url": "https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/",
    "first_seen": "2026-12-23T20:01:16Z"
