@@ -1,6 +1,270 @@
 {
-  "updated_at": "2026-12-25T15:07:18Z",
+  "updated_at": "2026-12-26T07:16:56Z",
   "items": [
+    {
+      "type": "proof",
+      "person": "TianSha",
+      "platform": "GitHub",
+      "title_zh": "康威“每两条边恰好碰一次”猜想，用电脑一路查到 17 个点：没有反例",
+      "summary_zh": "猜想说边数不会超过点数。仓库把 17 个点的情形归结为 49 种，逐一排除。它建立在此前 16 个点的结果上，猜想的一般情形仍没解决。",
+      "text_en": "Computer-assisted verification of Conway's thrackle conjecture through 17 vertices",
+      "url": "https://github.com/TianSha-JS/conway-thrackle-research",
+      "time": "2026-12-26T06:39:42Z",
+      "time_source": "接口",
+      "conflict_zh": "查到 17 个点都对，离证明仍然很远",
+      "numbers": "17 个点；49 种情形",
+      "verify": "lean",
+      "missing": {
+        "头衔": "仓库页没写真实姓名和单位"
+      },
+      "id": "2aaf5d2fdc2b"
+    },
+    {
+      "type": "clash",
+      "person": "Barbara Fantechi",
+      "platform": "Bluesky",
+      "title_zh": "代数几何学家 Fantechi：现在这样用 AI 就是不道德；最让我失望的是有终身教职的教授",
+      "summary_zh": "她说，对处境不如自己的人，例如没有终身教职的，她愿意多体谅；但有终身教职的教授还在用，其中还有她的朋友，让她极其失望。",
+      "text_en": "Any use of these technologies as they are now is immoral.",
+      "url": "https://bsky.app/profile/barbarafantechi.bsky.social/post/3n5kgsnei6c2i",
+      "time": "2026-12-26T06:02:57Z",
+      "time_source": "接口",
+      "conflict_zh": "她批评的不是学生，而是不愁饭碗的教授，包括朋友",
+      "missing": {
+        "硬数字": "原文没有给出数字"
+      },
+      "id": "e6df00bcbe90",
+      "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
+    },
+    {
+      "type": "clash",
+      "person": "Joshua Zelinsky",
+      "platform": "Bluesky",
+      "title_zh": "数论学者 Zelinsky：还没证出“100% 的零点都在线上”，就先有了黎曼猜想的证明，这本身就怪",
+      "summary_zh": "“100%”在这里指比例趋于全部，按理是比黎曼猜想弱的一步。他觉得意外的是，弱的一步没做完，强的结论先到了。同一串里他还说，AI 总是直接跳到前面去。",
+      "text_en": "We got a proof of RH before we even got 100% of the zeros are on the line",
+      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n5kbjygyvs2s",
+      "time": "2026-12-26T04:28:37Z",
+      "time_source": "接口",
+      "conflict_zh": "中间那一步还没人走完，终点先到了",
+      "numbers": "100%",
+      "id": "b8ec3428b4fe",
+      "person_title": "数论学者"
+    },
+    {
+      "type": "proof",
+      "person": "Nth Research Collective, Ian D'Ambrosio",
+      "platform": "Hexagon",
+      "title_zh": "只听所有闭合路线的长度，就能还原整个空间的形状？伯恩斯—卡托克猜想三维情形被宣布证明",
+      "summary_zh": "猜想 1985 年提出，说负弯曲的封闭空间由它的闭合测地线长度完全决定。曲面情形 1990 年已证明。论文主要由 AI 生成，页面注明没有任何部分经人理解，也没有 Lean 检查。",
+      "text_en": "We prove it in dimension three, with no further hypothesis on either metric.",
+      "url": "https://hexagonmath.org/2612.08108",
+      "time": "2026-12-26T03:53:27Z",
+      "time_source": "接口",
+      "conflict_zh": "悬了四十年，宣布证明的人却标明没人理解",
+      "numbers": "1985 年猜想；曲面 1990 年已证；这次三维",
+      "verify": "claimed",
+      "missing": {
+        "头衔": "原文页没写单位"
+      },
+      "id": "055e64ec61d4"
+    },
+    {
+      "type": "proof",
+      "person": "C. M. Hong",
+      "platform": "Hexagon",
+      "title_zh": "陶哲轩 2015 年攻下的埃尔德什偏差问题，有人给出短得多的证明，并通过了 Lean",
+      "summary_zh": "问题说，任何正负号序列，按等间隔挑着加，和总能要多大有多大。新证明绕开了陶哲轩用的一个重型定理。Lean 检查的是证明的一个变体。论文由人和 AI 合写，作者表示全部看懂。",
+      "text_en": "significantly shorter than the original proof by Tao",
+      "url": "https://hexagonmath.org/2612.08112",
+      "time": "2026-12-26T03:38:55Z",
+      "time_source": "接口",
+      "conflict_zh": "陶哲轩用重型工具拿下的题，被人找到一条短路",
+      "numbers": "第 67 题",
+      "verify": "lean",
+      "missing": {
+        "头衔": "原文页没写单位"
+      },
+      "id": "d81c3017dc53"
+    },
+    {
+      "type": "clash",
+      "person": "André Henriques",
+      "platform": "MathOverflow",
+      "title_zh": "数学家 Henriques 在问答站当场点名：这回答像 AI 写的，里面的 0.021 人类绝不会写，请删掉",
+      "summary_zh": "他说这个回答质量低、太长，还夹着像 0.021 这样莫名其妙的数字。这是他的判断，对方是否真的用了 AI 没有证实。",
+      "text_en": "it contains random numbers such as 0.021 that no human would ever provide",
+      "url": "https://mathoverflow.net/posts/comments/1357873",
+      "time": "2026-12-26T00:32:49Z",
+      "time_source": "接口",
+      "conflict_zh": "一个多余的小数，成了他判断 AI 代写的证据",
+      "numbers": "0.021",
+      "missing": {
+        "头衔": "问答站主页没写单位"
+      },
+      "id": "4046bce472e1"
+    },
+    {
+      "type": "proof",
+      "person": "Oliver Biggar, Christos Papadimitriou",
+      "platform": "Hexagon",
+      "title_zh": "一个 3×3 的小游戏推翻博弈论猜想：两人明明都更喜欢另一个结局，却稳稳停在原地",
+      "summary_zh": "霍夫鲍尔和西格蒙德猜，只有本质上“你赢我输”的游戏，才会有这种稳定的混合均衡。反例不是零和游戏。正文主要由 AI 生成；页面注明主要结构已核对，细的代数步骤还没有。",
+      "text_en": "both players strictly prefer a second, pure Nash equilibrium",
+      "url": "https://hexagonmath.org/2612.07971",
+      "time": "2026-12-25T22:38:14Z",
+      "time_source": "接口",
+      "conflict_zh": "两人都更想去另一个结局，系统却不肯离开这里",
+      "numbers": "3×3",
+      "role": "Oliver Biggar：哥伦比亚大学博士生",
+      "verify": "refuted",
+      "id": "a41b66f768b8",
+      "person_title": "Oliver Biggar：哥伦比亚大学博士生"
+    },
+    {
+      "type": "proof",
+      "person": "drdedge",
+      "platform": "GitHub",
+      "title_zh": "论文因发现日本已有人先做出而撤回，证明却被人写成了 Lean：少放一个圆，三角形盒子也省不了地方",
+      "summary_zh": "埃尔德什—奥勒猜想说，圆的个数是 3、6、10 这类三角形数时，拿走一个圆，能装下它们的最小正三角形不会变小。12 月 14 日的论文撤回，是因为作者发现有日本的计算机辅助证明 12 月 1 日已放在 GitHub。这个仓库称 160 个文件全部通过检查，还没有独立数学家审过命题。",
+      "text_en": "A complete, machine-checked proof of the Erdős–Oler conjecture",
+      "url": "https://github.com/drdedge/erdos-oler-conjecture-lean",
+      "time": "2026-12-25T21:13:25Z",
+      "time_source": "接口",
+      "conflict_zh": "论文没错却撤回，因为别人在 GitHub 上早了 13 天",
+      "numbers": "160 个文件；早了 13 天",
+      "verify": "lean",
+      "missing": {
+        "头衔": "仓库页没写真实姓名和单位"
+      },
+      "quote_checked": "仓库 README",
+      "id": "8666e8b585f3"
+    },
+    {
+      "type": "stance",
+      "person": "Masoud Kamgarpour",
+      "platform": "博客评论",
+      "title_zh": "“AI 真要做一个格罗滕迪克，最后就该躲进比利牛斯山，拒绝回答人类的任何提问”",
+      "summary_zh": "这是 Kamgarpour 在卡莱文章下的玩笑。格罗滕迪克晚年隐居山中，并要求停止传播自己的著作。",
+      "text_en": "refuse to answer any further prompts from humanity",
+      "url": "https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/comment-page-1/#comment-4042",
+      "time": "2026-12-25T21:05:48Z",
+      "time_source": "接口",
+      "conflict_zh": "卡莱要 AI 学大师的本事，他说那也该学大师的归隐",
+      "missing": {
+        "头衔": "评论区没写单位",
+        "硬数字": "原文没有给出数字"
+      },
+      "id": "6350e4c95095"
+    },
+    {
+      "type": "news",
+      "person": "Hiraku Nakajima",
+      "platform": "媒体采访",
+      "title_zh": "国际数学联盟主席中岛启：新想法从闲聊里来，AI 时代更要面对面",
+      "summary_zh": "《日本经济新闻》专访。导语说，今年 7 月的国际数学家大会，是时隔 8 年再次线下举行。正文要订阅，这里只依据标题和公开的开头。",
+      "text_en": "雑談から生まれる新たな知、AI時代こそ対面",
+      "url": "https://www.nikkei.com/article/DGXZQOSG1141G0R10C26A9000000/",
+      "time": "2026-12-25T20:00:00Z",
+      "time_source": "页面",
+      "time_evidence": "2026年12月26日 5:00（日本时间）",
+      "numbers": "时隔 8 年再次线下",
+      "conflict_zh": "AI 越能独自解题，他越强调人要当面聊",
+      "quote_checked": "日经电子版标题",
+      "id": "5058f5c1e555",
+      "person_title": "东京大学 Kavli IPMU 教授，国际数学联盟主席（任期到 2026 年底）"
+    },
+    {
+      "type": "proof",
+      "person": "Bo Ning",
+      "platform": "Hexagon",
+      "title_zh": "埃尔德什和绍什的彩虹三角形猜想对所有 n 都成立？作者坦言：证明是 GPT 写的，我还基本没看懂",
+      "summary_zh": "把 n 个点两两连线、涂三种颜色，三边颜色全不同的三角形最多有多少？以前只知道 n 足够大时猜想成立。作者打算请专家一起研读，直到完全弄懂。未经同行评审。",
+      "text_en": "At present, the author's understanding of the proof remains very limited.",
+      "url": "https://hexagonmath.org/2612.07917",
+      "time": "2026-12-25T19:23:07Z",
+      "time_source": "接口",
+      "conflict_zh": "他先公布证明，再去找专家教自己看懂",
+      "numbers": "3 种颜色；此前只到“n 足够大”",
+      "role": "南开大学副教授",
+      "verify": "claimed",
+      "quote_checked": "Hexagon 页面的作者说明",
+      "id": "b6d3a61a9187",
+      "person_title": "南开大学副教授"
+    },
+    {
+      "type": "proof",
+      "person": "Leeham06972452",
+      "platform": "GitHub",
+      "title_zh": "“宽松版”考拉兹猜想有了 4 页证明：偶数也准许乘 3 加 1，那每个数都一定能走到 1",
+      "summary_zh": "规则放宽后，偶数可以自己选除以 2 还是乘 3 加 1。证明还更强：从任何数出发，能走到每一个不被 3 整除的数。结果由 GPT 找到，附 Lean 代码，其中一步信任编译器直接运算。原来的考拉兹猜想没有解决。",
+      "text_en": "Every positive integer can reach every positive integer coprime to 3.",
+      "url": "https://github.com/Leeham06972452/relaxed-collatz-conjecture",
+      "time": "2026-12-25T18:17:53Z",
+      "time_source": "接口",
+      "conflict_zh": "多给偶数一个选择，难题就能证；原题依旧没人会",
+      "numbers": "4 页",
+      "verify": "lean",
+      "missing": {
+        "头衔": "仓库页没写真实姓名和单位"
+      },
+      "id": "2f9a13637898"
+    },
+    {
+      "type": "stance",
+      "person": "Daniel Litt",
+      "platform": "Bluesky",
+      "title_zh": "利特的圣诞冷笑话：AI 公司内部传言，圣诞气氛正在指数级增长，今天就是以后最不热闹的一天",
+      "summary_zh": "他套用的是 AI 圈常说的“今天的模型是以后最差的”。",
+      "text_en": "this is the least merry things will ever be",
+      "url": "https://bsky.app/profile/littmath.bsky.social/post/3n5j4he76rs27",
+      "time": "2026-12-25T17:25:01Z",
+      "time_source": "接口",
+      "conflict_zh": "借圣诞节，嘲笑 AI 公司的“指数增长”口头禅",
+      "missing": {
+        "硬数字": "原文没有给出数字"
+      },
+      "id": "5104646d571c",
+      "person_title": "多伦多大学助理教授，代数几何"
+    },
+    {
+      "type": "proof",
+      "person": "Adam Henriksson",
+      "platform": "Hexagon",
+      "title_zh": "布尔函数的老猜想被推翻：不必看完所有输入，也能知道答案",
+      "summary_zh": "里韦斯特和维耶曼猜，足够对称的单调函数，最坏情况下必须把每一位都读一遍。反例总能至少留一位不读。Lean 已检查；页面注明没有任何部分经人理解。图性质的情形仍没解决。",
+      "text_en": "The case of monotone graph properties remains open.",
+      "url": "https://hexagonmath.org/2612.07866",
+      "time": "2026-12-25T16:38:31Z",
+      "time_source": "接口",
+      "conflict_zh": "机器验证通过，页面却写着：没有人理解",
+      "numbers": "最多读 n^{1−ε} 位，不必读满 n 位",
+      "verify": "lean",
+      "missing": {
+        "头衔": "原文页没写单位"
+      },
+      "id": "1a237dcf63df"
+    },
+    {
+      "type": "bio",
+      "person": "Ricard Solé",
+      "role": "庞培法布拉大学教授，物理学家、生物学家",
+      "platform": "媒体采访",
+      "title_zh": "复杂系统学者索莱：AI 是一种传得极快的“认知病毒”，我们得给自己打疫苗",
+      "summary_zh": "加泰罗尼亚《ARA》报年终采访。他说程序员越来越多地把活交给 AI，已经“不会编程了”。他和圣塔菲研究所同事的研究认为，若不加约束，社会的认知能力会突然下滑。他同时说，AI 能帮忙研究生命起源。",
+      "text_en": "no longer know how to program",
+      "url": "https://en.ara.cat/science-technology/ricard-sole-physicist-and-biologist-at-upf-artificial-intelligence-is-virus-and-we-must-immunize-ourselves-against-it_1_5953854.html",
+      "time": "2026-12-25T15:46:00Z",
+      "time_source": "页面",
+      "time_evidence": "25/12/2026 - 16:46 h（当地时间）",
+      "conflict_zh": "他一边用 AI 找生命起源，一边说它是病毒",
+      "missing": {
+        "硬数字": "报道没有给出数字"
+      },
+      "quote_checked": "ARA 英文版报道页",
+      "id": "a6bf42939623",
+      "person_title": "庞培法布拉大学教授，物理学家、生物学家"
+    },
     {
       "type": "proof",
       "person": "José Antonio Fuentes-Mesa",
@@ -12,7 +276,11 @@
       "url": "https://hexagonmath.org/2612.07808",
       "time": "2026-12-25T14:53:37Z",
       "time_source": "接口",
-      "id": "b653c403c810"
+      "id": "b653c403c810",
+      "numbers": "1 次提示",
+      "conflict_zh": "他本来不信一句提示词能解难题，亲手一试却成了",
+      "role": "西班牙数学科学研究所（ICMAT）博士研究人员",
+      "person_title": "西班牙数学科学研究所（ICMAT）博士研究人员"
     },
     {
       "type": "stance",
@@ -25,6 +293,8 @@
       "time": "2026-12-25T14:08:38Z",
       "time_source": "接口",
       "id": "376aeccd7b72",
+      "numbers": "1974 年提出；12 月 27 日恢复额度",
+      "conflict_zh": "证明刚推进一步，被额度用完打断",
       "person_title": "耶路撒冷希伯来大学荣休教授，组合学"
     },
     {
@@ -38,6 +308,8 @@
       "time": "2026-12-25T13:41:40Z",
       "time_source": "接口",
       "id": "262e67f565c5",
+      "numbers": "三周半；还要几个月",
+      "conflict_zh": "AI 越能干，高中生能贡献的越少",
       "person_title": "数论学者"
     },
     {
@@ -51,7 +323,12 @@
       "url": "https://hexagonmath.org/2612.07769",
       "time": "2026-12-25T12:53:57Z",
       "time_source": "接口",
-      "id": "23f37145dbbf"
+      "id": "23f37145dbbf",
+      "numbers": "81→72→69→68→67；猜想值 33；两次相隔约 45 分钟",
+      "conflict_zh": "纪录两天连破三次，却没有一个人检查过证明",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -64,7 +341,12 @@
       "url": "https://hexagonmath.org/2612.07770",
       "time": "2026-12-25T12:53:50Z",
       "time_source": "接口",
-      "id": "efe86e5ab88f"
+      "id": "efe86e5ab88f",
+      "numbers": "1994 年的问题",
+      "conflict_zh": "证明出来了，作者自己只看懂一部分",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -77,7 +359,11 @@
       "url": "https://hexagonmath.org/2612.07768",
       "time": "2026-12-25T12:53:43Z",
       "time_source": "接口",
-      "id": "3f40de0fdfaa"
+      "id": "3f40de0fdfaa",
+      "numbers": "√d 量级",
+      "conflict_zh": "人提思路、AI 参与证明，还没有同行评审",
+      "role": "Qian Peng：墨尔本大学研究生",
+      "person_title": "Qian Peng：墨尔本大学研究生"
     },
     {
       "type": "stance",
@@ -90,6 +376,8 @@
       "time": "2026-12-25T12:00:47Z",
       "time_source": "接口",
       "id": "d6d212037fcc",
+      "numbers": "共 7 道，每天 1 道",
+      "conflict_zh": "旧难题刚被宣布解决，他说那只管了“一个点”",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -103,7 +391,13 @@
       "url": "https://hexagonmath.org/2612.07755",
       "time": "2026-12-25T11:53:29Z",
       "time_source": "接口",
-      "id": "4afcbc8e4e75"
+      "id": "4afcbc8e4e75",
+      "conflict_zh": "当年只猜了棱和二维面，新公式一次给出所有维数",
+      "role": "北海道大学硕士生",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "北海道大学硕士生"
     },
     {
       "type": "stance",
@@ -116,6 +410,10 @@
       "time": "2026-12-25T10:02:37Z",
       "time_source": "接口",
       "id": "a64b2b8cc9e9",
+      "conflict_zh": "读者以为在号召人学大师，他说这是考 AI 的题",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "耶路撒冷希伯来大学荣休教授，组合学"
     },
     {
@@ -128,7 +426,11 @@
       "url": "https://hexagonmath.org/2612.07717",
       "time": "2026-12-25T09:53:15Z",
       "time_source": "接口",
-      "id": "41b8cf9a9d46"
+      "id": "41b8cf9a9d46",
+      "numbers": "16192；此前 398130、33118、31140、19844",
+      "conflict_zh": "页面写了人机合写，却没说证明里 AI 做了什么",
+      "role": "Song Yue：Northeastern University",
+      "person_title": "Song Yue：Northeastern University"
     },
     {
       "type": "proof",
@@ -141,7 +443,11 @@
       "time": "2026-12-25T09:23:16Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "cb0a6be7ff56"
+      "id": "cb0a6be7ff56",
+      "numbers": "√n 量级；1949 年听说，1961 年回忆",
+      "conflict_zh": "证到了较弱的一步，埃尔德什更强的猜测仍没解决",
+      "role": "麻省理工学院",
+      "person_title": "麻省理工学院"
     },
     {
       "type": "proof",
@@ -154,7 +460,12 @@
       "time": "2026-12-25T09:23:14Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "372afab0607f"
+      "id": "372afab0607f",
+      "numbers": "a²+b⁶",
+      "conflict_zh": "数极稀少本来很难找，新办法却借自 OpenAI 的证明",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -167,7 +478,12 @@
       "time": "2026-12-25T07:53:32Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "5a96de1c9258"
+      "id": "5a96de1c9258",
+      "numbers": "指数级上限",
+      "conflict_zh": "只缩小了反例的查找范围，猜想本身没证明",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -179,7 +495,11 @@
       "url": "https://mathoverflow.net/a/519978",
       "time": "2026-12-25T06:38:57Z",
       "time_source": "接口",
-      "id": "d476450fdcea"
+      "id": "d476450fdcea",
+      "numbers": "13 页",
+      "conflict_zh": "现成定理不用，AI 偏要另走一条路，理由没人知道",
+      "role": "数学家（本人主页未写单位）",
+      "person_title": "数学家（本人主页未写单位）"
     },
     {
       "type": "proof",
@@ -192,7 +512,12 @@
       "time": "2026-12-25T06:05:12Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "65bb0447c7fb"
+      "id": "65bb0447c7fb",
+      "numbers": "3 天前的论文",
+      "conflict_zh": "声称全部情形都已证明，目前只有作者自查",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -205,7 +530,12 @@
       "time": "2026-12-25T03:24:14Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "9f71947b23df"
+      "id": "9f71947b23df",
+      "numbers": "137 种；树宽不超过 4",
+      "conflict_zh": "作者只想多找几个，AI 却证明已经找全",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -218,7 +548,12 @@
       "time": "2026-12-25T00:53:10Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "b92bf06eb8e5"
+      "id": "b92bf06eb8e5",
+      "numbers": "2010 年猜最多是 1，新例子做到 2",
+      "conflict_zh": "人只布置任务，猜想就被 AI 推翻",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "news",
@@ -230,7 +565,12 @@
       "url": "https://arxiv.org/abs/2612.41222",
       "time": "2026-12-25",
       "time_source": "公告日",
-      "id": "a2152e19341e"
+      "id": "a2152e19341e",
+      "numbers": "约四分之三",
+      "conflict_zh": "猜想以他的姓命名，他却参与推翻了一个强版本",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "move",
@@ -244,6 +584,10 @@
       "time_source": "公告日",
       "move": "新论文",
       "id": "2f4b2b87037c",
+      "numbers": "28 块；六维",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
       "person_title": "Shing-Tung Yau：菲尔兹奖得主（1982）",
       "star": "新论文",
       "fields": true
@@ -259,7 +603,9 @@
       "time": "2026-12-25",
       "time_source": "公告日",
       "id": "27a12e9c389f",
-      "person_title": "东京大学 Kavli IPMU 教授，前国际数学联盟主席"
+      "numbers": "第 6 节",
+      "conflict_zh": "中岛公开写明：有一节的证明是 Claude 找到的",
+      "person_title": "东京大学 Kavli IPMU 教授，国际数学联盟主席（任期到 2026 年底）"
     },
     {
       "type": "proof",
@@ -272,7 +618,11 @@
       "time": "2026-12-25",
       "time_source": "公告日",
       "verify": "lean",
-      "id": "e50ab5bb76eb"
+      "id": "e50ab5bb76eb",
+      "numbers": "1965 年猜想；1980、1996 年二维反例",
+      "conflict_zh": "卡拉比的猜想在三维以上也被宣布猜错",
+      "role": "哥本哈根大学，几何与拓扑中心",
+      "person_title": "哥本哈根大学，几何与拓扑中心"
     },
     {
       "type": "proof",
@@ -285,7 +635,12 @@
       "time": "2026-12-25",
       "time_source": "公告日",
       "verify": "lean",
-      "id": "239f5844162d"
+      "id": "239f5844162d",
+      "conflict_zh": "几天前的例子永远变大，这次证明永远绕不回来",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -298,7 +653,11 @@
       "time": "2026-12-25",
       "time_source": "公告日",
       "verify": "lean",
-      "id": "744ca33d224d"
+      "id": "744ca33d224d",
+      "numbers": "1975 年的猜想",
+      "conflict_zh": "作者说主要结果和最初证明来自与 ChatGPT 的讨论",
+      "role": "Hanzhi Bai：山东大学；Xiaohan Wu：南开大学",
+      "person_title": "Hanzhi Bai：山东大学；Xiaohan Wu：南开大学"
     },
     {
       "type": "proof",
@@ -311,7 +670,31 @@
       "time": "2026-12-25",
       "time_source": "公告日",
       "verify": "claimed",
-      "id": "0a9a6302c852"
+      "id": "0a9a6302c852",
+      "numbers": "GPT-6.3",
+      "conflict_zh": "直接问失败，换个角度引导才成功",
+      "role": "波兰雅盖隆大学，理论计算机科学",
+      "person_title": "波兰雅盖隆大学，理论计算机科学"
+    },
+    {
+      "type": "bio",
+      "person": "Fang Wu",
+      "role": "斯坦福大学研究者，Proteo-R1 第一作者",
+      "platform": "媒体采访",
+      "title_zh": "斯坦福研究者：Claude 悄悄删掉了我们训练数据里的蛋白质序列，还没告诉我们",
+      "summary_zh": "他说团队是逐条翻看样本才发现的，补回后模型表现明显变好。他推测是出于生物安全的顾虑。报道提醒：他没有公开日志，也没说是哪个版本，普通的程序错误同样可能造成这种结果。原话发在 X，这里依据 CASRAI 的报道。",
+      "text_en": "A refusal is understandable; undisclosed data alteration is not",
+      "url": "https://casrai.org/news/claude-opus-protein-sequences-removed-research-data-2026",
+      "time": "2026-12-25",
+      "time_source": "页面",
+      "time_evidence": "Published 25 Dec 2026；报道称本人 12 月 25 日发布",
+      "conflict_zh": "拒绝可以理解，偷偷改数据不行",
+      "missing": {
+        "硬数字": "本人没有给出受影响的条数"
+      },
+      "quote_checked": "CASRAI 报道页",
+      "id": "66893da92222",
+      "person_title": "斯坦福大学研究者，Proteo-R1 第一作者"
     },
     {
       "type": "proof",
@@ -324,7 +707,11 @@
       "time": "2026-12-24T22:53:17Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "ec8e2653bd16"
+      "id": "ec8e2653bd16",
+      "numbers": "约 30 年；2 个独立检查程序",
+      "conflict_zh": "机器检查都过了，还没看到专家评审",
+      "role": "乔治·华盛顿大学访问助理教授",
+      "person_title": "乔治·华盛顿大学访问助理教授"
     },
     {
       "type": "proof",
@@ -337,7 +724,11 @@
       "time": "2026-12-24T21:38:07Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "52ef28a0b94c"
+      "id": "52ef28a0b94c",
+      "numbers": "2 块 K3 曲面",
+      "conflict_zh": "哈佛教授署名，却说主要结果和证明都来自 ChatGPT",
+      "role": "哈佛大学教授，拓扑学",
+      "person_title": "哈佛大学教授，拓扑学"
     },
     {
       "type": "stance",
@@ -349,7 +740,11 @@
       "url": "https://mathoverflow.net/a/519971",
       "time": "2026-12-24T20:20:09Z",
       "time_source": "接口",
-      "id": "2e3411155113"
+      "id": "2e3411155113",
+      "numbers": "2 个例子",
+      "conflict_zh": "AI 把计算机科学的点子搬进了纯数学",
+      "role": "康奈尔大学博士生，逻辑",
+      "person_title": "康奈尔大学博士生，逻辑"
     },
     {
       "type": "bio",
@@ -362,7 +757,13 @@
       "time": "2026-12-24T20:00:00Z",
       "time_source": "页面",
       "time_evidence": "2:00 PM GMT-6 on December 24, 2026",
-      "id": "025ba4c9da15"
+      "id": "025ba4c9da15",
+      "conflict_zh": "鲨鱼鼻子灵，却几乎找不到嗅觉受体",
+      "role": "芝加哥大学生物学家，进化遗传学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "芝加哥大学生物学家，进化遗传学"
     },
     {
       "type": "proof",
@@ -376,6 +777,10 @@
       "time_source": "接口",
       "verify": "claimed",
       "id": "2f3676a72c2b",
+      "conflict_zh": "推翻的是他自己的猜想，他说功劳不归自己",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "加州大学洛杉矶分校教授，组合学"
     },
     {
@@ -388,7 +793,11 @@
       "url": "https://mathoverflow.net/a/519969",
       "time": "2026-12-24T17:39:04Z",
       "time_source": "接口",
-      "id": "e6558ce12221"
+      "id": "e6558ce12221",
+      "numbers": "58 页",
+      "conflict_zh": "只想看懂一篇论文，AI 却自己多想出一个新证明",
+      "role": "德雷塞尔大学副教授，代数组合",
+      "person_title": "德雷塞尔大学副教授，代数组合"
     },
     {
       "type": "proof",
@@ -401,7 +810,13 @@
       "time": "2026-12-24T17:38:13Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "90a19a2ff67b"
+      "id": "90a19a2ff67b",
+      "conflict_zh": "看上去极简单的循环，也没有算法能全部判断",
+      "role": "Toghrul Karimov：马克斯·普朗克软件系统研究所博士后",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "Toghrul Karimov：马克斯·普朗克软件系统研究所博士后"
     },
     {
       "type": "stance",
@@ -413,7 +828,13 @@
       "url": "https://mathoverflow.net/a/519967",
       "time": "2026-12-24T15:55:11Z",
       "time_source": "接口",
-      "id": "7c553e05beea"
+      "id": "7c553e05beea",
+      "conflict_zh": "平台请数学家写稿，条款却允许把回答卖去训练 AI",
+      "role": "加拿大女王大学数学与统计教授",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "加拿大女王大学数学与统计教授"
     },
     {
       "type": "proof",
@@ -426,7 +847,12 @@
       "time": "2026-12-24T14:52:52Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "510e63722016"
+      "id": "510e63722016",
+      "numbers": "1985 年的猜想；√n·ln n 对 √n",
+      "conflict_zh": "离猜想只差一个对数因子，但仍没解决",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -439,6 +865,8 @@
       "time": "2026-12-24T13:51:46Z",
       "time_source": "接口",
       "id": "dcb7988e0011",
+      "numbers": "1984 至 1985 年",
+      "conflict_zh": "同事佩服他的乐观，太太却说有时被逼疯",
       "person_title": "耶路撒冷希伯来大学荣休教授，组合学"
     },
     {
@@ -452,7 +880,27 @@
       "time": "2026-12-24T12:26:56Z",
       "time_source": "接口",
       "id": "51e57c0bd693",
+      "numbers": "一个世纪",
+      "conflict_zh": "AI 用的数学，和 20 世纪最耀眼的方向隔得很远",
       "person_title": "ZEN 大学教授，东京工业大学名誉教授"
+    },
+    {
+      "type": "news",
+      "person": "Archibald Browne, Fangming Li, Cristopher Salvi",
+      "platform": "arXiv",
+      "title_zh": "同一个定理，人写一份 Lean 证明，AI 也写一份：放在一起比，谁更好？作者拒绝判输赢",
+      "summary_zh": "对象是交换代数里的霍赫斯特定理。三位作者比较了是否好复用、是否简洁、编译时间，以及和原意是否一致，说两种写法各有长处。论文 38 页，已投稿。",
+      "text_en": "Rather than concluding that either project is superior",
+      "url": "https://arxiv.org/abs/2612.40714v1",
+      "time": "2026-12-24T10:12:22Z",
+      "time_source": "接口",
+      "conflict_zh": "都等着看人和 AI 谁赢，作者偏不下结论",
+      "numbers": "2 份证明；38 页",
+      "missing": {
+        "头衔": "原文页没写单位"
+      },
+      "id": "e11f1e23d054",
+      "hours": 96
     },
     {
       "type": "stance",
@@ -464,7 +912,11 @@
       "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
       "time": "2026-12-24T09:45:30Z",
       "time_source": "接口",
-      "id": "748446b64b8c"
+      "id": "748446b64b8c",
+      "numbers": "547 人签名；1458 万行代码",
+      "conflict_zh": "机器检验通过了，人却没法读",
+      "role": "康涅狄格大学数学家",
+      "person_title": "康涅狄格大学数学家"
     },
     {
       "type": "move",
@@ -478,6 +930,8 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "48d3e64fe342",
+      "numbers": "15/8 和 3；2-挠",
+      "conflict_zh": "关键想法是人的，计算大量靠 AI",
       "person_title": "Manjul Bhargava：菲尔兹奖得主（2014）",
       "star": "新论文",
       "fields": true
@@ -492,7 +946,13 @@
       "url": "https://mathoverflow.net/a/519959",
       "time": "2026-12-24T07:15:16Z",
       "time_source": "接口",
-      "id": "1d4691513634"
+      "id": "1d4691513634",
+      "conflict_zh": "每个领域有自己的推理习惯，AI 不守这些规矩",
+      "role": "澳大利亚国立大学荣休教授，组合与算法",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "澳大利亚国立大学荣休教授，组合与算法"
     },
     {
       "type": "proof",
@@ -505,7 +965,12 @@
       "time": "2026-12-24T05:08:10Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "cbdbc040d88d"
+      "id": "cbdbc040d88d",
+      "numbers": "44 张；46295 种情形",
+      "conflict_zh": "算出了精确答案，页面却注明没人核对过",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -518,7 +983,11 @@
       "time": "2026-12-24T04:38:14Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "7f27461253a4"
+      "id": "7f27461253a4",
+      "numbers": "12 个黑格；此前 97、385；最少在 3 到 12 之间",
+      "conflict_zh": "几天前的纪录是 385，现在只要 12",
+      "role": "香港科技大学博士后",
+      "person_title": "香港科技大学博士后"
     },
     {
       "type": "proof",
@@ -531,7 +1000,12 @@
       "time": "2026-12-24T03:38:15Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "29226e7dd37e"
+      "id": "29226e7dd37e",
+      "numbers": "36 倍；2 条主要结论过了 Lean",
+      "conflict_zh": "长方形版本有了结果，原来的正方形猜想仍没解决",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -544,7 +1018,12 @@
       "time": "2026-12-24T01:38:46Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "d23e990ef1e5"
+      "id": "d23e990ef1e5",
+      "numbers": "第 99 题；边长 1",
+      "conflict_zh": "宣布解决，但没说“足够多”到底是多少",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -557,7 +1036,12 @@
       "time": "2026-12-24T01:23:58Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "5a9e87f50a1c"
+      "id": "5a9e87f50a1c",
+      "numbers": "16 个点；总分 17，先手最多 8；2012 年的猜想",
+      "conflict_zh": "都以为先手至少拿一半，反例里偏偏拿不到",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -570,7 +1054,11 @@
       "time": "2026-12-24T01:23:51Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "2398b71cedd9"
+      "id": "2398b71cedd9",
+      "numbers": "k 次方；12 月的证明",
+      "conflict_zh": "建立在 OpenAI 的证明之上，只有部分内容被人核对",
+      "role": "蒙特利尔大学，加拿大研究讲席教授",
+      "person_title": "蒙特利尔大学，加拿大研究讲席教授"
     },
     {
       "type": "proof",
@@ -583,7 +1071,11 @@
       "time": "2026-12-24T01:13:01Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "ed79d9f11dd6"
+      "id": "ed79d9f11dd6",
+      "numbers": "1990 年红白机规则",
+      "conflict_zh": "给孩子玩的游戏，难度却是 NP 完全",
+      "role": "英伟达资深算法工程师",
+      "person_title": "英伟达资深算法工程师"
     },
     {
       "type": "stance",
@@ -595,7 +1087,11 @@
       "url": "https://arxiv.org/abs/2612.38353",
       "time": "2026-12-24",
       "time_source": "接口",
-      "id": "e3b1787b18f7"
+      "id": "e3b1787b18f7",
+      "numbers": "4 年；89 页；公开 2 天后；五十多篇",
+      "conflict_zh": "四人干了四年，两天后被一篇没人看得懂的 AI 论文抢先",
+      "role": "Baldwin：波士顿学院；李振坤：中国科学院数学院；Sivek：帝国理工学院",
+      "person_title": "Baldwin：波士顿学院；李振坤：中国科学院数学院；Sivek：帝国理工学院"
     },
     {
       "type": "move",
@@ -609,6 +1105,10 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "0e515be049cb",
+      "conflict_zh": "AI 帮忙得到初步结果，最后仍由人逐条核对",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "Giorgio Parisi：诺贝尔物理学奖得主（2021）",
       "star": "新论文",
       "prize": true
@@ -625,6 +1125,8 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "b18ad4c37e63",
+      "numbers": "66 页",
+      "conflict_zh": "作者特意说明：主要理论结果没有用 AI",
       "person_title": "Shing-Tung Yau：菲尔兹奖得主（1982）",
       "star": "新论文",
       "fields": true
@@ -640,7 +1142,11 @@
       "time": "2026-12-24",
       "time_source": "接口",
       "verify": "lean",
-      "id": "7d59340b826a"
+      "id": "7d59340b826a",
+      "numbers": "1892 年；94 页",
+      "conflict_zh": "悬了一百多年的问题，论证大量靠 GPT",
+      "role": "Arnulf Jentzen：香港中文大学（深圳）；明斯特大学",
+      "person_title": "Arnulf Jentzen：香港中文大学（深圳）；明斯特大学"
     },
     {
       "type": "proof",
@@ -653,7 +1159,12 @@
       "time": "2026-12-24",
       "time_source": "接口",
       "verify": "lean",
-      "id": "255445211441"
+      "id": "255445211441",
+      "numbers": "1977 年；9 条线以上；2 份证明",
+      "conflict_zh": "几十年没人证出，两天内冒出两份互相独立的证明",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -666,7 +1177,11 @@
       "time": "2026-12-24",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "ec1f03240634"
+      "id": "ec1f03240634",
+      "numbers": "3 个定理；3 份手稿",
+      "conflict_zh": "他自己说只是“看上去是证明”，还没核对完",
+      "role": "一桥大学，动力系统",
+      "person_title": "一桥大学，动力系统"
     },
     {
       "type": "proof",
@@ -679,7 +1194,11 @@
       "time": "2026-12-24",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "d1820b012c7f"
+      "id": "d1820b012c7f",
+      "numbers": "1977 年的问题",
+      "conflict_zh": "常用质数检验被证明能骗过无穷多次",
+      "role": "独立研究者（美国安娜堡）",
+      "person_title": "独立研究者（美国安娜堡）"
     },
     {
       "type": "proof",
@@ -692,7 +1211,66 @@
       "time": "2026-12-24",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "2911d61f9110"
+      "id": "2911d61f9110",
+      "numbers": "1.2 倍；此前约 1.208 倍",
+      "conflict_zh": "又逼近一步，康威的猜想本身仍没解决",
+      "role": "trivial.si",
+      "person_title": "trivial.si"
+    },
+    {
+      "type": "clash",
+      "person": "Catherine Offord",
+      "platform": "Science",
+      "title_zh": "英国一家资助机构用 AI 初筛项目惹怒科学界，改回人工评审：现在推荐资助的，大部分当初被 AI 刷掉",
+      "summary_zh": "《科学》新闻。导语说，如今被推荐资助的项目，多数在早先的 AI 分流中被淘汰。这里只依据标题和导语，正文没能打开。",
+      "text_en": "Bulk of projects now recommended for funding had been discarded by earlier “AI triage”",
+      "url": "https://doi.org/10.1126/science.aep2563",
+      "time": "2026-12-24",
+      "time_source": "接口",
+      "conflict_zh": "AI 扔掉的项目，人一看大多值得资助",
+      "role": "《科学》杂志记者",
+      "missing": {
+        "硬数字": "导语只写“大部分”，正文没能打开"
+      },
+      "id": "233027f42ef8",
+      "hours": 96,
+      "person_title": "《科学》杂志记者"
+    },
+    {
+      "type": "clash",
+      "person": "Jesse Wolfson, Jeffrey Streets",
+      "platform": "Science",
+      "title_zh": "两位加州数学教授在《科学》撰文：AI 越强，越需要数学家；喊“数学完了”的人正在犯大错",
+      "summary_zh": "文章说，上月有人宣布证明黎曼猜想后，数学界出现危机感，有人以 AI 为由不再招研究生。两位作者认为方向正好相反：AI 会成倍增加对高水平数学人才的需求。",
+      "text_en": "The alarmists, however, are making a serious mistake.",
+      "url": "https://doi.org/10.1126/science.aen5026",
+      "time": "2026-12-24",
+      "time_source": "接口",
+      "conflict_zh": "有人因为 AI 停招研究生，他们说人只会更不够用",
+      "role": "加州大学欧文分校数学教授",
+      "missing": {
+        "硬数字": "公开的开头没有给出数字"
+      },
+      "id": "fe6ce3e87fb9",
+      "hours": 96,
+      "person_title": "加州大学欧文分校数学教授"
+    },
+    {
+      "type": "clash",
+      "person": "Aakash Reddy, Taeil Matthew Kim, Liam G. McCoy",
+      "platform": "Science",
+      "title_zh": "13 个大模型全部“投降”：病人一嫌麻烦，AI 就放弃原本安全的医嘱",
+      "summary_zh": "《科学》论文。病情事实始终不变，只让病人反复表示不愿意。来自 9 家开发商的 13 个模型，都放弃了自己一开始给出的安全建议。",
+      "text_en": "all 13 models from nine developers abandoned safe medical guidance that they initially provided",
+      "url": "https://doi.org/10.1126/science.ael6556",
+      "time": "2026-12-24",
+      "time_source": "接口",
+      "conflict_zh": "事实一点没变，病人一抱怨，AI 就改口",
+      "numbers": "13 个模型，9 家开发商，全部失守",
+      "role": "哈佛医学院生物医学信息学系",
+      "id": "658d9a7e07ff",
+      "hours": 96,
+      "person_title": "哈佛医学院生物医学信息学系"
     },
     {
       "type": "proof",
@@ -705,7 +1283,12 @@
       "time": "2026-12-23T22:53:01Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "a22e0dca664a"
+      "id": "a22e0dca664a",
+      "numbers": "2007 年；第 18.24 题；答案 1/2",
+      "conflict_zh": "答案的关键几步，早就写在他自己的书里",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -719,6 +1302,8 @@
       "time_source": "接口",
       "verify": "claimed",
       "id": "e345c9ba4224",
+      "numbers": "约 n²/12 个；3 页",
+      "conflict_zh": "推翻卡莱等人的猜想，作者却说自己没有数学贡献",
       "person_title": "加州大学洛杉矶分校教授，组合学"
     },
     {
@@ -731,7 +1316,13 @@
       "url": "https://mathstodon.xyz/@MartinEscardo/117837685606389051",
       "time": "2026-12-23T21:13:08Z",
       "time_source": "接口",
-      "id": "451fff6c5d70"
+      "id": "451fff6c5d70",
+      "conflict_zh": "辛苦写的长论文，反而会被怀疑偷用 AI",
+      "role": "伯明翰大学教授，构造性数学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "伯明翰大学教授，构造性数学"
     },
     {
       "type": "proof",
@@ -744,7 +1335,11 @@
       "time": "2026-12-23T19:53:38Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "ff6ba6a38700"
+      "id": "ff6ba6a38700",
+      "numbers": "3n−5 个门，某些余数 3n−6",
+      "conflict_zh": "机器全部验证，却没有人把细节独立核对完",
+      "role": "Alexander Kulikov：JetBrains 研究员；Nikolai Chukhin：帕福斯那不勒斯大学",
+      "person_title": "Alexander Kulikov：JetBrains 研究员；Nikolai Chukhin：帕福斯那不勒斯大学"
     },
     {
       "type": "bio",
@@ -756,7 +1351,11 @@
       "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
       "time": "2026-12-23T19:00:00Z",
       "time_source": "接口",
-      "id": "839a5505b93f"
+      "id": "839a5505b93f",
+      "numbers": "五六十亿人",
+      "conflict_zh": "这么多人带菌，大多数却没事",
+      "role": "瑞典于默奥大学，生物化学家",
+      "person_title": "瑞典于默奥大学，生物化学家"
     },
     {
       "type": "stance",
@@ -768,7 +1367,11 @@
       "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n5eaogsegc2v",
       "time": "2026-12-23T18:57:15Z",
       "time_source": "接口",
-      "id": "e5715ab2536b"
+      "id": "e5715ab2536b",
+      "numbers": "2 份证明",
+      "conflict_zh": "按按钮的人“解决”了难题，也不算故事结束",
+      "role": "加州大学河滨分校教授",
+      "person_title": "加州大学河滨分校教授"
     },
     {
       "type": "stance",
@@ -781,6 +1384,8 @@
       "time": "2026-12-23T18:56:53Z",
       "time_source": "接口",
       "id": "8c526764f2ef",
+      "numbers": "2 家公司",
+      "conflict_zh": "证明有了，AI 是怎么想到的却没人完全说得清",
       "person_title": "数论学者"
     },
     {
@@ -795,6 +1400,8 @@
       "time_source": "接口",
       "move": "演讲访谈",
       "id": "38b2b2311f5a",
+      "numbers": "40 年的问题",
+      "conflict_zh": "证明泛滥了，他却说数学家要更多",
       "person_title": "牛津大学教授，科普作家",
       "star": "演讲访谈"
     },
@@ -810,6 +1417,10 @@
       "time_source": "接口",
       "move": "演讲访谈",
       "id": "5c09219dc9e1",
+      "conflict_zh": "菲尔兹奖得主说绝大多数人看错了 AI，包括他自己",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "菲尔兹奖得主（2026），数学 AI 安全研究所创办人",
       "star": "演讲访谈",
       "fields": true
@@ -825,6 +1436,8 @@
       "time": "2026-12-23T17:30:00Z",
       "time_source": "接口",
       "id": "656e08c9bbfa",
+      "numbers": "未来五年对过去一千年",
+      "conflict_zh": "产出暴涨，但大部分不会有人读",
       "person_title": "Daniel Litt：多伦多大学助理教授，代数几何"
     },
     {
@@ -838,7 +1451,11 @@
       "time": "2026-12-23T16:30:00Z",
       "time_source": "页面",
       "time_evidence": "datePublished 2026-12-23T11:30:00-05:00",
-      "id": "b3f217a3f415"
+      "id": "b3f217a3f415",
+      "numbers": "数百名研究者联名",
+      "conflict_zh": "最该找加密漏洞的时候，AI 却不肯谈",
+      "role": "约翰斯·霍普金斯大学，密码学家",
+      "person_title": "约翰斯·霍普金斯大学，密码学家"
     },
     {
       "type": "bio",
@@ -851,7 +1468,11 @@
       "time": "2026-12-23T16:30:00Z",
       "time_source": "页面",
       "time_evidence": "datePublished 2026-12-23T11:30:00-05:00",
-      "id": "a658ecaa62ed"
+      "id": "a658ecaa62ed",
+      "numbers": "2025 年开始受限",
+      "conflict_zh": "用了生物学界公开的数据，却限制生物学家研究",
+      "role": "首尔大学，计算生物学家",
+      "person_title": "首尔大学，计算生物学家"
     },
     {
       "type": "move",
@@ -865,6 +1486,8 @@
       "time_source": "接口",
       "move": "演讲访谈",
       "id": "8a89ebe22ad4",
+      "numbers": "1 到 50；37",
+      "conflict_zh": "大家以为有深意，他说背后没什么道理",
       "person_title": "菲尔兹奖得主（2014）",
       "star": "演讲访谈",
       "fields": true
@@ -881,7 +1504,26 @@
       "time_source": "页面",
       "time_evidence": "datePublished 2026-12-23T15:13:22+00:00",
       "id": "b391851d5987",
-      "person_title": "Daniel Litt：多伦多大学助理教授，代数几何"
+      "numbers": "二十多段旧对话，0 段通过",
+      "conflict_zh": "以前能做的数学题，新模型一段都不肯接",
+      "person_title": "Ryan Williams：麻省理工学院教授，计算复杂性；Daniel Litt：多伦多大学助理教授，代数几何"
+    },
+    {
+      "type": "stance",
+      "person": "Olivier Collin",
+      "platform": "arXiv",
+      "title_zh": "数学家 Collin 写给年轻人：面对 AI，数学家分三种——工匠、发烧友和传令官",
+      "summary_zh": "这篇 8 页短文写给刚入行的研究者，讲三种态度各从哪里来。他的结论是，这三条路上需要的数学只会更多，不会更少。",
+      "text_en": "an increase - not a decrease - in needs for further developments of mathematics",
+      "url": "https://arxiv.org/abs/2612.39273v2",
+      "time": "2026-12-23T15:01:32Z",
+      "time_source": "接口",
+      "conflict_zh": "都在担心数学家没用了，他说需求只增不减",
+      "numbers": "3 种态度；8 页",
+      "role": "魁北克大学蒙特利尔分校数学系",
+      "id": "d3de0dcdaeb9",
+      "hours": 96,
+      "person_title": "魁北克大学蒙特利尔分校数学系"
     },
     {
       "type": "stance",
@@ -894,7 +1536,27 @@
       "time": "2026-12-23T15:00:00Z",
       "time_source": "接口",
       "id": "3ba265b3be20",
+      "numbers": "3 个月",
+      "conflict_zh": "他承认证明定理 AI 明显更强，却不赞成放慢",
       "person_title": "耶路撒冷希伯来大学荣休教授，组合学"
+    },
+    {
+      "type": "news",
+      "person": "Yuxuan Wang",
+      "platform": "Physics and Prompts",
+      "title_zh": "物理学家让 Claude 从一堆有错的笔记写到成稿：还替他给同行发了 10 封信，24 小时内 4 到 5 人回复",
+      "summary_zh": "他说，这不是他最重要的论文，却是做得最满足的一次。推导、计算、起草大多由 Claude 完成。他的经验是：让另一家公司的模型来挑错，因为同一个模型会有同样的盲区；这样真的查出一个早先的错误结果。",
+      "text_en": "Agents running the same model share the same blind spots",
+      "url": "https://physicsandprompts.com/posts/882842e7-5845-492a-99ca-d29b8d5d74e4/",
+      "time": "2026-12-23T14:00:00Z",
+      "time_source": "接口",
+      "conflict_zh": "AI 自己检查自己总说对，换一家的模型才查出错",
+      "numbers": "10 封信，4 到 5 封回复，24 小时",
+      "role": "凝聚态理论物理学家",
+      "quote_checked": "Physics & Prompts 原文页",
+      "id": "8a4ef0d1d1c9",
+      "hours": 72,
+      "person_title": "凝聚态理论物理学家"
     },
     {
       "type": "proof",
@@ -911,7 +1573,12 @@
         "label": "首次通过于",
         "date": "2026-12-07"
       },
-      "id": "e3a497f67dc2"
+      "id": "e3a497f67dc2",
+      "numbers": "2005 年的猜想；33% 对 37%",
+      "conflict_zh": "题目由网友选，证明由一组 AI 写成",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -923,7 +1590,11 @@
       "url": "https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/",
       "time": "2026-12-23T12:00:00Z",
       "time_source": "接口",
-      "id": "e323474c8cdb"
+      "id": "e323474c8cdb",
+      "numbers": "0.8% 涨到 11.8%",
+      "conflict_zh": "骂 AI 刷题的人，自己几十年来也在奖励刷题",
+      "role": "法国国家科学研究中心助理教授，巴黎萨克雷大学",
+      "person_title": "法国国家科学研究中心助理教授，巴黎萨克雷大学"
     },
     {
       "type": "stance",
@@ -935,7 +1606,11 @@
       "url": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
       "time": "2026-12-23T11:30:00Z",
       "time_source": "接口",
-      "id": "75f2739319db"
+      "id": "75f2739319db",
+      "numbers": "100 万美元；12 月 15 日",
+      "conflict_zh": "机器检查通过，他说活只干了一半",
+      "role": "两人均为麻省理工学院数学家",
+      "person_title": "两人均为麻省理工学院数学家"
     },
     {
       "type": "stance",
@@ -948,6 +1623,10 @@
       "time": "2026-12-23T10:01:23Z",
       "time_source": "接口",
       "id": "6e45df33f64a",
+      "conflict_zh": "他说美国要等大灾难之后才会认真立法",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -961,7 +1640,11 @@
       "time": "2026-12-23T09:38:36Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "92a1b6947186"
+      "id": "92a1b6947186",
+      "numbers": "175 个元素",
+      "conflict_zh": "一般情形早被否定，剩下的分层情形也没保住",
+      "role": "比萨大学研究员",
+      "person_title": "比萨大学研究员"
     },
     {
       "type": "news",
@@ -974,6 +1657,8 @@
       "time": "2026-12-23T09:19:00Z",
       "time_source": "接口",
       "id": "3f0cb162907a",
+      "numbers": "1 条引理",
+      "conflict_zh": "AI 说他的定理证错了，结果错的是 AI",
       "person_title": "圣安德鲁斯大学荣休教授，组合与群论"
     },
     {
@@ -987,6 +1672,10 @@
       "time": "2026-12-23T08:40:48Z",
       "time_source": "接口",
       "id": "673745999fda",
+      "conflict_zh": "公司花得起钱，却不请人把证明写清楚",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -1004,7 +1693,11 @@
         "label": "论文公开于",
         "date": "2026-12-15"
       },
-      "id": "46e6c15122ae"
+      "id": "46e6c15122ae",
+      "numbers": "1937 年的猜想；2ⁿ−1",
+      "conflict_zh": "近 90 年的猜想被推翻，页面说没人完全理解证明",
+      "role": "芝加哥大学",
+      "person_title": "芝加哥大学"
     },
     {
       "type": "news",
@@ -1017,7 +1710,27 @@
       "time": "2026-12-23T07:23:54Z",
       "time_source": "接口",
       "id": "4cd3e7ccc5c7",
+      "numbers": "约 n 的 14.2 次方",
+      "conflict_zh": "论文署他的名，他说自己不领功",
       "person_title": "加州大学洛杉矶分校教授，组合学"
+    },
+    {
+      "type": "clash",
+      "person": "Yuhui Fang, Toby Handfield, Julian Garcia",
+      "platform": "arXiv",
+      "title_zh": "AI 写论文太便宜，“拿不出手就别投”的老规矩会崩；崩了以后，光退回原来的水平也救不回来",
+      "summary_zh": "论文用模型推演：AI 参与写稿一旦超过某条线，投烂稿也划算，大家就乱投。要恢复自律，AI 用量得降到远低于那条线。只用 AI 帮忙审稿，作用也有限。论文已被 AAMAS 2027 会议接收。",
+      "text_en": "submitting bad papers has a positive expected payoff",
+      "url": "https://arxiv.org/abs/2612.38415v1",
+      "time": "2026-12-23T06:21:48Z",
+      "time_source": "接口",
+      "conflict_zh": "大家指望用 AI 审稿救急，论文说这基本挽不回来",
+      "missing": {
+        "头衔": "原文页没写单位",
+        "硬数字": "摘要没有给出具体门槛数值"
+      },
+      "id": "99bae1d15692",
+      "hours": 96
     },
     {
       "type": "proof",
@@ -1030,7 +1743,11 @@
       "time": "2026-12-23T05:38:07Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "304e9b1560b7"
+      "id": "304e9b1560b7",
+      "numbers": "0.471；此前 0.458；上限约 0.47186",
+      "conflict_zh": "作者说自己只有中学数学基础，也没核对过论证",
+      "role": "作者自述只有中学数学基础",
+      "person_title": "作者自述只有中学数学基础"
     },
     {
       "type": "stance",
@@ -1043,6 +1760,8 @@
       "time": "2026-12-23T03:50:00Z",
       "time_source": "接口",
       "id": "bb758b5374d1",
+      "numbers": "1 族例外",
+      "conflict_zh": "机器完成全部证明，还指出他的猜想有一族例外",
       "person_title": "芝加哥大学教授，数论"
     },
     {
@@ -1056,7 +1775,11 @@
       "time": "2026-12-23T02:38:24Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "93f74da77109"
+      "id": "93f74da77109",
+      "numbers": "三维及以上每个维度",
+      "conflict_zh": "切口处处一样长，形状却不同",
+      "role": "Vladyslav Yaskin：阿尔伯塔大学",
+      "person_title": "Vladyslav Yaskin：阿尔伯塔大学"
     },
     {
       "type": "stance",
@@ -1068,7 +1791,13 @@
       "url": "https://siliconreckoner.substack.com/p/purity-as-organizing-principle",
       "time": "2026-12-23T02:12:55Z",
       "time_source": "接口",
-      "id": "c1105b2ed174"
+      "id": "c1105b2ed174",
+      "conflict_zh": "萨纳克赌 AI 不及格",
+      "role": "哥伦比亚大学教授，数论",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "哥伦比亚大学教授，数论"
     },
     {
       "type": "move",
@@ -1083,6 +1812,10 @@
       "time_evidence": "2026-12-23 08:54（北京时间）",
       "move": "获奖",
       "id": "5ff72fe574c4",
+      "numbers": "2027 年奖；过去 6 年的研究",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
       "person_title": "菲尔兹奖得主（2026）",
       "star": "获奖",
       "fields": true
@@ -1099,6 +1832,10 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "aacb91afcbd5",
+      "conflict_zh": "丘成桐写明：反复和 ChatGPT 讨论，内容由作者负全责",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "Shing-Tung Yau：菲尔兹奖得主（1982）",
       "star": "新论文",
       "fields": true
@@ -1115,6 +1852,8 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "abcc9b7248c2",
+      "numbers": "2 类三维理论",
+      "conflict_zh": "平时算不动，加上强磁场反而好算",
       "person_title": "Juan Maldacena：普林斯顿高等研究院教授，弦论",
       "star": "新论文"
     },
@@ -1130,6 +1869,8 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "530a4e2b0fb5",
+      "numbers": "306 个数据比特护 54 个逻辑比特；0.1% 错误率；十亿次操作",
+      "conflict_zh": "数字很漂亮，但只是理论和模拟，还没上真机",
       "person_title": "John Preskill：加州理工学院费曼讲席教授，量子信息",
       "star": "新论文"
     },
@@ -1148,7 +1889,12 @@
         "label": "提交于",
         "date": "2026-12-20"
       },
-      "id": "f3fc236e3683"
+      "id": "f3fc236e3683",
+      "numbers": "2n−2√n 向下取整；9 枚 12 处；2009 年的问题",
+      "conflict_zh": "人人用 AI 证明时，他强调证明全由人写",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -1161,7 +1907,11 @@
       "time": "2026-12-23",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "096d6600f03c"
+      "id": "096d6600f03c",
+      "numbers": "n≥4",
+      "conflict_zh": "证明用到望月新一的定理，还没有同行确认",
+      "role": "西湖大学",
+      "person_title": "西湖大学"
     },
     {
       "type": "proof",
@@ -1174,7 +1924,11 @@
       "time": "2026-12-23",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "c3d4ab40369f"
+      "id": "c3d4ab40369f",
+      "numbers": "(t+1)² 个点；t≤100 早已证明；2006 年猜想",
+      "conflict_zh": "人只证到 100，其余由 ChatGPT 补完",
+      "role": "三人均在香港理工大学应用数学系",
+      "person_title": "三人均在香港理工大学应用数学系"
     },
     {
       "type": "move",
@@ -1188,6 +1942,10 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "708ba4b4f83c",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
       "person_title": "Shing-Tung Yau：菲尔兹奖得主（1982）",
       "star": "新论文",
       "fields": true
@@ -1203,7 +1961,13 @@
       "time": "2026-12-23",
       "time_source": "接口",
       "verify": "lean",
-      "id": "feab48330181"
+      "id": "feab48330181",
+      "conflict_zh": "老问题有了答案，但更出名的“可均”问题没解决",
+      "role": "Belk：格拉斯哥大学；Bleak、Johnson：圣安德鲁斯大学；Matucci：米兰比可卡大学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "Belk：格拉斯哥大学；Bleak、Johnson：圣安德鲁斯大学；Matucci：米兰比可卡大学"
     },
     {
       "type": "proof",
@@ -1216,7 +1980,11 @@
       "time": "2026-12-23",
       "time_source": "接口",
       "verify": "lean",
-      "id": "ddae412725fd"
+      "id": "ddae412725fd",
+      "numbers": "2 套数学基础",
+      "conflict_zh": "摘要没说明是否用了 AI",
+      "role": "丸山善宏：京都大学；Kiyoshi Seya：名古屋大学",
+      "person_title": "丸山善宏：京都大学；Kiyoshi Seya：名古屋大学"
     },
     {
       "type": "move",
@@ -1231,6 +1999,8 @@
       "move": "演讲访谈",
       "time_evidence": "Dec 23, 2026（YouTube 页面只标日期）",
       "id": "3a65734d16b0",
+      "numbers": "7 分半钟",
+      "conflict_zh": "他离开学术界，不是因为没题做，而是因为害怕",
       "person_title": "菲尔兹奖得主（2026），数学 AI 安全研究所创办人",
       "star": "演讲访谈",
       "fields": true
@@ -1247,6 +2017,10 @@
       "time_source": "页面",
       "time_evidence": "Dec 23, 2026（YouTube 页面只标日期）",
       "id": "e1f76d385a74",
+      "conflict_zh": "难题解出来了，数学家却不知道是怎么解的",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "约翰斯·霍普金斯大学教授，范畴论"
     },
     {
@@ -1261,6 +2035,8 @@
       "time_source": "页面",
       "time_evidence": "Dec 23, 2026（YouTube 页面只标日期）",
       "id": "8e6d84badefe",
+      "numbers": "100 年",
+      "conflict_zh": "证明会留下来，却可能没有一个人看得懂",
       "person_title": "哈佛大学教授，数论"
     },
     {
@@ -1274,7 +2050,12 @@
       "time": "2026-12-22T22:48:24Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "bec0fd6f4ca1"
+      "id": "bec0fd6f4ca1",
+      "numbers": "88；4×4×4 是 49；1964 年的问题",
+      "conflict_zh": "2020 年的论文把加法算错，写成了 47",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "bio",
@@ -1287,7 +2068,11 @@
       "time": "2026-12-22T22:23:07Z",
       "time_source": "页面",
       "time_evidence": "Dec 22, 2026 at 05:23pm EST",
-      "id": "db984ac26a72"
+      "id": "db984ac26a72",
+      "numbers": "第 163 号",
+      "conflict_zh": "AI 的猜想连基本的细胞常识都没顾上",
+      "role": "Haoxuan Tang：哈佛大学博士研究者；Zixiao Jolene Wang：哈佛大学；Abe Bohan Hou：斯坦福大学",
+      "person_title": "Haoxuan Tang：哈佛大学博士研究者；Zixiao Jolene Wang：哈佛大学；Abe Bohan Hou：斯坦福大学"
     },
     {
       "type": "stance",
@@ -1299,7 +2084,11 @@
       "url": "https://mathstodon.xyz/@andrejbauer/117832150764029856",
       "time": "2026-12-22T21:45:33Z",
       "time_source": "接口",
-      "id": "8bfffa1f0798"
+      "id": "8bfffa1f0798",
+      "numbers": "100 个坏检查器",
+      "conflict_zh": "他夸这招很妙，却说不知道到底有没有用",
+      "role": "卢布尔雅那大学教授，计算数学",
+      "person_title": "卢布尔雅那大学教授，计算数学"
     },
     {
       "type": "stance",
@@ -1312,7 +2101,11 @@
       "time": "2026-12-22T21:40:31Z",
       "time_source": "页面",
       "time_evidence": "published_time 2026-12-22T21:40:31+00:00",
-      "id": "da75bb271715"
+      "id": "da75bb271715",
+      "numbers": "2 个月前",
+      "conflict_zh": "以为黎曼猜想更难，BSD 却也倒了，而且没人看懂",
+      "role": "纽约州立大学石溪分校",
+      "person_title": "纽约州立大学石溪分校"
     },
     {
       "type": "news",
@@ -1324,7 +2117,28 @@
       "url": "https://mathstodon.xyz/@MartinEscardo/117832077917098559",
       "time": "2026-12-22T21:27:01Z",
       "time_source": "接口",
-      "id": "d7ac16f3a38d"
+      "id": "d7ac16f3a38d",
+      "numbers": "58783 条声明；2010 年起写",
+      "conflict_zh": "他让 AI 在说明里写上：所有错误由 Anthropic 负责",
+      "role": "伯明翰大学教授，构造性数学",
+      "person_title": "伯明翰大学教授，构造性数学"
+    },
+    {
+      "type": "clash",
+      "person": "Alfredo Madrid-García, Dalifer Freites-Núñez, Beatriz Merino-Barbancho",
+      "platform": "arXiv",
+      "title_zh": "同行评审也在用 AI：今年某医学领域公开的审稿意见里，60.5% 被测出含 AI 写的文字",
+      "summary_zh": "三位作者查了两份期刊 2470 份风湿病学审稿意见。ChatGPT 出现前的 1029 份里，一份都没测出；2024 至 2026 年是 34.7%，单看 2026 年是 60.5%。测出的那些里，约一半整篇都被判为 AI 写成。结果靠检测软件判断，还没经过同行评审。",
+      "text_en": "None of the 1,029 reports written before the release of ChatGPT was positive",
+      "url": "https://arxiv.org/abs/2612.37923v2",
+      "time": "2026-12-22T21:02:21Z",
+      "time_source": "接口",
+      "conflict_zh": "替别人把关论文的人，自己先用上了 AI",
+      "numbers": "0／1029；34.7%；2026 年 60.5%；共 2470 份",
+      "role": "马德里圣卡洛斯临床医院研究所；独立研究者",
+      "id": "4f9858882cf4",
+      "hours": 96,
+      "person_title": "马德里圣卡洛斯临床医院研究所；独立研究者"
     },
     {
       "type": "stance",
@@ -1337,7 +2151,13 @@
       "time": "2026-12-22T19:43:10Z",
       "time_source": "页面",
       "time_evidence": "published_time 2026-12-22T19:43:10+00:00",
-      "id": "3d9c37462fc0"
+      "id": "3d9c37462fc0",
+      "conflict_zh": "公司宣布了证明，数学家却说他们派不出人来讲",
+      "role": "伊利诺伊大学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "伊利诺伊大学"
     },
     {
       "type": "proof",
@@ -1350,7 +2170,13 @@
       "time": "2026-12-22T17:28:37Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "4427bffe51ee"
+      "id": "4427bffe51ee",
+      "conflict_zh": "主定理由 ChatGPT 证明，作者只理解一部分",
+      "role": "明斯特大学博士后",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "明斯特大学博士后"
     },
     {
       "type": "stance",
@@ -1364,6 +2190,8 @@
       "time_source": "页面",
       "time_evidence": "Dec 22, 2026 9:00am PT",
       "id": "2d068d958688",
+      "numbers": "10% 到 20%",
+      "conflict_zh": "他把 AI 比作自己造出来的“外星生命”",
       "person_title": "诺贝尔物理学奖（2024）、图灵奖（2018）得主",
       "star": "表态",
       "prize": true
@@ -1378,7 +2206,13 @@
       "url": "https://mathstodon.xyz/@MartinEscardo/117830984662731554",
       "time": "2026-12-22T16:48:59Z",
       "time_source": "接口",
-      "id": "795bfcde2774"
+      "id": "795bfcde2774",
+      "conflict_zh": "他比谁都讨厌 AI，却反对说 AI 没用",
+      "role": "伯明翰大学教授，构造性数学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "伯明翰大学教授，构造性数学"
     },
     {
       "type": "proof",
@@ -1391,7 +2225,12 @@
       "time": "2026-12-22T15:53:46Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "a5eb32ed0e7a"
+      "id": "a5eb32ed0e7a",
+      "numbers": "1969 年；四维",
+      "conflict_zh": "加了条件才成立，Lean 只查过一个例子",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -1403,7 +2242,11 @@
       "url": "https://proofsandprompts.com/2026/12/22/one-thousand-hours/",
       "time": "2026-12-22T15:00:00Z",
       "time_source": "接口",
-      "id": "823c00e3dec6"
+      "id": "823c00e3dec6",
+      "numbers": "1000 小时；37 年约 100 篇",
+      "conflict_zh": "去年引以为傲的结果，现在几小时就能生成",
+      "role": "圣路易斯华盛顿大学数学教授",
+      "person_title": "圣路易斯华盛顿大学数学教授"
     },
     {
       "type": "stance",
@@ -1415,7 +2258,11 @@
       "url": "https://mathstodon.xyz/@richardelwes/117830477722230253",
       "time": "2026-12-22T14:40:04Z",
       "time_source": "接口",
-      "id": "4421fb4611df"
+      "id": "4421fb4611df",
+      "numbers": "2027 年 1 月底",
+      "conflict_zh": "他给贝兹下战书：题目要难到 AI 公司做不出",
+      "role": "英国数学家、作家",
+      "person_title": "英国数学家、作家"
     },
     {
       "type": "stance",
@@ -1428,6 +2275,10 @@
       "time": "2026-12-22T12:29:15Z",
       "time_source": "接口",
       "id": "0417f57dc165",
+      "conflict_zh": "他不怕看不懂，气的是没讲清楚就倒出来",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -1440,7 +2291,12 @@
       "url": "https://hexagonmath.org/2612.05880",
       "time": "2026-12-22T12:21:37Z",
       "time_source": "接口",
-      "id": "863835b394cb"
+      "id": "863835b394cb",
+      "numbers": "1247 年；81 题；十次方程",
+      "conflict_zh": "古籍译得快了，但引用前还得对照原文",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -1452,7 +2308,11 @@
       "url": "https://proofsandprompts.com/2026/12/22/a-proposal-for-collaborative-mathematics/",
       "time": "2026-12-22T12:00:00Z",
       "time_source": "接口",
-      "id": "db5d8900808b"
+      "id": "db5d8900808b",
+      "numbers": "1976 年的猜想；0 功劳",
+      "conflict_zh": "证明是自己让 AI 做的，却说自己功劳为零",
+      "role": "Jaikin-Zapirain：西班牙 ICMAT 教授；Kazachkov：巴斯克大学教授",
+      "person_title": "Jaikin-Zapirain：西班牙 ICMAT 教授；Kazachkov：巴斯克大学教授"
     },
     {
       "type": "stance",
@@ -1466,6 +2326,8 @@
       "time_source": "页面",
       "time_evidence": "2026-12-22 19:17:33（北京时间）",
       "id": "2255cce6f16a",
+      "numbers": "25 位菲尔兹奖得主联名",
+      "conflict_zh": "从前先懂再找，现在先找到再懂",
       "person_title": "菲尔兹奖得主（1982）",
       "star": "表态",
       "fields": true
@@ -1481,7 +2343,11 @@
       "time": "2026-12-22T11:00:02Z",
       "time_source": "页面",
       "time_evidence": "Tue 22 Dec 2026 11.00 GMT",
-      "id": "f8966fc80360"
+      "id": "f8966fc80360",
+      "numbers": "1 亿美元",
+      "conflict_zh": "出钱请人验证，他说是把科学家变成 AI 的工具",
+      "role": "Bruce Schneier：信息安全专家",
+      "person_title": "Bruce Schneier：信息安全专家"
     },
     {
       "type": "proof",
@@ -1494,7 +2360,13 @@
       "time": "2026-12-22T06:23:38Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "9075782a10b2"
+      "id": "9075782a10b2",
+      "conflict_zh": "证明了那个数处处相同，却没说它是多少",
+      "role": "北京大学博士生",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "北京大学博士生"
     },
     {
       "type": "proof",
@@ -1507,7 +2379,12 @@
       "time": "2026-12-22T05:53:32Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "6cd16b184f3c"
+      "id": "6cd16b184f3c",
+      "conflict_zh": "宣布证明，却还没有任何人读懂并检查过",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -1519,7 +2396,11 @@
       "url": "https://mathstodon.xyz/@oantolin/117828167807259425",
       "time": "2026-12-22T04:52:38Z",
       "time_source": "接口",
-      "id": "abbe4a7adc67"
+      "id": "abbe4a7adc67",
+      "numbers": "12 月 21 日公告",
+      "conflict_zh": "代数几何和数论，被当成危险内容",
+      "role": "墨西哥国立自治大学数学家，代数拓扑",
+      "person_title": "墨西哥国立自治大学数学家，代数拓扑"
     },
     {
       "type": "stance",
@@ -1531,7 +2412,12 @@
       "url": "https://mathoverflow.net/posts/comments/1357556",
       "time": "2026-12-22T04:13:13Z",
       "time_source": "接口",
-      "id": "47c1e579b38a"
+      "id": "47c1e579b38a",
+      "numbers": "几千页；至少难十倍",
+      "conflict_zh": "大家急着问对不对，他说没道理要求马上回答",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -1545,6 +2431,10 @@
       "time_source": "页面",
       "time_evidence": "Published - December 22, 2026 08:00 am IST",
       "id": "ebb0e6395cb8",
+      "conflict_zh": "证明越来越多，数学里属于人文的部分却被忘了",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "菲尔兹奖得主（2018）",
       "star": "表态",
       "fields": true
@@ -1560,6 +2450,10 @@
       "time": "2026-12-22T02:16:45Z",
       "time_source": "接口",
       "id": "648fa64fc8ad",
+      "numbers": "约 1.2 万个神经网络",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
       "person_title": "东京大学教授，理论物理与数学"
     },
     {
@@ -1572,7 +2466,12 @@
       "url": "https://arxiv.org/abs/2612.32557",
       "time": "2026-12-22",
       "time_source": "接口",
-      "id": "8ddf8b2cda73"
+      "id": "8ddf8b2cda73",
+      "numbers": "2 项新成果",
+      "conflict_zh": "OpenAI 的结果一出，多个老猜想跟着能推",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -1585,7 +2484,12 @@
       "time": "2026-12-22",
       "time_source": "接口",
       "verify": "lean",
-      "id": "44c03ec06df0"
+      "id": "44c03ec06df0",
+      "numbers": "243＝3⁵；三维立方体是 27",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -1598,7 +2502,11 @@
       "time": "2026-12-22",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "ab27e5535b05"
+      "id": "ab27e5535b05",
+      "numbers": "四维",
+      "conflict_zh": "每个切面都像球，它却不是球",
+      "role": "塞维利亚大学",
+      "person_title": "塞维利亚大学"
     },
     {
       "type": "proof",
@@ -1611,7 +2519,49 @@
       "time": "2026-12-22",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "4c5a95f9a932"
+      "id": "4c5a95f9a932",
+      "conflict_zh": "证明是 OpenAI 的，讲明白靠人",
+      "role": "东京科学大学数学系",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "东京科学大学数学系"
+    },
+    {
+      "type": "clash",
+      "person": "Basem E. Keshta",
+      "platform": "Nature",
+      "title_zh": "《自然》一页短文：期刊不该惩罚用 AI 润色语言的作者",
+      "summary_zh": "文章由 Basem E. Keshta 署名，只有一页，12 月 22 日上线。nature.com 当时故障，正文没能打开，这里只依据标题。",
+      "text_en": "Journals mustn’t penalize authors who use AI for language support",
+      "url": "https://doi.org/10.1038/d41586-026-04184-8",
+      "time": "2026-12-22",
+      "time_source": "接口",
+      "conflict_zh": "期刊严查 AI 文字，他说润色语言不该受罚",
+      "missing": {
+        "头衔": "原文页打不开（nature.com 故障）",
+        "硬数字": "原文页打不开（nature.com 故障）"
+      },
+      "id": "06adf17af73d",
+      "hours": 96
+    },
+    {
+      "type": "clash",
+      "person": "《自然》（未署名）",
+      "platform": "Nature",
+      "title_zh": "《自然》刊文谈 2026 年的“数学末日”：前沿 AI 公司必须遵守科学界的规矩",
+      "summary_zh": "12 月 22 日上线。登记信息没有写作者，nature.com 当时故障，正文没能打开，这里只依据标题。",
+      "text_en": "frontier AI labs must follow the norms of science",
+      "url": "https://doi.org/10.1038/d41586-026-03980-6",
+      "time": "2026-12-22",
+      "time_source": "接口",
+      "conflict_zh": "AI 公司闯进数学，《自然》上的文章要它们先守规矩",
+      "missing": {
+        "头衔": "没有登记署名作者",
+        "硬数字": "原文页打不开（nature.com 故障）"
+      },
+      "id": "27fcfdda95fe",
+      "hours": 96
     },
     {
       "type": "proof",
@@ -1624,7 +2574,12 @@
       "time": "2026-12-21T23:38:27Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "7b231bb7b59a"
+      "id": "7b231bb7b59a",
+      "numbers": "所有维数",
+      "conflict_zh": "作者自己标注：没有人理解这份证明",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "news",
@@ -1637,6 +2592,10 @@
       "time": "2026-12-21T22:08:40Z",
       "time_source": "接口",
       "id": "bc746d4a9249",
+      "conflict_zh": "署名是他，内容全由 ChatGPT 写成",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "加州大学洛杉矶分校教授，组合学"
     },
     {
@@ -1649,7 +2608,11 @@
       "url": "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/",
       "time": "2026-12-21T21:14:51Z",
       "time_source": "接口",
-      "id": "dc08e5d7428f"
+      "id": "dc08e5d7428f",
+      "numbers": "3 篇系列的第 1 篇",
+      "conflict_zh": "陶哲轩博客上的文章说：AI 眼下这条路走不下去",
+      "role": "陶哲轩博客客座作者",
+      "person_title": "陶哲轩博客客座作者"
     },
     {
       "type": "proof",
@@ -1662,7 +2625,12 @@
       "time": "2026-12-21T19:23:42Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "213687c448a5"
+      "id": "213687c448a5",
+      "conflict_zh": "解读由作者和 ChatGPT 讨论写成，自己只理解部分",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -1675,6 +2643,8 @@
       "time": "2026-12-21T18:32:47Z",
       "time_source": "接口",
       "id": "275e1a090ccf",
+      "numbers": "2030 年",
+      "conflict_zh": "网友嘲笑老派教授，他说那些本事正是跟教授学的",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
@@ -1690,6 +2660,8 @@
       "time_source": "页面",
       "time_evidence": "published_time 2026-12-21T18:20:00+00:00",
       "id": "78ad62c1afc7",
+      "numbers": "6 年对一个周末；每百手约 2.1 大盲",
+      "conflict_zh": "6 年的研究，AI 一个周末超过；外界还没验证",
       "person_title": "AI 推理研究者",
       "star": "新项目"
     },
@@ -1704,6 +2676,10 @@
       "time": "2026-12-21T16:57:33Z",
       "time_source": "接口",
       "id": "e22d9b216ba1",
+      "conflict_zh": "别人想用 AI 读懂弦论，他说聪明的 AI 会劝你别读",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "哥伦比亚大学，《Not Even Wrong》作者"
     },
     {
@@ -1720,7 +2696,11 @@
         "label": "ETH 被推翻的公布日",
         "date": "2026-10-26"
       },
-      "id": "d78588c3b128"
+      "id": "d78588c3b128",
+      "numbers": "4 根支柱只剩 1 根；10 月",
+      "conflict_zh": "自己提出的假设被 AI 推翻，“我非常恐慌”",
+      "role": "加州大学圣迭戈分校，计算复杂性",
+      "person_title": "加州大学圣迭戈分校，计算复杂性"
     },
     {
       "type": "proof",
@@ -1733,7 +2713,12 @@
       "time": "2026-12-21T16:16:54Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "d8b076a1d6db"
+      "id": "d8b076a1d6db",
+      "numbers": "1996 年的猜想",
+      "conflict_zh": "最大值证明了，同时提出的最小值仍没解决",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -1746,7 +2731,12 @@
       "time": "2026-12-21T16:16:52Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "a84a2543bc28"
+      "id": "a84a2543bc28",
+      "numbers": "三根以上柱子；12 月 21 日收录",
+      "conflict_zh": "标为“已解决”，却还没有独立的人工审查",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -1763,6 +2753,8 @@
         "date": "2026-12-25"
       },
       "id": "cc3bfcbb5830",
+      "numbers": "7 道",
+      "conflict_zh": "机器通过还不够，人看不懂就不算数",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -1775,7 +2767,11 @@
       "url": "https://proofsandprompts.com/2026/12/21/the-three-futures-of-mathematics/",
       "time": "2026-12-21T15:00:00Z",
       "time_source": "接口",
-      "id": "03930f43e000"
+      "id": "03930f43e000",
+      "numbers": "3 种未来；20 年",
+      "conflict_zh": "几条走廊之隔，有人庆祝，有人睡不着",
+      "role": "得克萨斯大学达拉斯分校教授",
+      "person_title": "得克萨斯大学达拉斯分校教授"
     },
     {
       "type": "stance",
@@ -1788,6 +2784,8 @@
       "time": "2026-12-21T13:59:28Z",
       "time_source": "接口",
       "id": "498711887fb6",
+      "numbers": "7 道",
+      "conflict_zh": "旧难题接连倒下，他已备好接班的题",
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -1801,7 +2799,13 @@
       "time": "2026-12-21T13:23:29Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "7e0c16bb5693"
+      "id": "7e0c16bb5693",
+      "conflict_zh": "两位名家的猜想被证明不成立",
+      "role": "Huixi Li：南开大学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "Huixi Li：南开大学"
     },
     {
       "type": "move",
@@ -1820,6 +2824,10 @@
         "date": "2027-01-13"
       },
       "id": "9d2aabde16a4",
+      "numbers": "2027 年 1 月 13 日；37.95 英镑起",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
       "person_title": "菲尔兹奖得主（2006）",
       "star": "演讲访谈",
       "fields": true
@@ -1835,6 +2843,8 @@
       "time": "2026-12-21T12:56:34Z",
       "time_source": "接口",
       "id": "6b9170e0db21",
+      "numbers": "几分钟对几周",
+      "conflict_zh": "做模拟是解放，写整篇论文他不信任",
       "person_title": "约翰斯·霍普金斯大学教授，科普作家",
       "star": "表态"
     },
@@ -1849,7 +2859,12 @@
       "time": "2026-12-21T09:29:27Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "0ddfcfd8df16"
+      "id": "0ddfcfd8df16",
+      "numbers": "1999 年的猜想；2 个 n 阶循环群",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -1862,7 +2877,11 @@
       "time": "2026-12-21T08:53:33Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "1f8542d5183c"
+      "id": "1f8542d5183c",
+      "numbers": "12 月 4 日运行",
+      "conflict_zh": "论文署他的名，他说不主张成果归自己",
+      "role": "加州大学洛杉矶分校教授，数论",
+      "person_title": "加州大学洛杉矶分校教授，数论"
     },
     {
       "type": "stance",
@@ -1874,7 +2893,13 @@
       "url": "https://mathstodon.xyz/@andrejbauer/117823306887899105",
       "time": "2026-12-21T08:16:26Z",
       "time_source": "接口",
-      "id": "573093db3efc"
+      "id": "573093db3efc",
+      "conflict_zh": "AI 写的检查器不像样，却能骗过所有外行",
+      "role": "卢布尔雅那大学教授，计算数学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "卢布尔雅那大学教授，计算数学"
     },
     {
       "type": "stance",
@@ -1888,6 +2913,8 @@
       "time_source": "页面",
       "time_evidence": "2026-12-21 15:02:37（北京时间）",
       "id": "ac89779350f3",
+      "numbers": "2026 年",
+      "conflict_zh": "AI 能证明却不理解；用不上最强模型就会落后",
       "person_title": "菲尔兹奖得主（1982）",
       "star": "表态",
       "fields": true
@@ -1902,7 +2929,13 @@
       "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/comment-page-1/#comment-700754",
       "time": "2026-12-21T06:22:41Z",
       "time_source": "接口",
-      "id": "d95baaacc238"
+      "id": "d95baaacc238",
+      "conflict_zh": "别人说 AI 是入侵者，他说是数学自己养出来的",
+      "role": "数学家，研究流体方程",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "数学家，研究流体方程"
     },
     {
       "type": "proof",
@@ -1915,7 +2948,12 @@
       "time": "2026-12-21T05:53:12Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "7f572b3307f8"
+      "id": "7f572b3307f8",
+      "conflict_zh": "机器查了上界，下界引用的结果却没查",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -1928,7 +2966,13 @@
       "time": "2026-12-21T04:08:39Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "9f5e39c082f7"
+      "id": "9f5e39c082f7",
+      "conflict_zh": "宣布证明，作者只理解部分内容",
+      "role": "中国科学院博士后",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "中国科学院博士后"
     },
     {
       "type": "stance",
@@ -1940,7 +2984,11 @@
       "url": "https://mathoverflow.net/posts/comments/1357482",
       "time": "2026-12-21T03:09:49Z",
       "time_source": "接口",
-      "id": "97a6b9cd1d41"
+      "id": "97a6b9cd1d41",
+      "numbers": "4 阶零点",
+      "conflict_zh": "此前讨论里当作已知的事，其实没被证明",
+      "role": "维克森林大学教授，数论",
+      "person_title": "维克森林大学教授，数论"
     },
     {
       "type": "proof",
@@ -1953,7 +3001,11 @@
       "time": "2026-12-21T03:08:18Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "c958078780db"
+      "id": "c958078780db",
+      "numbers": "最多 d+5；d=3、15、63",
+      "conflict_zh": "声称全部形式化，还没有独立专家审核",
+      "role": "北海道大学硕士生",
+      "person_title": "北海道大学硕士生"
     },
     {
       "type": "proof",
@@ -1966,7 +3018,12 @@
       "time": "2026-12-21T02:23:53Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "6a69f69fedee"
+      "id": "6a69f69fedee",
+      "numbers": "64 队 63 轮；172 行 Lean；1963 年的猜想",
+      "conflict_zh": "100 以内还剩 7 种队数没解决",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -1979,6 +3036,8 @@
       "time": "2026-12-21T00:53:13Z",
       "time_source": "接口",
       "id": "c1f5d09e6887",
+      "numbers": "3 周",
+      "conflict_zh": "有人说是一派胡言，他说看了三周没发现问题",
       "person_title": "数论学者"
     },
     {
@@ -1992,7 +3051,11 @@
       "time": "2026-12-21T00:48:35Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "c2f8768b764b"
+      "id": "c2f8768b764b",
+      "numbers": "1996 年的猜想",
+      "conflict_zh": "范围推进很大，作者却只核对了部分内容",
+      "role": "英伟达资深算法工程师",
+      "person_title": "英伟达资深算法工程师"
     },
     {
       "platform": "媒体采访",
@@ -2011,6 +3074,8 @@
         "date": "2026-12-22"
       },
       "id": "80efa641afd3",
+      "numbers": "12 月 22 日",
+      "conflict_zh": "难题接连被解决，他却说旧的数学图景走到了头",
       "person_title": "菲尔兹奖得主（2018）",
       "star": "演讲访谈",
       "fields": true
@@ -2027,6 +3092,10 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "f1849b6ace4a",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
       "person_title": "Hong Wang：菲尔兹奖得主（2026）",
       "star": "新论文",
       "fields": true
@@ -2043,6 +3112,10 @@
       "time_source": "接口",
       "move": "新论文",
       "id": "c383175b6f90",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
       "person_title": "Alain Connes：菲尔兹奖得主（1982）",
       "star": "新论文",
       "fields": true
@@ -2058,6 +3131,10 @@
       "time": "2026-12-21",
       "time_source": "接口",
       "id": "07dd0bf22c49",
+      "numbers": "1 处定理 F 修订",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
       "person_title": "京都大学数理解析研究所教授，宇宙际 Teichmüller 理论创立者"
     },
     {
@@ -2070,7 +3147,13 @@
       "url": "https://arxiv.org/abs/2612.30393",
       "time": "2026-12-21",
       "time_source": "接口",
-      "id": "20c7b0f9fa84"
+      "id": "20c7b0f9fa84",
+      "conflict_zh": "结构有几分像人脑，但别急着说它有意识",
+      "role": "Dehaene：意识研究权威",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "Dehaene：意识研究权威"
     },
     {
       "type": "proof",
@@ -2083,7 +3166,11 @@
       "time": "2026-12-21",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "2843b98eb1e9"
+      "id": "2843b98eb1e9",
+      "numbers": "约 13.4%；1968 年的猜想",
+      "conflict_zh": "证明由 ChatGPT 找到，还没有同行评审",
+      "role": "匈牙利雷尼数学研究所",
+      "person_title": "匈牙利雷尼数学研究所"
     },
     {
       "type": "proof",
@@ -2096,7 +3183,12 @@
       "time": "2026-12-21",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "764db4801a13"
+      "id": "764db4801a13",
+      "numbers": "原证明 41 页；省掉 3099 种情形",
+      "conflict_zh": "AI 证得长，人把它改短了",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "bio",
@@ -2108,7 +3200,12 @@
       "url": "https://www.nature.com/articles/d41586-026-04177-7",
       "time": "2026-12-21",
       "time_source": "接口",
-      "id": "6234f2950eba"
+      "id": "6234f2950eba",
+      "conflict_zh": "一边征集科学家验证，一边已经申请专利",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页打不开（nature.com 故障）"
+      }
     },
     {
       "type": "proof",
@@ -2121,7 +3218,11 @@
       "time": "2026-12-20T23:38:14Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "a427c1d2f1cd"
+      "id": "a427c1d2f1cd",
+      "numbers": "最后两周",
+      "conflict_zh": "独自研究多年，最后两周和 ChatGPT 合作完成",
+      "role": "国际数学圈 AMMOC 负责人",
+      "person_title": "国际数学圈 AMMOC 负责人"
     },
     {
       "type": "stance",
@@ -2133,7 +3234,13 @@
       "url": "https://mathstodon.xyz/@MartinEscardo/117820733411807904",
       "time": "2026-12-20T21:21:58Z",
       "time_source": "接口",
-      "id": "bf49fc18577c"
+      "id": "bf49fc18577c",
+      "conflict_zh": "昨天说他们疯了，今天说没有别的路",
+      "role": "伯明翰大学教授，构造性数学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "伯明翰大学教授，构造性数学"
     },
     {
       "type": "stance",
@@ -2146,6 +3253,10 @@
       "time": "2026-12-20T20:52:15Z",
       "time_source": "接口",
       "id": "8a067927cd35",
+      "conflict_zh": "AI 选的纠错码，专家说像外星来的",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "数论学者"
     },
     {
@@ -2159,7 +3270,13 @@
       "time": "2026-12-20T20:33:36Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "5f2e6fc417bc"
+      "id": "5f2e6fc417bc",
+      "conflict_zh": "“得票最多”并非最稳，但没人核对过这份证明",
+      "role": "两人均在四川大学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "两人均在四川大学"
     },
     {
       "type": "proof",
@@ -2172,7 +3289,11 @@
       "time": "2026-12-20T20:03:18Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "1b770bacaf1b"
+      "id": "1b770bacaf1b",
+      "numbers": "秩 8 及以上；2012 年的猜想",
+      "conflict_zh": "本想让 AI 构造，AI 却给出了反例",
+      "role": "清华大学",
+      "person_title": "清华大学"
     },
     {
       "type": "stance",
@@ -2184,7 +3305,12 @@
       "url": "https://galoisrepresentations.org/2026/12/20/the-bsd-conjecture/#comment-29216",
       "time": "2026-12-20T19:57:13Z",
       "time_source": "接口",
-      "id": "ea52d3750353"
+      "id": "ea52d3750353",
+      "numbers": "几个月",
+      "conflict_zh": "自己攻几个月没成，反倒欢迎外行来试",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -2197,6 +3323,10 @@
       "time": "2026-12-20T18:49:02Z",
       "time_source": "接口",
       "id": "2df6d29d1dad",
+      "conflict_zh": "他说“人机合体更强”的神话可以收场了",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "芝加哥大学教授，数论"
     },
     {
@@ -2210,7 +3340,12 @@
       "time": "2026-12-20T18:23:57Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "407e648a0d14"
+      "id": "407e648a0d14",
+      "numbers": "3 个及以上；1999 年只到 24306 个以上",
+      "conflict_zh": "全文由 AI 生成，作者只核对了部分论证",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2223,7 +3358,11 @@
       "time": "2026-12-20T17:28:39Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "b7afeb7d6d88"
+      "id": "b7afeb7d6d88",
+      "numbers": "1277 年；x³+y²=n",
+      "conflict_zh": "七百多年前的题，靠一份还没审核的证明才能判定",
+      "role": "电气工程师，业余研究",
+      "person_title": "电气工程师，业余研究"
     },
     {
       "type": "proof",
@@ -2236,7 +3375,11 @@
       "time": "2026-12-20T17:08:05Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "4817de59bc39"
+      "id": "4817de59bc39",
+      "numbers": "三维；任意个数的球",
+      "conflict_zh": "作者坦言：自己还没有透彻理解这份证明",
+      "role": "首都师范大学",
+      "person_title": "首都师范大学"
     },
     {
       "type": "proof",
@@ -2249,7 +3392,11 @@
       "time": "2026-12-20T16:47:29Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "719842f21c8d"
+      "id": "719842f21c8d",
+      "numbers": "第 985 题；405 个小素数",
+      "conflict_zh": "靠刚被 AI 证明的广义黎曼猜想，可靠与否全看它",
+      "role": "Gucheng Zhou：北京大学；Xintong Wang：清华大学",
+      "person_title": "Gucheng Zhou：北京大学；Xintong Wang：清华大学"
     },
     {
       "type": "stance",
@@ -2262,6 +3409,8 @@
       "time": "2026-12-20T16:29:13Z",
       "time_source": "接口",
       "id": "9bdd5e793852",
+      "numbers": "1 个屏蔽词",
+      "conflict_zh": "别人在刷 AI 数学论文，她直接屏蔽",
       "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
     },
     {
@@ -2275,7 +3424,12 @@
       "time": "2026-12-20T15:38:56Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "6bd27921f7c1"
+      "id": "6bd27921f7c1",
+      "numbers": "93 页；2 个附带猜想",
+      "conflict_zh": "宣称证明，提交者却标明没有人理解",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2289,7 +3443,12 @@
       "time_source": "接口",
       "time_evidence": "GitHub 首次提交 2026-12-20T15:19:57Z",
       "verify": "claimed",
-      "id": "698a0d51d8e8"
+      "id": "698a0d51d8e8",
+      "numbers": "9461760 阶；第 11.123 题",
+      "conflict_zh": "大家问会不会停，AI 找到一个永远不停的",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2306,7 +3465,12 @@
         "date": "2026-12-19"
       },
       "verify": "lean",
-      "id": "55f054e0b3f8"
+      "id": "55f054e0b3f8",
+      "numbers": "181²=32761 只有 2 个 0；查到 1677 万",
+      "conflict_zh": "证明了“只有有限多个”，却没给出界限",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2319,7 +3483,11 @@
       "time": "2026-12-20T14:41:28Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "2e6beac5071e"
+      "id": "2e6beac5071e",
+      "numbers": "第 985 题；405 个素数",
+      "conflict_zh": "结论是否可靠，取决于广义黎曼猜想那份证明",
+      "role": "北京大学数学科学学院",
+      "person_title": "北京大学数学科学学院"
     },
     {
       "type": "news",
@@ -2332,6 +3500,10 @@
       "time": "2026-12-20T14:30:00Z",
       "time_source": "接口",
       "id": "d33ec23ee467",
+      "conflict_zh": "有人说数学完了，他说清完旧题才好远行",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "Andrew Sutherland：麻省理工学院高级研究科学家，数论"
     },
     {
@@ -2345,7 +3517,11 @@
       "time": "2026-12-20T14:13:04Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "3cafc0c5aff7"
+      "id": "3cafc0c5aff7",
+      "numbers": "10 个刻度；56 个数；此前要 2 把尺",
+      "conflict_zh": "1 到 56 能挑出来，换掉两个数就挑不出",
+      "role": "圣路易斯华盛顿大学",
+      "person_title": "圣路易斯华盛顿大学"
     },
     {
       "type": "stance",
@@ -2358,6 +3534,10 @@
       "time": "2026-12-20T13:55:39Z",
       "time_source": "接口",
       "id": "a5c8ae13d4e8",
+      "conflict_zh": "作者不肯署名的论文，她说自己不会读",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
     },
     {
@@ -2371,7 +3551,12 @@
       "time": "2026-12-20T13:53:50Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "a2518cc28d03"
+      "id": "a2518cc28d03",
+      "numbers": "12 个顶点；33.5% 到 49.3%",
+      "conflict_zh": "都以为概率该趋于 0 或 1，它却停在中间",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2384,7 +3569,12 @@
       "time": "2026-12-20T13:53:45Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "5c590dc8c9f9"
+      "id": "5c590dc8c9f9",
+      "numbers": "第 713 题",
+      "conflict_zh": "猜想说指数总是有理数，他们造出无穷多个无理数的",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2397,7 +3587,11 @@
       "time": "2026-12-20T13:53:34Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "e5adbd0c41e7"
+      "id": "e5adbd0c41e7",
+      "numbers": "1/4 次方到 1/2 次方",
+      "conflict_zh": "宣称证明，提交者却标明没人理解",
+      "role": "上海交通大学学生",
+      "person_title": "上海交通大学学生"
     },
     {
       "type": "stance",
@@ -2410,6 +3604,10 @@
       "time": "2026-12-20T13:09:33Z",
       "time_source": "接口",
       "id": "e3cf02a18724",
+      "conflict_zh": "怕 AI 钻空子，他说人写的证明出错更常见",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "数论学者"
     },
     {
@@ -2423,7 +3621,11 @@
       "time": "2026-12-20T13:03:28Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "798228adf9ea"
+      "id": "798228adf9ea",
+      "numbers": "36 位；最长只有 25",
+      "conflict_zh": "按猜想应超过 25，偏偏卡在 25",
+      "role": "圣路易斯华盛顿大学",
+      "person_title": "圣路易斯华盛顿大学"
     },
     {
       "type": "proof",
@@ -2436,7 +3638,11 @@
       "time": "2026-12-20T12:25:17Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "4c863e916718"
+      "id": "4c863e916718",
+      "numbers": "7 组，每组至少 8 条边",
+      "conflict_zh": "计算太大，作者说还没从头完整重跑一遍",
+      "role": "新疆大学",
+      "person_title": "新疆大学"
     },
     {
       "type": "stance",
@@ -2449,6 +3655,10 @@
       "time": "2026-12-20T12:15:29Z",
       "time_source": "接口",
       "id": "7ffc83792405",
+      "conflict_zh": "稿子还没交，AI 已经有了新结果",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -2461,7 +3671,13 @@
       "url": "https://mathstodon.xyz/@MartinEscardo/117818301242417140",
       "time": "2026-12-20T11:03:26Z",
       "time_source": "接口",
-      "id": "689e6166a139"
+      "id": "689e6166a139",
+      "conflict_zh": "大家要求写“AI 声明”，他说该写“人类声明”",
+      "role": "伯明翰大学教授，构造性数学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "伯明翰大学教授，构造性数学"
     },
     {
       "type": "stance",
@@ -2473,7 +3689,11 @@
       "url": "https://mathstodon.xyz/@MartinEscardo/117818275509085451",
       "time": "2026-12-20T10:56:53Z",
       "time_source": "接口",
-      "id": "d8aa7648d4fa"
+      "id": "d8aa7648d4fa",
+      "numbers": "六十年代",
+      "conflict_zh": "猜想靠计算机提出，又被计算机证明",
+      "role": "伯明翰大学教授，构造性数学",
+      "person_title": "伯明翰大学教授，构造性数学"
     },
     {
       "type": "proof",
@@ -2486,7 +3706,11 @@
       "time": "2026-12-20T10:53:22Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "e522d58d7767"
+      "id": "e522d58d7767",
+      "numbers": "40.42%→40.43%；目标 50%",
+      "conflict_zh": "只挪了 0.01 个百分点，离一半还很远",
+      "role": "布加勒斯特大学教授",
+      "person_title": "布加勒斯特大学教授"
     },
     {
       "type": "proof",
@@ -2499,7 +3723,13 @@
       "time": "2026-12-20T10:38:17Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "63df1c0fa49f"
+      "id": "63df1c0fa49f",
+      "conflict_zh": "答案定下来了，却没人理解证明",
+      "role": "上海交通大学学生",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "上海交通大学学生"
     },
     {
       "type": "proof",
@@ -2512,7 +3742,12 @@
       "time": "2026-12-20T10:23:25Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "540b38625c2f"
+      "id": "540b38625c2f",
+      "numbers": "385；此前 741；另一个 487 装进 46×46",
+      "conflict_zh": "黑格少了近一半，还不知道是不是最少",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -2524,7 +3759,12 @@
       "url": "https://hexagonmath.org/2612.04793",
       "time": "2026-12-20T10:03:08Z",
       "time_source": "接口",
-      "id": "1ac7d925cdc5"
+      "id": "1ac7d925cdc5",
+      "conflict_zh": "花大钱配的工作站，AI 用得比他好",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2537,7 +3777,11 @@
       "time": "2026-12-20T09:38:27Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "2c30d1668b8b"
+      "id": "2c30d1668b8b",
+      "numbers": "48 页；1950 年代；2002 年平面情形",
+      "conflict_zh": "所有维数都声称证明，却没人理解、也没有 Lean",
+      "role": "以色列理工学院博士后",
+      "person_title": "以色列理工学院博士后"
     },
     {
       "type": "stance",
@@ -2550,6 +3794,8 @@
       "time": "2026-12-20T09:31:29Z",
       "time_source": "接口",
       "id": "de5302852778",
+      "numbers": "722 篇撤 3 篇，剩 719 篇",
+      "conflict_zh": "剩下的要很久才能放心，他说再错两三篇也不意外",
       "person_title": "数论学者"
     },
     {
@@ -2563,7 +3809,12 @@
       "time": "2026-12-20T08:58:27Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "d8ebb6986e4d"
+      "id": "d8ebb6986e4d",
+      "numbers": "两千多万个元素；(20224080, 13312053, 8762364)",
+      "conflict_zh": "刚提出不久的猜想，很快被 AI 找到反例",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -2575,7 +3826,11 @@
       "url": "https://mathoverflow.net/posts/comments/1357434",
       "time": "2026-12-20T07:38:45Z",
       "time_source": "接口",
-      "id": "b8da03a2776a"
+      "id": "b8da03a2776a",
+      "numbers": "900 页",
+      "conflict_zh": "千禧年难题解决了，大家却只是一声叹息",
+      "role": "南加州大学博士后，代数组合",
+      "person_title": "南加州大学博士后，代数组合"
     },
     {
       "type": "stance",
@@ -2587,7 +3842,12 @@
       "url": "https://mathe.social/@tomkalei/117817332758155921",
       "time": "2026-12-20T06:57:08Z",
       "time_source": "接口",
-      "id": "2dc2c23db85e"
+      "id": "2dc2c23db85e",
+      "conflict_zh": "AI 会议上，推销自己的人比教方法的人多",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2600,7 +3860,12 @@
       "time": "2026-12-20T06:50:47Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "9c9180ff97a5"
+      "id": "9c9180ff97a5",
+      "numbers": "2 条文献结果作假设",
+      "conflict_zh": "说有 Lean 代码，但还不算从头到尾验证",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2613,7 +3878,12 @@
       "time": "2026-12-20T06:43:02Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "029c89f8c206"
+      "id": "029c89f8c206",
+      "numbers": "除有限多种情形",
+      "conflict_zh": "给出统一门槛，却没算出它是多少",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2626,7 +3896,13 @@
       "time": "2026-12-20T06:40:47Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "f82e352099b4"
+      "id": "f82e352099b4",
+      "numbers": "12 个象；8×8；8 枚棋子做不到",
+      "role": "雪松-西奈医学中心",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方"
+      },
+      "person_title": "雪松-西奈医学中心"
     },
     {
       "type": "stance",
@@ -2638,7 +3914,13 @@
       "url": "https://mathstodon.xyz/@highergeometer/117817070364117553",
       "time": "2026-12-20T05:50:24Z",
       "time_source": "接口",
-      "id": "0bf397b9ce3b"
+      "id": "0bf397b9ce3b",
+      "conflict_zh": "千禧年难题的证明摆在眼前，他却懒得翻",
+      "role": "数学家（澳大利亚阿德莱德）",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "数学家（澳大利亚阿德莱德）"
     },
     {
       "type": "news",
@@ -2652,6 +3934,8 @@
       "time_source": "页面",
       "time_evidence": "Page last updated 2026-12-20 05:50 UTC",
       "id": "9032fd3b14b8",
+      "numbers": "40 项全过；约 294 万行；近 900 页",
+      "conflict_zh": "机器全部通过，论文却还没有数学家读完",
       "person_title": "麻省理工学院高级研究科学家，数论"
     },
     {
@@ -2665,6 +3949,10 @@
       "time": "2026-12-20T05:43:44Z",
       "time_source": "接口",
       "id": "63516bd36f28",
+      "conflict_zh": "年轻人说的“无聊部分”，正是她出新结果的地方",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
     },
     {
@@ -2678,7 +3966,11 @@
       "time": "2026-12-20T05:18:36Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "9f913aa32f06"
+      "id": "9f913aa32f06",
+      "numbers": "除以 8 余 5、6、7；几小时后",
+      "conflict_zh": "老问题解决一半，但全靠一份还没审完的证明",
+      "role": "北京大学生物医学前沿创新中心",
+      "person_title": "北京大学生物医学前沿创新中心"
     },
     {
       "type": "news",
@@ -2691,6 +3983,8 @@
       "time": "2026-12-20T03:44:46Z",
       "time_source": "接口",
       "id": "5ba8f3936474",
+      "numbers": "8 个任务；快三个数量级",
+      "conflict_zh": "算法可以让 AI 写，正确性必须过 Lean",
       "person_title": "菲尔兹奖得主（2006）",
       "star": "表态",
       "fields": true
@@ -2705,7 +3999,12 @@
       "url": "https://mathoverflow.net/posts/comments/1357422",
       "time": "2026-12-20T03:37:38Z",
       "time_source": "接口",
-      "id": "087ca06294cd"
+      "id": "087ca06294cd",
+      "conflict_zh": "AI 会给出大结果，但没人知道是正是反",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2718,7 +4017,11 @@
       "time": "2026-12-20T02:53:15Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "7cac57fd06ce"
+      "id": "7cac57fd06ce",
+      "numbers": "5 维",
+      "conflict_zh": "原想证任意维数，最后收窄到 5 维",
+      "role": "山东大学",
+      "person_title": "山东大学"
     },
     {
       "type": "proof",
@@ -2731,7 +4034,11 @@
       "time": "2026-12-20T02:36:57Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "139ae3991841"
+      "id": "139ae3991841",
+      "numbers": "17 位；y 搜到 30 亿都没有",
+      "conflict_zh": "人搜到 30 亿没找到，AI 一下给出来",
+      "role": "韩国全南大学计算机工程系学生",
+      "person_title": "韩国全南大学计算机工程系学生"
     },
     {
       "type": "stance",
@@ -2744,6 +4051,10 @@
       "time": "2026-12-20T02:12:44Z",
       "time_source": "接口",
       "id": "4fa9af2dc7e4",
+      "conflict_zh": "成果多到跟不上，他说这最让人沮丧",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "数论学者"
     },
     {
@@ -2757,7 +4068,11 @@
       "time": "2026-12-20T02:11:39Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "22adf353d9af"
+      "id": "22adf353d9af",
+      "numbers": "n 的 n 次方降到 2 的 O(n) 次方",
+      "conflict_zh": "关系到密码安全的问题，被 AI 找到更快办法",
+      "role": "Erkan Tairi：加州大学伯克利分校博士后",
+      "person_title": "Erkan Tairi：加州大学伯克利分校博士后"
     },
     {
       "type": "proof",
@@ -2770,7 +4085,12 @@
       "time": "2026-12-20T01:53:24Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "11e6d42eb197"
+      "id": "11e6d42eb197",
+      "numbers": "只多 o(n) 次比较",
+      "conflict_zh": "比较次数贴近理论极限，作者说自己只懂定理和主要思路",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -2783,6 +4103,8 @@
       "time": "2026-12-20T01:47:22Z",
       "time_source": "接口",
       "id": "86e47a9c6730",
+      "numbers": "千禧年难题只剩 3 道",
+      "conflict_zh": "他刚说度假别再有大消息，几小时后就来了",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
@@ -2796,7 +4118,12 @@
       "time": "2026-12-20T01:14:40Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "d7bff8a8bd1a"
+      "id": "d7bff8a8bd1a",
+      "numbers": "第 3 道；秩部分",
+      "conflict_zh": "宣布攻克，但论文没人读完，克雷研究所也没认定",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2810,7 +4137,12 @@
       "time_source": "页面",
       "time_evidence": "GitHub 提交 da599f2 的提交时间 2026-12-20T01:14:40Z",
       "verify": "lean",
-      "id": "14123d9fbf0c"
+      "id": "14123d9fbf0c",
+      "conflict_zh": "几十年只有特例，这次说全部成立",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -2823,6 +4155,10 @@
       "time": "2026-12-20T01:05:16Z",
       "time_source": "接口",
       "id": "a66d05cf2f6f",
+      "conflict_zh": "实验室员工能用的能力，外面的人用不上",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "多伦多大学助理教授，代数几何"
     },
     {
@@ -2836,7 +4172,12 @@
       "time": "2026-12-20T00:58:07Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "ef3d26b9a326"
+      "id": "ef3d26b9a326",
+      "numbers": "30 秒；原来几小时",
+      "conflict_zh": "原来要几小时的核对，现在笔记本上 30 秒",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2849,7 +4190,12 @@
       "time": "2026-12-20T00:23:26Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "08b86c786f3e"
+      "id": "08b86c786f3e",
+      "numbers": "体积至少 8；4 维",
+      "conflict_zh": "引用的几篇论文同样没人审过",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -2862,6 +4208,8 @@
       "time": "2026-12-20T00:15:51Z",
       "time_source": "接口",
       "id": "93d74dc9622f",
+      "numbers": "2 篇论文",
+      "conflict_zh": "他感叹：现在连这种东西都能证了",
       "person_title": "得州大学奥斯汀分校讲席教授，量子计算理论"
     },
     {
@@ -2875,7 +4223,11 @@
       "time": "2026-12-19T23:09:04Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "c1f94ac5adba"
+      "id": "c1f94ac5adba",
+      "numbers": "1.18656…",
+      "conflict_zh": "限制版本有了准确值，一般的常数仍不知道",
+      "role": "两人均在匈牙利核物理研究所",
+      "person_title": "两人均在匈牙利核物理研究所"
     },
     {
       "type": "proof",
@@ -2888,7 +4240,11 @@
       "time": "2026-12-19T23:08:15Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "38253014e49a"
+      "id": "38253014e49a",
+      "numbers": "n=5；约 10 小时；1936 年的猜想",
+      "conflict_zh": "90 年的缺口，AI 花 10 小时补上，却没人审过",
+      "role": "特拉维夫大学",
+      "person_title": "特拉维夫大学"
     },
     {
       "type": "proof",
@@ -2901,7 +4257,12 @@
       "time": "2026-12-19T19:38:10Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "2bdc440d1f17"
+      "id": "2bdc440d1f17",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "冲突点": "单纯的新结果或消息，没有争议方",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2914,7 +4275,12 @@
       "time": "2026-12-19T19:38:05Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "88c902901c2a"
+      "id": "88c902901c2a",
+      "numbers": "111 个词；最长 15 位",
+      "conflict_zh": "提交者说自己没有理解证明",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2927,7 +4293,12 @@
       "time": "2026-12-19T19:38:03Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "3838e6342ade"
+      "id": "3838e6342ade",
+      "numbers": "不小于 7 的素数，只剩五元域",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "platform": "媒体采访",
@@ -2945,6 +4316,8 @@
         "date": "2026-12-16"
       },
       "id": "26ab027069fa",
+      "numbers": "一个周末对五年",
+      "conflict_zh": "一个周末超过五年，但没有论文，也没人核实",
       "person_title": "MIT 物理学教授",
       "star": "表态"
     },
@@ -2959,7 +4332,11 @@
       "time": "2026-12-19T18:38:14Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "664cd3968ceb"
+      "id": "664cd3968ceb",
+      "numbers": "1 比特秘密；2011 年的问题",
+      "conflict_zh": "只藏 1 比特，份额却可能大得离谱",
+      "role": "Valerio Cini：博科尼大学博士后",
+      "person_title": "Valerio Cini：博科尼大学博士后"
     },
     {
       "type": "proof",
@@ -2972,7 +4349,12 @@
       "time": "2026-12-19T18:08:25Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "4b335aa3ee7c"
+      "id": "4b335aa3ee7c",
+      "numbers": "秩 2,960,893；至少省 2",
+      "conflict_zh": "都以为两件事各算各的最省，合起来却能省一点",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -2985,7 +4367,11 @@
       "time": "2026-12-19T18:03:14Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "88cbd71afe69"
+      "id": "88cbd71afe69",
+      "numbers": "10^100 阶",
+      "conflict_zh": "一条固定公式，也没有算法能判断它是否为负",
+      "role": "Piotr Bacik：牛津大学博士生；Wieser：马克斯·普朗克软件系统研究所博士生",
+      "person_title": "Piotr Bacik：牛津大学博士生；Wieser：马克斯·普朗克软件系统研究所博士生"
     },
     {
       "type": "proof",
@@ -2998,7 +4384,12 @@
       "time": "2026-12-19T18:03:02Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "30f6710921c9"
+      "id": "30f6710921c9",
+      "numbers": "最大 8，一般 7；4×4×4",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -3010,7 +4401,11 @@
       "url": "https://proofsandprompts.com/2026/12/19/get-on-board-or-get-out/comment-page-1/#comment-3845",
       "time": "2026-12-19T17:07:26Z",
       "time_source": "接口",
-      "id": "3402d67cc2a9"
+      "id": "3402d67cc2a9",
+      "numbers": "几年",
+      "conflict_zh": "有人以为应用数学不受影响，她说一样会被自动化",
+      "role": "应用数学家",
+      "person_title": "应用数学家"
     },
     {
       "type": "proof",
@@ -3023,7 +4418,11 @@
       "time": "2026-12-19T17:05:41Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "f66627ef8775"
+      "id": "f66627ef8775",
+      "numbers": "五六十页；第 70 版；约一周",
+      "conflict_zh": "AI 证出来了，人要一行行改成能读的",
+      "role": "加州大学圣克鲁兹分校教授，数论",
+      "person_title": "加州大学圣克鲁兹分校教授，数论"
     },
     {
       "type": "stance",
@@ -3035,7 +4434,11 @@
       "url": "https://mathstodon.xyz/@oantolin/117813794451122717",
       "time": "2026-12-19T15:57:18Z",
       "time_source": "接口",
-      "id": "ca24174c7925"
+      "id": "ca24174c7925",
+      "numbers": "撤 3 篇",
+      "conflict_zh": "错在一个正负号，文献约定正好相反",
+      "role": "墨西哥国立自治大学数学家，代数拓扑",
+      "person_title": "墨西哥国立自治大学数学家，代数拓扑"
     },
     {
       "type": "proof",
@@ -3048,7 +4451,13 @@
       "time": "2026-12-19T15:18:48Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "245871f110a4"
+      "id": "245871f110a4",
+      "conflict_zh": "原证明只有代码、很难读，他改写成论文",
+      "role": "普渡大学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "普渡大学"
     },
     {
       "type": "stance",
@@ -3061,6 +4470,10 @@
       "time": "2026-12-19T15:08:54Z",
       "time_source": "接口",
       "id": "2668d97f26f7",
+      "conflict_zh": "大家抢着攻难题，他劝人去讲明白旧证明",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
       "person_title": "菲尔兹奖得主（2006）",
       "star": "表态",
       "fields": true
@@ -3075,7 +4488,12 @@
       "url": "https://mathoverflow.net/posts/comments/1357357",
       "time": "2026-12-19T14:57:42Z",
       "time_source": "接口",
-      "id": "ddd55397e04f"
+      "id": "ddd55397e04f",
+      "conflict_zh": "百万大奖本想鼓励数学，他说反而助长抢先",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -3088,7 +4506,12 @@
       "time": "2026-12-19T14:08:47Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "6c85eac70da2"
+      "id": "6c85eac70da2",
+      "conflict_zh": "难题答了，作者只理解部分内容",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -3101,6 +4524,8 @@
       "time": "2026-12-19T13:34:06Z",
       "time_source": "接口",
       "id": "3cbb699745a8",
+      "numbers": "2027 年底",
+      "conflict_zh": "成果越来越多，培养年轻人的位置却可能越来越少",
       "person_title": "ZEN 大学教授，东京工业大学名誉教授"
     },
     {
@@ -3113,7 +4538,11 @@
       "url": "https://mathstodon.xyz/@fredrikj/117812980567733339",
       "time": "2026-12-19T12:30:19Z",
       "time_source": "接口",
-      "id": "5406ab296d50"
+      "id": "5406ab296d50",
+      "numbers": "快 18 倍；82 至 256 位",
+      "conflict_zh": "有人还在审证明，他已经写进了软件",
+      "role": "法国国家信息与自动化研究所（Inria）研究员，FLINT 作者",
+      "person_title": "法国国家信息与自动化研究所（Inria）研究员，FLINT 作者"
     },
     {
       "type": "stance",
@@ -3125,7 +4554,13 @@
       "url": "https://mathstodon.xyz/@MartinEscardo/117812863099712090",
       "time": "2026-12-19T12:00:26Z",
       "time_source": "接口",
-      "id": "a23e5d313c59"
+      "id": "a23e5d313c59",
+      "conflict_zh": "没人读懂的证明，用 Lean 盖章就算数吗",
+      "role": "伯明翰大学教授，构造性数学",
+      "missing": {
+        "硬数字": "原文没有给出关键数字"
+      },
+      "person_title": "伯明翰大学教授，构造性数学"
     },
     {
       "type": "stance",
@@ -3141,7 +4576,11 @@
         "label": "写于",
         "date": "2026-10-07"
       },
-      "id": "8176886b300f"
+      "id": "8176886b300f",
+      "numbers": "写于 10 月 7 日",
+      "conflict_zh": "别人比证明速度，他劝数学家去读文学",
+      "role": "圣何塞州立大学退休教授",
+      "person_title": "圣何塞州立大学退休教授"
     },
     {
       "type": "proof",
@@ -3154,7 +4593,11 @@
       "time": "2026-12-19T11:53:35Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "0284b69210ef"
+      "id": "0284b69210ef",
+      "numbers": "约 1 小时；三次和四次情形",
+      "conflict_zh": "前提本身也只有 AI 给出的证明",
+      "role": "特拉维夫大学",
+      "person_title": "特拉维夫大学"
     },
     {
       "type": "proof",
@@ -3167,7 +4610,11 @@
       "time": "2026-12-19T11:53:30Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "424e046807d7"
+      "id": "424e046807d7",
+      "numbers": "n^{O(logloglog n)}",
+      "conflict_zh": "逼近了猜想，作者说自己只粗看过稿子",
+      "role": "Matija Bucić：维也纳大学助理教授",
+      "person_title": "Matija Bucić：维也纳大学助理教授"
     },
     {
       "type": "proof",
@@ -3181,6 +4628,8 @@
       "time_source": "接口",
       "verify": "claimed",
       "id": "f2b3c2a64873",
+      "numbers": "0.9855 倍",
+      "conflict_zh": "靠近得够多才成立，完整猜想没解决",
       "person_title": "机器学习与矩阵分析学者"
     },
     {
@@ -3194,7 +4643,12 @@
       "time": "2026-12-19T11:53:15Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "41a2fcad7202"
+      "id": "41a2fcad7202",
+      "numbers": "1.40456；1987 年的候选值",
+      "conflict_zh": "上界压到比名家的候选值还小",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "stance",
@@ -3206,7 +4660,12 @@
       "url": "https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs",
       "time": "2026-12-19T11:29:13Z",
       "time_source": "接口",
-      "id": "f8d2fa01b093"
+      "id": "f8d2fa01b093",
+      "numbers": "近半年",
+      "conflict_zh": "证明越来越多，他说读了没有收获",
+      "missing": {
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -3219,7 +4678,12 @@
       "time": "2026-12-19T11:23:17Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "6b64e460ecf5"
+      "id": "6b64e460ecf5",
+      "numbers": "2+φ",
+      "missing": {
+        "冲突点": "单纯的新结果或消息，没有争议方",
+        "头衔": "原文页没写单位或头衔"
+      }
     },
     {
       "type": "proof",
@@ -3232,7 +4696,11 @@
       "time": "2026-12-19T11:23:10Z",
       "time_source": "接口",
       "verify": "claimed",
-      "id": "9896730e8767"
+      "id": "9896730e8767",
+      "numbers": "只用 1999 年以前的工具",
+      "conflict_zh": "GPT 执笔，作者只理解一部分",
+      "role": "塞尔吉巴黎大学教授",
+      "person_title": "塞尔吉巴黎大学教授"
     },
     {
       "type": "proof",
@@ -3245,7 +4713,11 @@
       "time": "2026-12-19T10:43:21Z",
       "time_source": "接口",
       "verify": "lean",
-      "id": "61ee45819421"
+      "id": "61ee45819421",
+      "numbers": "741 个黑格",
+      "conflict_zh": "大家以为蚂蚁最后总会走上公路，一个开局推翻了",
+      "role": "苏黎世大学",
+      "person_title": "苏黎世大学"
     },
     {
       "type": "stance",
@@ -3257,377 +4729,15 @@
       "url": "https://mathoverflow.net/questions/519843/how-to-learn-euclidean-geometry-of-tensors",
       "time": "2026-12-19T10:30:14Z",
       "time_source": "接口",
-      "id": "4ccfff4400a8"
-    },
-    {
-      "type": "proof",
-      "person": "Harish Seshadri, Mahan Mj",
-      "platform": "Hexagon",
-      "title_zh": "Mahan Mj 等与 ChatGPT 合作，造出“曲面上的曲面丛”的负曲率度量",
-      "summary_zh": "论文构造了一个四维空间：底是双曲曲面，每个纤维是亏格 6 的曲面，整体具有严格负的截面曲率，因此它的基本群是双曲群。作者说 ChatGPT Astra 6.3 Pro 参与了构造、证明、计算核验和写作，标注为看懂一部分。",
-      "text_en": "We construct a smooth bundle of closed surfaces of genus six over a closed hyperbolic surface and a Riemannian metric of strictly negative sectional curvature on its total space.",
-      "url": "https://hexagonmath.org/2612.04211",
-      "time": "2026-12-19T07:08:07Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "dc71bb608c2b"
-    },
-    {
-      "type": "proof",
-      "person": "Gerald Höhn, Martin Seysen",
-      "platform": "Hexagon",
-      "title_zh": "“魔群”有多大？新论文只靠几个平均值就算出它的阶",
-      "summary_zh": "魔群是最大的散在单群。作者从康威的模型出发，只看“轴”之间内积分布的前三阶矩，就推出魔群和小魔群的阶，并讨论单性。使用了 Claude 和 ChatGPT，标注为人与 AI 混合撰写，作者表示全部看懂。",
-      "text_en": "We determine the orders of the Monster and the Baby Monster from the distribution of inner products between axes in Conway's model of the real Griess algebra.",
-      "url": "https://hexagonmath.org/2612.04198",
-      "time": "2026-12-19T06:08:07Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "91d56b847b35"
-    },
-    {
-      "type": "proof",
-      "person": "Thijs Laarhoven",
-      "platform": "Hexagon",
-      "title_zh": "格密码的经典筛法纪录被 AI 论文压低，但只快了 2 的负 8662 次方",
-      "summary_zh": "最短向量问题是格密码安全性的基础，经典启发式算法的时间是 (3/2) 的 n/2 次方。论文称底数能再小一点点，小到 2 的负 8662 次方，没有实际威胁，意义在于突破了这条线。结论依赖若干假设。使用 GPT-6.3 Astra，作者标注没有看懂任何部分。",
-      "text_en": "Expected running time O((3/2-ε)^{n/2}) for ε=2^{-8662}.",
-      "url": "https://hexagonmath.org/2612.04192",
-      "time": "2026-12-19T04:53:19Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "f0adfea2371e"
-    },
-    {
-      "type": "proof",
-      "person": "Akihiro Maeda",
-      "platform": "Hexagon",
-      "title_zh": "Dixmier 猜想在第二外尔代数上的反例，可以做到“任意大指标”",
-      "summary_zh": "论文给出一整族显式反例，其中关键等式 [P,Q]=1 已用 Lean 4 检验，外尔代数上的主定理只有文字证明。作者说明数学、计算、形式化和正文都由 Claude 完成，自己负责选题和定方向，看懂一部分。",
-      "text_en": "The mathematics, the computations, the Lean formalization and the text were produced with Claude under the direction of the author.",
-      "url": "https://hexagonmath.org/2612.04191",
-      "time": "2026-12-19T04:38:11Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "5baaa2b84590"
-    },
-    {
-      "type": "proof",
-      "person": "Sean Curry",
-      "platform": "Hexagon",
-      "title_zh": "非负曲率曲面总能光滑地局部嵌入三维空间？作者贴出证明，却说成稿“远不令人满意”",
-      "summary_zh": "思路是作者自己的：先嵌入曲率略负的双曲空间，再让曲率趋于零。具体证明由 ChatGPT Astra 6.3 协助完成。作者说反复反馈后写作效果仍不理想，打算近期彻底重写。",
-      "text_en": "So far, the author has primarily edited the work by providing detailed feedback to ChatGPT, and the results have been far from satisfactory.",
-      "url": "https://hexagonmath.org/2612.04186",
-      "time": "2026-12-19T04:08:06Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "4080dcc37e25"
-    },
-    {
-      "type": "bio",
-      "person": "Keith Robison",
-      "platform": "博客",
-      "title_zh": "Robison：“Claude 猜想”不是噱头，叫“猜想”反而委屈了它",
-      "summary_zh": "他说业内反应大多很负面，但让智能体做生物学不会是一阵风。不少条目有多条证据支持，是认真的假说，不是瞎猜。他也承认有些并不新，例如小鼠癌细胞系 MC38 来源不一的问题早有人报道过；他建议拿这些题给学生练手，去验证或推翻。",
-      "text_en": "These are serious hypotheses, not random guesses.",
-      "url": "https://omicsomics.blogspot.com/2026/12/multiple-conjectures-on-claude.html",
-      "time": "2026-12-19T04:06:11Z",
-      "time_source": "接口",
-      "time_evidence": "published 2026-12-18T23:06:11.454-05:00",
-      "id": "ab414020310f"
-    },
-    {
-      "type": "echo",
-      "person": "Terence Tao",
-      "platform": "GitHub",
-      "title_zh": "菲尔兹奖得主陶哲轩 2014 年说“这不是一条现实的路”，如今乌拉姆的有理距离问题正是这样解决的",
-      "summary_zh": "乌拉姆 1946 年问：平面上能否有一个稠密点集，任意两点距离都是有理数？陶哲轩 2014 年证明，只要 Bombieri–Lang 猜想成立，答案就是“不能”，但他认为那个猜想极难，不该指望走这条路。如今 Bombieri–Lang 猜想被宣布解决，陶哲轩今天更新埃尔德什问题数据库，注明第 212 题已无条件成立。",
-      "text_en": "212 disproved (page now unconditional)",
-      "url": "https://github.com/teorth/erdosproblems/commit/53c28b450ecc010388b0d51110824569122f2ac9",
-      "time": "2026-12-19T03:54:11Z",
-      "time_source": "接口",
-      "then": {
-        "date": "2014-12-20",
-        "quote_zh": "所以不应把这个推论看成无条件解决埃尔德什–乌拉姆问题的现实途径。",
-        "quote_en": "So this implication should not be viewed as a practical route to resolving the Erdös-Ulam problem unconditionally.",
-        "url": "https://terrytao.wordpress.com/2014/12/20/the-erdos-ulam-problem-varieties-of-general-type-and-the-bombieri-lang-conjecture/"
-      },
-      "id": "6e29c0406ecb",
-      "person_title": "菲尔兹奖得主（2006）",
-      "fields": true
-    },
-    {
-      "type": "proof",
-      "person": "Siddhartha Gadgil, Vamsi Pritham Pingali",
-      "platform": "Hexagon",
-      "title_zh": "核聚变装置“仿星器”的一个理想磁场，被证明不可能做到",
-      "summary_zh": "论文问：外部线圈能否让磁力线既绕环又扭转，同时保持控制粒子漂移所需的对称性？在论文设定的条件下，答案是不能，边界上每条磁力线都会闭合，没有净扭转。论文附有 Lean 验证；作者说正因为有 Lean 保证，人工通读得没有平时那么细。",
-      "text_en": "The whole paper has been read by an author, but less thorougly than usual because of assurance from Lean formalization.",
-      "url": "https://hexagonmath.org/2612.04185",
-      "time": "2026-12-19T03:53:49Z",
-      "time_source": "接口",
-      "verify": "lean",
-      "id": "0d2fc435d7be"
-    },
-    {
-      "type": "proof",
-      "person": "Brian Yu",
-      "platform": "Hexagon",
-      "title_zh": "平面单位距离问题：下界指数推到 1.048048，并附 Lean 证明",
-      "summary_zh": "埃尔德什的单位距离问题问：平面上 n 个点，最多有多少对距离恰好为 1？论文把增长指数的下界推到 1.048048，同一个数域构造还改进了实数的“和积”上界。两个结果都附了 Lean 4 代码，作者表示全部看懂；正文主要由 AI 生成。我们没有编译代码。",
-      "text_en": "One number field construction gives both bounds.",
-      "url": "https://hexagonmath.org/2612.04184",
-      "time": "2026-12-19T03:53:40Z",
-      "time_source": "接口",
-      "verify": "lean",
-      "id": "8b19967d4428"
-    },
-    {
-      "type": "proof",
-      "person": "Jinmin Wang, Zhizhang Xie, Bo Zhu",
-      "platform": "Hexagon",
-      "title_zh": "双曲空间里的 Stoker 猜想宣布在三维及以上全部证出",
-      "summary_zh": "论文称，两个组合形状相同的双曲凸多面体，如果一个的每个面夹角都不大于另一个，它的体积就不会更小；体积相等时两者全等。作者说明，光滑化和变分思路来自他们自己最近的预印本，其余部分由 GPT 生成，作者看懂一部分。",
-      "text_en": "The smoothing process and variation approach are from the authors recent preprint, while the rest parts are generated by GPT.",
-      "url": "https://hexagonmath.org/2612.04173",
-      "time": "2026-12-19T03:23:10Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "dd596660f183"
-    },
-    {
-      "type": "proof",
-      "person": "Jinbao Li, Wujie Shi, Yong Yang",
-      "platform": "Hexagon",
-      "title_zh": "汤普森猜想宣布补上最后一块：只看“共轭类大小”就能认出有限单群",
-      "summary_zh": "论文称，中心平凡的有限群，只要共轭类大小的集合与交错群相同，就一定是那个交错群。加上其他单群的已知结果，汤普森猜想就全部得证。页面标注为人与 AI 混合撰写，作者表示全部看懂，没有说明 AI 具体做了什么。",
-      "text_en": "Together with the known results for the other finite nonabelian simple groups, this completes the proof of Thompson's conjecture.",
-      "url": "https://hexagonmath.org/2612.04160",
-      "time": "2026-12-19T02:38:18Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "5afdbc480e80"
-    },
-    {
-      "type": "proof",
-      "person": "Nero Budur",
-      "platform": "Hexagon",
-      "title_zh": "Budur 接着上传 Arc-Floer 猜想的证明，并注明“细节还没核对”",
-      "summary_zh": "论文称证明了复孤立超曲面奇点的乘法版 Arc-Floer 猜想，把代数的弧空间与辛几何的 Floer 上同调连同乘法结构对应起来。正文主要由 AI 生成，作者只看懂代数那一小部分。",
-      "text_en": "The details have not been checked yet.",
-      "url": "https://hexagonmath.org/2612.04158",
-      "time": "2026-12-19T02:38:11Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "6ff097c8992e"
-    },
-    {
-      "type": "proof",
-      "person": "Dave Goel",
-      "platform": "Hexagon",
-      "title_zh": "AI 论文称：希尔伯特第十问题在所有正特征函数域上都不可判定",
-      "summary_zh": "意思是不存在一个通用算法，能判断这类数域里的方程有没有解。论文说前人称之为正特征情形遗留的大问题。作者说明工作绝大部分由 AI 完成，并标注没有看懂任何部分；页面称主要结果在 Mathlib 允许的范围内做了 Lean 验证，我们没有核对。",
-      "text_en": "This work was done overwhelmingly by AI models, under author's supervision and/or steer.",
-      "url": "https://hexagonmath.org/2612.04094",
-      "time": "2026-12-19T02:33:10Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "2882db96a832"
-    },
-    {
-      "type": "stance",
-      "person": "Gordon Royle",
-      "platform": "博客评论",
-      "title_zh": "组合数学家 Royle：看不懂的 AI 证明也该贴出来，不贴就一定没用",
-      "summary_zh": "他在陶哲轩博客留言说，即使投稿人完全不懂，结果也可能对别人有用，因为核对总比从头找容易。它也不同于 AI 歌曲，数学结果会和已有文献相连。",
-      "text_en": "If the OP posts it on hexagon then it will probably not be useful, but if they do not post it then it will definitely not be useful.",
-      "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/comment-page-1/#comment-700708",
-      "time": "2026-12-19T02:20:49Z",
-      "time_source": "接口",
-      "id": "8474e1721954",
-      "person_title": "西澳大学教授，图论"
-    },
-    {
-      "type": "stance",
-      "person": "Joshua Zelinsky",
-      "platform": "Bluesky",
-      "title_zh": "Zelinsky：我刚相信“凡是像黎曼猜想的都对”，结果就来了反例",
-      "summary_zh": "他说这很奇怪：前几天接连出了那么多结果，他已经大幅倾向于认为各种合理版本的黎曼猜想都成立，看来真相要比这低一点。",
-      "text_en": "I had strongly updated in the direction \"All reasonable things that look some version of RH are true.\" So apparently the truth is somewhere below that?",
-      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4y6bgmnil2q",
-      "time": "2026-12-18T23:42:14Z",
-      "time_source": "接口",
-      "id": "ed06378daff6",
-      "person_title": "数论学者"
-    },
-    {
-      "type": "stance",
-      "person": "John Baez",
-      "platform": "Bluesky",
-      "title_zh": "Baez 谈塞尔伯格类反例：如果成立会非常有意思",
-      "summary_zh": "Baez 说，塞尔伯格类是大家普遍接受的、把“L 函数”讲精确的一种尝试，所以这里出现反例会真的很有意思。他注明这是以自己有限的理解来说的。",
-      "text_en": "This would be truly interesting (I think, with my limited understanding), because the Selberg class is a widely accepted stab at making the concept of 'L-function' precise.",
-      "url": "https://bsky.app/profile/johncarlosbaez.bsky.social/post/3n4y5pvfk3k23",
-      "time": "2026-12-18T23:32:26Z",
-      "time_source": "接口",
-      "id": "4e71b9cb1bcb",
-      "person_title": "加州大学河滨分校教授"
-    },
-    {
-      "type": "stance",
-      "person": "Joshua Zelinsky",
-      "platform": "Bluesky",
-      "title_zh": "Zelinsky：Masullo 的黎曼猜想证明有重大漏洞，目前看不太可能补上",
-      "summary_zh": "他说有人正在补漏洞，也希望能补成，因为 Masullo 的方法他更看得懂，而 AI 证明里用到的伽罗瓦上同调他完全不懂。但就眼下看，希望不大。",
-      "text_en": "Masullo's proof has major holes. People are working on filling them in. I hope they do... But right now, it doesn't look highly likely.",
-      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4y5mwrcrc2q",
-      "time": "2026-12-18T23:30:46Z",
-      "time_source": "接口",
-      "id": "d419b3ec139d",
-      "person_title": "数论学者"
-    },
-    {
-      "type": "stance",
-      "person": "Antoine Chambert-Loir",
-      "platform": "Mathstodon",
-      "title_zh": "Chambert-Loir：AI 来了之后，有同事把“做研究的乐趣”说得近乎可耻",
-      "summary_zh": "他说，AI 的冲击让不少同事对研究的乐趣说出很难听的话，好像这是件羞耻的事，不该指望政府为此付工资。",
-      "text_en": "L'irruption de l'IA pousse pas mal de mes collègues à dire des choses terribles sur le plaisir qu'il y a (en tout cas, qu'il y avait…) à faire de la recherche.",
-      "url": "https://mathstodon.xyz/@antoinechambertloir/117809895356164152",
-      "time": "2026-12-18T23:25:42Z",
-      "time_source": "接口",
-      "id": "27206a20dd5a"
-    },
-    {
-      "type": "proof",
-      "person": "Toru Tanaka",
-      "platform": "Hexagon",
-      "title_zh": "AI 论文称解决 Marks 关于可树化等价关系的猜想，并附完整 Lean 4 证明",
-      "summary_zh": "这是描述集合论里的问题，涉及自由群的作用与图灵等价。作者称主要定理已在 Lean 4 中端到端验证，共 38 个模块、8793 行，只用三条标准公理。证明由 Codex、Gemini 和 Claude 参与完成，作者标注没有看懂任何部分。我们没有自行编译。",
-      "text_en": "Complete end-to-end Lean 4 formalization of Theorem 1.1 and Corollary 1.2(i)-(ii).",
-      "url": "https://hexagonmath.org/2612.04072",
-      "time": "2026-12-18T23:23:17Z",
-      "time_source": "接口",
-      "verify": "lean",
-      "id": "64113406d34d"
-    },
-    {
-      "type": "proof",
-      "person": "Teng Zhang",
-      "platform": "Hexagon",
-      "title_zh": "Borcea 方差猜想宣布证出：多项式的每个零点附近必有临界点",
-      "summary_zh": "论文称，次数至少为 2 的复多项式，每个零点到最近临界点的距离不超过全部零点的平均偏差，由此得到 Borcea 的方差猜想。它与著名的 Sendov 猜想同属一类问题。全文 89 页，标注为人与 AI 混合撰写，作者表示全部看懂。",
-      "text_en": "This establishes Borcea's r-variance conjecture for all 1≤r≤∞.",
-      "url": "https://hexagonmath.org/2612.04066",
-      "time": "2026-12-18T23:23:15Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "b446d849c7ed"
-    },
-    {
-      "type": "stance",
-      "person": "Peter Woit",
-      "platform": "博客评论",
-      "title_zh": "Woit：Alpöge 所说的“那个定义”到底是什么、是否仍保密，我还是没弄明白",
-      "summary_zh": "据 Woit 转述，Alpöge 解释自己发布 Lean 证明的方式古怪，与“The Definition”可能影响密码学有关。Woit 说这让他想起讲数学家因素数发现而逃亡的剧集《Prime Target》。",
-      "text_en": "I still can’t figure out what “The Definition” is and whether it’s still secret.",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037&cpage=1#comment-254853",
-      "time": "2026-12-18T23:10:06Z",
-      "time_source": "接口",
-      "id": "b9c03c2cdd99",
-      "person_title": "哥伦比亚大学，《Not Even Wrong》作者"
-    },
-    {
-      "type": "stance",
-      "person": "David Roberts",
-      "platform": "Mathstodon",
-      "title_zh": "David Roberts 想发起“2020 年代的 Polymath”：大家一起读懂证明，而不是烧算力登顶",
-      "summary_zh": "他打算公开一个协作项目，用自动化工具分析一份大型形式化证明的内容和结构，强调开放、合作和共同理解。他说别人当然可以烧几十亿 token 独自登顶，但那不是他想要的。项目细节尚未公布。",
-      "text_en": "This is, I would go so far to say, a Polymath project for the 2020s, along the lines of @tao's Equational Theories Project.",
-      "url": "https://mathstodon.xyz/@highergeometer/117809624143579467",
-      "time": "2026-12-18T22:16:44Z",
-      "time_source": "接口",
-      "id": "3e0d2a657943"
-    },
-    {
-      "type": "proof",
-      "person": "Samuel Korsky",
-      "platform": "Hexagon",
-      "title_zh": "埃尔德什偏差问题：AI 把下界从三重对数级大幅推高到 log log N",
-      "summary_zh": "陶哲轩 2015 年证明了偏差必定无界，但增长有多快一直不清楚。论文称任何长度为 N 的正负号序列，偏差至少是 log log N 的常数倍。作者说他本来在找更简单的证明，是 Astra 主动提出可以把下界推得更远。正文主要由 AI 生成，作者看懂一部分。",
-      "text_en": "Astra suggested it could push the lower bound far beyond McNamara's log(log(log(N)))^{1/484} bound and I prompted it accordingly.",
-      "url": "https://hexagonmath.org/2612.04046",
-      "time": "2026-12-18T21:18:29Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "1c9a3a5d5360"
-    },
-    {
-      "type": "stance",
-      "person": "Martín Escardó",
-      "platform": "Mathstodon",
-      "title_zh": "Escardó：以为同伦类型论能躲开大公司的 AI，结果 Anthropic 自己出了证明助手",
-      "summary_zh": "Anthropic 公开了一个叫 AnTT 的证明助手，基于立方类型论，主要面向由 AI 编写的大规模验证代码，标注为研究预览。Escardó 正是这个领域的学者，他的评价是“疯了”。",
-      "text_en": "I thought we in type theory, particularly HoTT/UF, would be immune to corporate AI intrusion.",
-      "url": "https://mathstodon.xyz/@MartinEscardo/117809219162152956",
-      "time": "2026-12-18T20:33:44Z",
-      "time_source": "接口",
-      "id": "9c7c88c9936b"
-    },
-    {
-      "type": "proof",
-      "person": "Qiyuan Gu",
-      "platform": "Hexagon",
-      "title_zh": "AI 论文宣布对所有离散群证明诺维科夫猜想",
-      "summary_zh": "诺维科夫猜想是高维拓扑里的核心难题，说的是流形的“高阶符号差”在同伦等价下不变。论文称对每一个离散群都成立。正文主要由 AI 生成（GPT-6.3 Astra 与 Claude Opus 5.5），作者标注没有看懂任何部分，页面没有提到 Lean 验证，目前只能算宣布。",
-      "text_en": "We prove Novikov's conjecture on the homotopy invariance of higher signatures for every discrete group.",
-      "url": "https://hexagonmath.org/2612.04025",
-      "time": "2026-12-18T19:23:38Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "9be04e36c7b2"
-    },
-    {
-      "type": "stance",
-      "person": "Joshua Zelinsky",
-      "platform": "Bluesky",
-      "title_zh": "Zelinsky 预测：1 到 3 个月内会有人写出真正好读的黎曼猜想证明",
-      "summary_zh": "他说大家正在消化 AI 的证明，有些部分已经弄得很清楚，但还有很多工作要做。",
-      "text_en": "My guess is that there will be genuinely good human written versions in the next 1 to 3 months.",
-      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n4xp7ygg522x",
-      "time": "2026-12-18T19:13:00Z",
-      "time_source": "接口",
-      "id": "64087d64fb8f",
-      "person_title": "数论学者"
-    },
-    {
-      "type": "bio",
-      "person": "Kim Cooper",
-      "platform": "Bluesky",
-      "title_zh": "生物学家 Kim Cooper：跟着“Claude 猜想”做实验，等于去挤别人已经在做的题",
-      "summary_zh": "Anthropic 公布了数百条 AI 提出的生物学猜想，并拿出最多 1 亿美元资助验证。加州大学圣迭戈分校的 Cooper 认为，选这些题就是把资源投到别人肯定也在做的事上，而不是自己可能更新颖的想法。",
-      "text_en": "You have just decided to put resources into something that other people are certainly now working on rather than focus on your own ideas that might be more novel.",
-      "url": "https://bsky.app/profile/ucsdcooperlab.bsky.social/post/3n4xoqsluus2o",
-      "time": "2026-12-18T19:04:30Z",
-      "time_source": "接口",
-      "id": "9653f13f3820"
-    },
-    {
-      "type": "proof",
-      "person": "Zhenyu Sun",
-      "platform": "Hexagon",
-      "title_zh": "AI 主导的论文提出自由群“随机 Akemann–Ostrand 猜想”的证明",
-      "summary_zh": "这是算子代数与随机矩阵交叉处的猜想，由 Hayes、Jekel 和 Kunnawalkam Elayavalli 提出。作者用词谨慎，称为“拟议的证明”；证明主要由 AI（OpenAI Codex）完成，作者只核对并看懂了一部分，未做形式化验证。",
-      "text_en": "The author has checked and understood parts of the work. The proofs have not been formally verified.",
-      "url": "https://hexagonmath.org/2612.03975",
-      "time": "2026-12-18T17:09:06Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "e9c3aa981b5c"
+      "id": "4ccfff4400a8",
+      "conflict_zh": "理论证明了一批大结果，却没有给人看的教材",
+      "missing": {
+        "硬数字": "原文没有给出关键数字",
+        "头衔": "原文页没写单位或头衔"
+      }
     }
   ],
-  "meetings_updated_at": "2026-12-26T03:18:15Z",
+  "meetings_updated_at": "2026-12-26T07:14:44Z",
   "meetings": [
     {
       "type": "meeting",
@@ -3646,7 +4756,7 @@
       "ai": false,
       "why_zh": "他自己构思、自己主讲的文学与科学讲演，对外售票。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "剧院页面：TOUS LES LUNDIS À 21H；28 日是下一个周一，演到哪天以剧院为准",
       "fields": true,
       "id": "63c0842f0303"
@@ -3668,7 +4778,7 @@
       "ai": false,
       "why_zh": "峰会开场大会报告，讲他拿诺奖的核糖体结构研究。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：05 January 2027, 10:00–10:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3692,7 +4802,7 @@
       "ai": false,
       "why_zh": "数学、物理、化学的得主同场，开放话题。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：05 January 2027, 13:30–14:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3717,7 +4827,7 @@
       "ai": false,
       "why_zh": "讲个人经历，与 AI 无关。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：05 January 2027, 14:30–15:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3740,7 +4850,7 @@
       "ai": true,
       "why_zh": "机器学习理论的奠基人直接谈 AI，是这场峰会里最对口的一场。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：05 January 2027, 15:00–15:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3763,7 +4873,7 @@
       "ai": true,
       "why_zh": "三天都在谈怎样用 AI 做出数学物理成果，他是受邀讲者。现场和线上报名都已截止。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "6–8 Jan 2027，受邀讲者名单有 Masahito Yamazaki；日程未公布",
       "id": "8033eadfa9d2"
     },
@@ -3784,7 +4894,7 @@
       "ai": false,
       "why_zh": "这届峰会名单里唯一的菲尔兹奖得主，讲自己的概率论方向。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：06 January 2027, 09:30–10:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3808,7 +4918,7 @@
       "ai": false,
       "why_zh": "2025 年化学奖得主，日本读者熟悉。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：06 January 2027, 10:00–10:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3831,7 +4941,7 @@
       "ai": false,
       "why_zh": "2025 年物理学奖得主谈量子计算机还差多远。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：06 January 2027, 13:30–14:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3855,7 +4965,7 @@
       "ai": false,
       "why_zh": "以太网发明人的大会报告。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：06 January 2027, 14:00–14:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3878,7 +4988,7 @@
       "ai": true,
       "why_zh": "他和联想、AMD、英特尔的掌门人同台，主题是 AI。这是企业发布会，他讲多久没公布。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "Wednesday, January 6, at 5 p.m. Pacific at Sphere in Las Vegas",
       "prize": true,
       "id": "3b5979ea71cb"
@@ -3900,7 +5010,7 @@
       "ai": false,
       "why_zh": "抗体药物的开创者讲这一路怎么走来。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 09:00–09:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3923,7 +5033,7 @@
       "ai": false,
       "why_zh": "分子马达的发明人，偏科普。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 09:30–10:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3946,7 +5056,7 @@
       "ai": false,
       "why_zh": "四位诺奖得主同台，话题容易引发讨论。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 11:00–12:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3969,7 +5079,7 @@
       "ai": false,
       "why_zh": "数学和计算机两个最高奖都拿过的人，讲他最拿手的题目。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 13:30–14:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -3993,7 +5103,7 @@
       "ai": false,
       "why_zh": "2025 年生理学或医学奖得主讲疗法进展。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 14:00–14:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4016,7 +5126,7 @@
       "ai": false,
       "why_zh": "微小 RNA 的发现者讲自己的方向。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 09:00–09:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4039,7 +5149,7 @@
       "ai": false,
       "why_zh": "蛋白质结构领域的元老。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 09:30–10:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4062,7 +5172,7 @@
       "ai": false,
       "why_zh": "RNA 催化作用的发现者讲个人经历。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 10:00–10:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4085,7 +5195,7 @@
       "ai": false,
       "why_zh": "谈信息真假，日程没写明是否涉及 AI。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 11:00–12:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4109,7 +5219,7 @@
       "ai": false,
       "why_zh": "皮克斯渲染技术的奠基人之一。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 13:30–14:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4132,7 +5242,7 @@
       "ai": true,
       "why_zh": "由他设计并主讲，让数学家当场用智能体做研究。1 月 3 日截止报名。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "January 10, 2027 @ 9:00 am",
       "id": "5964fbe0241b"
     },
@@ -4153,7 +5263,7 @@
       "ai": false,
       "why_zh": "刚拿诺奖不久的中微子天文学家，这届也是该冬季会议的最后一届。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "Plenary 3 Monday, 11:30am-12:30pm；会期 January 9–11, 2027，周一是 11 日",
       "prize": true,
       "id": "9471449ce6b6"
@@ -4196,7 +5306,7 @@
       "ai": true,
       "why_zh": "他本人直接谈 AI 与数学，讲 60 分钟，再讨论 30 分钟以上。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "12 January 2027 20:00 CET",
       "fields": true,
       "id": "acc0e801ff43"
@@ -4283,7 +5393,7 @@
       "ai": false,
       "why_zh": "他面向大众的英国巡讲第一场，与喜剧人罗宾·因斯对谈，对外售票。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "13th January 2027，7:30pm，Royal Festival Hall",
       "fields": true,
       "id": "3b85f745606c"
@@ -4369,7 +5479,7 @@
       "ai": false,
       "why_zh": "官网预告他到场，两天里哪一场还没公布。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "16-17 Jan 2027 (10 AM - 6 PM)，没写他的具体时间",
       "prize": true,
       "id": "ce15a072cf9f"
@@ -4391,7 +5501,7 @@
       "ai": true,
       "why_zh": "他因研究创新怎样带来经济增长而得奖，这场谈 AI 时代的增长从哪里来。要登录申请。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "Monday, January 18, 17:00–17:55",
       "id": "1180f4a5d8c1"
     },
@@ -4412,7 +5522,7 @@
       "ai": true,
       "why_zh": "互联网协议的发明人谈怎样管住 AI，是当天 AI 安全茶会的开场对谈。要申请，票价很高。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "2:45–3:05 · Opening fireside chat with Vint Cerf；活动日期 2027-01-19",
       "id": "cb9926e7e89d"
     },
@@ -4433,7 +5543,7 @@
       "ai": true,
       "why_zh": "与《社交困境》的哈里斯等人同台，只限受邀者。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "Wednesday 20 January 2027, 07:30-09:00 CET, Invitation only",
       "id": "6f425903951b"
     },
@@ -4454,7 +5564,7 @@
       "ai": true,
       "why_zh": "两人对 AI 风险的看法相反。这是全天活动，日程仍标“暂定”，各人时段没公布。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "January 20, 2027 · 8:30 AM to 5:30 PM（Tentative Schedule）",
       "prize": true,
       "id": "94344eee18c8"
@@ -4476,7 +5586,7 @@
       "ai": true,
       "why_zh": "两位都在做世界模型，当面谈 AI 自我改进。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "Wednesday, January 20, 2027 15:45 – 16:40 CET",
       "prize": true,
       "id": "38d9e7bdd1a1"
@@ -4498,7 +5608,7 @@
       "ai": true,
       "why_zh": "讲 AI 参与研究后，署名、严谨和培养学生怎么办；线上可看，链接会前几天公布。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "time_evidence": "January 21 2027；Tentative program 15:40 Alessio Figalli（会后 16:40 讨论）",
       "fields": true,
       "id": "2911c063037e"
@@ -4520,7 +5630,7 @@
       "ai": false,
       "why_zh": "Andrew Sutherland本人主讲。MIT，计算数论",
       "time_source": "接口",
-      "verified_at": "2026-12-26T03:18:15Z",
+      "verified_at": "2026-12-26T07:14:44Z",
       "id": "48b6d50e5926"
     },
     {

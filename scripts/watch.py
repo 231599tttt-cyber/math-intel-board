@@ -28,7 +28,7 @@ def main():
         for it in got:
             t = fc.parse(it["time"])
             if not t or not it["url"] or t.timestamp() < since or t > now + dt.timedelta(hours=1): continue
-            if s.get("filter") and not (fc.AI if s["filter"] == "ai" else fc.MATH).search(it["title"] + " " + it["text"]): continue
+            if s.get("filter") and not fc.FILTERS[s["filter"]].search(it["title"] + " " + it["text"]): continue
             day = bool(s.get("day_only") or fc.DAY.fullmatch(it["time"].strip()))
             title = it["title"] or it["text"][:140]
             if s["kind"] == "github" and title.startswith(("Merge pull request", "Merge branch")): continue  # 合并提交与实际提交重复

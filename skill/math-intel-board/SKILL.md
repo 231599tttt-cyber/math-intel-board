@@ -7,7 +7,7 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 
 仓库：`D:\Claude输出\math-intel-board`（GitHub：`231599tttt-cyber/math-intel-board`）。目录不存在就先 clone。临时文件放 `D:\Claude输出\_temp\mib\`，用完删除。
 
-用途：用户从信息流里挑 X 帖子的选题。时间窗固定为运行时刻往前 24 小时。
+用途：用户从信息流里挑 X 帖子的选题。时间窗是运行时刻往前 24 小时；来源另写了 `hours` 的按它自己的。
 
 ## 步骤
 
@@ -51,6 +51,9 @@ GitHub Actions（`.github/workflows/watch.yml`）每小时运行 `scripts/watch.
 
 ## 收录标准
 
+- 过滤口径要宽：具名人物加冲突、具名人物加反常结论、旧话被印证，都保留。不能因为“不是猜想”“不是大佬表态”就去掉。本人打赌、课堂实验、个人动态也算。
+- 厂商发布和对齐报告不收（AI 公司的来源已从清单去掉；公司放出的证明仍按 `proof` 收）。
+- `clash`（冲突与反常）：论文、新闻、帖子里有明确对立面或反常识结论的，例如假参考文献、同行评审、AI 审稿、形式化漏洞、AI 证明被质疑。论文以 online 发表日为准。
 - `stance`（网页上叫“人物表态”）：具名数学家本人对 AI 证明、某个猜想或数学界变化表明看法、判断或态度的话，例如评价某个证明、预测、担忧、主张。这是最主要的一类，拿不准时放这里。
 - `move`（大佬动向，最重要，先挑这一栏）：重点名单里的人做了什么，不要求有本人原话。字段 `move` 必填：新论文、演讲访谈、去向（跳槽、加入或离开机构）、新项目、获奖。要有可靠报道、机构官网或论文页，`text_en` 放原文里说明这件事的一句。
   - 表明看法、公开争论都算表态，用 `stance`，网页会自动并进大佬动向的“表态”。重点人物发言多的，同一天最多收两三条，数学和物理优先。
@@ -61,6 +64,19 @@ GitHub Actions（`.github/workflows/watch.yml`）每小时运行 `scripts/watch.
 - `bio`（生物学）：AI 与生物学的重大进展，或生物学本身的重大发现、重要人物表态。来源在 `sources.json` 里标 `"field": "bio"`，候选清单单列“生物学”一组。只收原始报道或本人原话，公司通稿、市场报告、转载不收。
 - `echo`：数学家以前说过的话，在近 24 小时内有了印证或反转。`time` 和 `url` 填今天这件事，`then` 填当年的日期、原话和出处。两头都要打开过。反转要在标题里写明。
 - 重大旧事只能放进 `echo`，不能当 `news`。
+
+## 每条必须带齐的字段
+
+缺了就打开原文页补，补不到才写进 `missing`（写明原因），不许编，也不许留空。合并脚本会检查，缺一项就整批拒绝。
+
+1. 具名人物全名 `person` 与头衔 `role`（人物表里有的自动补）。单位只写原文页、本人主页或 ORCID 上查得到的。
+2. 发布时间 `time`：原文时间，不是转载时间。
+3. 原文链接 `url`。汇总站（Ill-Posed）和新闻搜索都要换成原址。
+4. 最扎人的一句原话 `text_en`，逐字摘录，不超过 15 个词。脚本会和候选正文比对；摘自别处的，写 `quote_checked` 说明在哪里核对的。
+5. 关键硬数字 `numbers`。
+6. 冲突点一句话 `conflict_zh`，不能写得比原文重。
+
+`python scripts/merge.py --audit` 统计哪些条目缺字段。Proofs and Prompts、Physics and Prompts、Ill-Posed 的文章必须有作者全名，显示没抓到的要打开原文补。
 
 ## 日期
 
@@ -88,7 +104,12 @@ Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，
 
 ```json
 {
-  "type": "move | stance | news | proof | bio | echo",
+  "type": "move | stance | news | clash | proof | bio | echo",
+  "role": "头衔与单位（人物表里没有时必填）",
+  "numbers": "关键硬数字",
+  "conflict_zh": "冲突点一句话",
+  "missing": {"头衔": "原文页没写单位"},
+  "quote_checked": "原话不在候选正文里时必填",
   "move": "新论文 | 演讲访谈 | 去向 | 新项目 | 获奖（仅 move 必填）",
   "person": "Terence Tao",
   "platform": "博客",
@@ -105,4 +126,4 @@ Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，
 }
 ```
 
-`then` 仅 echo 填写。`event` 可省略。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。`"filter": "ai"` 的来源只留提到 AI 的内容。
+`then` 仅 echo 填写。`event` 可省略。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。`"filter": "ai"` 的来源只留提到 AI 的内容；`"research"` 留 AI、数学、学术规范；`"clash"` 留冲突类。`"hours"` 是该来源自己的时间窗（MathOverflow 48 小时，期刊和 arXiv 专题 96 小时，因为登记和公告会晚一两天）；`"group"` 是它在精简清单里的分组。

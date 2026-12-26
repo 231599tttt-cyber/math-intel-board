@@ -75,7 +75,7 @@
  {"name": "Joshua Zelinsky", "title": "数论学者"},
  {"name": "望月新一", "title": "京都大学数理解析研究所教授，宇宙际 Teichmüller 理论创立者", "alias": ["Shinichi Mochizuki"], "jp": true},
  {"name": "柏原正树", "title": "阿贝尔奖得主（2025），京都大学名誉教授", "alias": ["柏原正樹", "Masaki Kashiwara"], "jp": true, "prize": true, "star": true, "area": "数学"},
- {"name": "中岛启", "title": "东京大学 Kavli IPMU 教授，前国际数学联盟主席", "alias": ["中島啓", "Hiraku Nakajima"], "jp": true},
+ {"name": "中岛启", "title": "东京大学 Kavli IPMU 教授，国际数学联盟主席（任期到 2026 年底）", "alias": ["中島啓", "Hiraku Nakajima"], "jp": true},
  {"name": "望月拓郎", "title": "数学突破奖得主（2022），京都大学教授", "alias": ["Takuro Mochizuki"], "jp": true, "prize": true, "star": true, "area": "数学"},
  {"name": "星裕一郎", "title": "京都大学数理解析研究所副教授，数论几何", "alias": ["Yuichiro Hoshi"], "jp": true},
  {"name": "玉川安骑男", "title": "京都大学数理解析研究所教授，数论几何", "alias": ["玉川安騎男", "Akio Tamagawa"], "jp": true},
@@ -230,5 +230,12 @@
  {"name": "Karl Deisseroth", "title": "诺贝尔生理学或医学奖得主（2026），光遗传学", "star": true, "area": "生物", "zh": "代塞罗特", "prize": true},
  {"name": "Peter Hegemann", "title": "诺贝尔生理学或医学奖得主（2026），光遗传学", "star": true, "area": "生物", "zh": "黑格曼", "prize": true},
  {"name": "Georg Nagel", "title": "诺贝尔生理学或医学奖得主（2026），光遗传学", "star": true, "area": "生物", "zh": "纳格尔", "prize": true},
- {"name": "Henri Kagan", "title": "诺贝尔化学奖得主（2026）", "star": true, "area": "生物", "zh": "卡冈", "prize": true, "alias": ["Henri B. Kagan"]}
+ {"name": "Henri Kagan", "title": "诺贝尔化学奖得主（2026）", "star": true, "area": "生物", "zh": "卡冈", "prize": true, "alias": ["Henri B. Kagan"]},
+ {"name": "Lior Pachter", "title": "加州理工学院教授，计算生物学"},
+ {"name": "Ricardo Pérez-Marco", "title": "法国国家科学研究中心（CNRS）研究主任，巴黎 IMJ-PRG", "alias": ["Ricardo Perez-Marco", "Ricardo Perez Marco", "R. Perez-Marco"]},
+ {"name": "Adam Kucharski", "title": "伦敦卫生与热带医学院教授，数学家、流行病学"},
+ {"name": "Kit Yates", "title": "数学与公众传播教授，科普作者"},
+ {"name": "Francis Su", "title": "数学教授、作家"},
+ {"name": "Eugenia Cheng", "title": "纯数学家、科普作者"},
+ {"name": "Ryan Williams", "title": "麻省理工学院教授，计算复杂性"}
 ]

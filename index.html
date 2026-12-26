@@ -140,7 +140,7 @@ article+h3.sec,h3.sec+article{border-top:1px solid var(--line)}
 <div id="toast" role="status" hidden></div>
 <script>
 const $=id=>document.getElementById(id), KEY='mib-hidden';
-const TABS=[['move','大佬动向'],['meet','会议讲座'],['stance','人物表态'],['news','数学家本人'],['proof','AI 证明'],['bio','生物学'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
+const TABS=[['move','大佬动向'],['meet','会议讲座'],['stance','人物表态'],['clash','冲突与反常'],['news','数学家本人'],['proof','AI 证明'],['bio','生物学'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
 const HOURS=[[6,'6 小时'],[12,'12 小时'],[24,'24 小时'],[0,'全部']];
 const VERIFY={claimed:'仅声称',lean:'Lean 已通过',expert:'专家已核',refuted:'有漏洞或已撤回'};
 let meets=[],meetAt=null,roster=[],items=[],sources=[],status={sources:{}},updated=null,timer,hidden=new Set();
@@ -160,7 +160,7 @@ const age=t=>isDay(t)?Math.max(0,(Date.now()-new Date(t))/36e5-24):(Date.now()-n
 const pub=t=>isDay(t)?`${+t.slice(5,7)}/${+t.slice(8)}（钟点不明）`:fmt(t);
 const rel=t=>{if(isDay(t))return[`${+t.slice(5,7)}/${+t.slice(8)}`,'钟点不明'];const h=age(t);return h<1?[Math.max(1,Math.round(h*60)),'分钟前']:h<48?[Math.floor(h),'小时前']:[Math.floor(h/24),'天前']};
 function toast(msg,undo){const t=$('toast');t.replaceChildren(el('span','',msg));if(undo)t.append(btn('','撤销',()=>{undo();t.hidden=true}));t.hidden=false;clearTimeout(timer);timer=setTimeout(()=>t.hidden=true,4000)}
-const text=i=>[i.title_zh,i.summary_zh,i.then&&`${i.then.date}，${i.person}：${i.then.quote_zh}\n${i.then.url}`,i.text_en,`${i.person}${i.person_title?`（${i.person_title}）`:''}｜${i.platform}｜原文发布 ${pub(i.time)}`,i.url].filter(Boolean).join('\n\n');
+const text=i=>[i.title_zh,i.summary_zh,i.conflict_zh&&`冲突点：${i.conflict_zh}`,i.numbers&&`硬数字：${i.numbers}`,i.then&&`${i.then.date}，${i.person}：${i.then.quote_zh}\n${i.then.url}`,i.text_en,`${i.person}${i.person_title?`（${i.person_title}）`:''}｜${i.platform}｜原文发布 ${pub(i.time)}`,i.url].filter(Boolean).join('\n\n');
 async function copy(i,s=text(i)){try{await navigator.clipboard.writeText(s)}catch{const a=el('textarea');a.value=s;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok)return toast('复制失败，请手动选择文字')}toast('已复制')}
 function card(i){
  const a=el('article'),w=el('div','when'),c=el('div'),[n,u]=rel(i.time);
@@ -169,7 +169,8 @@ function card(i){
  if(S.tab==='move'&&i.star)m.prepend(el('span','tag ok',i.star));
  if(i.verify)m.append(el('span','tag'+(i.verify==='lean'||i.verify==='expert'?' ok':''),VERIFY[i.verify]||i.verify));
  if(age(i.time)>24)m.append(el('span','tag','已过 24 小时'));
- c.append(m,el('h3','',i.title_zh),el('p','',i.summary_zh));
+ c.append(m,el('h3','',i.title_zh),el('p','',i.summary_zh));if(i.conflict_zh||i.numbers)c.append(facts([['冲突',i.conflict_zh],['数字',i.numbers]]));
+ if(i.missing)m.append(el('span','tag','缺'+Object.keys(i.missing).join('、')));
  if(i.then){const d=el('div','then');d.append(el('div','d',`当年说过（${i.then.date}）`),el('p','',i.then.quote_zh),el('p','en',i.then.quote_en||''),link(i.then.url,'当年出处'));c.append(d)}
  const en=el('p','en',i.text_en);en.lang='en';c.append(en);
  const b=el('div','act');b.append(link(i.url,'看原文'),btn('','复制',()=>copy(i)),btn('','不感兴趣',()=>{hidden.add(i.id);save();render();toast('已隐藏',()=>{hidden.delete(i.id);save();render()})}));
@@ -178,7 +179,7 @@ function card(i){
 const CATS={'菲尔兹奖得主':p=>!!p.fields,'诺贝尔奖得主':p=>/诺贝尔/.test(p.title),'物理学家':p=>p.area==='物理','生物与 AI':p=>p.area==='生物'||p.area==='AI','日本名家':p=>!!p.jp},names=p=>[p.name,...(p.alias||[])].map(x=>x.toLowerCase());
 const isBy=(i,p)=>i.person.split(/[,，、（）()]/).some(x=>names(p).includes(x.trim().toLowerCase()));
 const who=(i,v)=>CATS[v]?roster.some(p=>CATS[v](p)&&isBy(i,p)):i.person===v;
-const inTime=i=>!S.hours||age(i.time)<=S.hours;
+const inTime=i=>!S.hours||age(i.time)<=(S.hours===24&&i.hours||S.hours);// 期刊等登记晚的来源有自己的时间窗
 const pool=(skip)=>items.filter(i=>inTab(i,S.tab)&&(skip==='kind'||!S.kind||i.star===S.kind)&&!hidden.has(i.id)&&inTime(i)&&(skip==='platform'||!S.platform||i.platform===S.platform)&&(skip==='person'||!S.person||who(i,S.person)));
 function opts(id,all,names){
  const p=pool(id),cnt={};p.forEach(i=>cnt[i[id]]=(cnt[i[id]]||0)+1);if(id==='person')for(const g in CATS)cnt[g]=p.filter(i=>who(i,g)).length;
@@ -243,7 +244,7 @@ function home(s){const a=s.arg;switch(s.kind){
  case'hn':return'https://hn.algolia.com/?dateRange=last24h&sort=byDate&query='+encodeURIComponent(a);case'github':return'https://github.com/'+a;case'github_search':return'https://github.com/search?type=repositories&s=updated&q='+encodeURIComponent(a);
  case'arxiv':return'https://arxiv.org/';case'arxiv_rss':return`https://arxiv.org/list/${a}/new`;case'zenodo':return'https://zenodo.org/search?sort=newest&q='+encodeURIComponent(a);
  case'stackexchange':{const x=a.split('/')[0];return x.includes('mathoverflow')?`https://${x.replace('.net','')}.net`:`https://${x}.stackexchange.com`}
- case'youtube':return a.replace('feeds/videos.xml?channel_id=','channel/');case'hexagon':case'lesswrong':return new URL(a).origin;
+ case'crossref':return a==='10.1126'?'https://www.science.org/':'https://www.nature.com/';case'proofs':case'physics':case'illposed':return new URL(a).origin;case'youtube':return a.replace('feeds/videos.xml?channel_id=','channel/');case'hexagon':case'lesswrong':return new URL(a).origin;
  case'people_news':return'https://news.google.com/';case'arxiv_star':return'https://arxiv.org/';
  case'rss':if(a.includes('news.google'))return a.replace('/rss/','/');return/feeds\/|\/api|atom10|index\.xml|rss\/all/.test(a)?new URL(a).origin:a.replace(/\/?(comments\/)?(feed\/?|feed\.xml|rss(\.xml)?|\?feed=rss2)$/,'/');
  case'mo_user':return'https://mathoverflow.net/users/'+a;

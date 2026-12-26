@@ -1,6 +1,9 @@
 """校验新条目并合并进 data/feed.json；任何一条不合格就整批拒绝。
 用法: python scripts/merge.py new_items.json --candidates candidates.json [--feed data/feed.json] [--hours 24] [--keep-days 7]
-time 是原文发布时间，不是抓取时间。网址在候选里的，时间必须与接口给的一致；不在候选里的，必须附上页面上看到的时间原文 time_evidence。"""
+time 是原文发布时间，不是抓取时间。网址在候选里的，时间必须与接口给的一致；不在候选里的，必须附上页面上看到的时间原文 time_evidence。
+每条还必须有：头衔 role（人物表里有的自动补）、关键硬数字 numbers、冲突点 conflict_zh。
+打开原文页也找不到的，写进 missing，例如 {"头衔": "原文页没写单位"}，不许留空也不许编。text_en 必须逐字摘自原文。
+python scripts/merge.py --audit 统计现有条目缺哪些字段。"""
 import argparse, datetime as dt, hashlib, html, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -16,15 +19,23 @@ def when(s):
     if not d.tzinfo: raise ValueError("缺少时区")
     return d
 
+MUST = {"头衔": "person_title", "硬数字": "numbers", "冲突点": "conflict_zh"}
+def lacks(i): return [k for k, f in MUST.items() if not str(i.get(f) or "").strip()]
+norm = lambda s: re.sub(r"[\W_]+", "", html.unescape(s or "")).lower()
+def quoted(q, text): return all(norm(x) in norm(text) for x in re.split(r"…|\.\.\.|\[[^\]]*\]", q))
 def check(i, now, hours, cand):
     e = [f"缺少 {k}" for k in REQ if not (isinstance(i.get(k), str) and i[k].strip())]
     if e: return e
-    if i["type"] not in ("stance", "news", "proof", "bio", "echo", "move"): e.append("type 只能是 stance/news/proof/bio/echo/move")
+    if i["type"] not in ("stance", "news", "proof", "bio", "echo", "move", "clash"): e.append("type 只能是 stance/news/proof/bio/echo/move/clash")
     if not web(i["url"]): e.append("url 不是网页链接")
     try:
         t = when(i["time"]); a = (now - t).total_seconds() / 3600; day = bool(DAY.fullmatch(i["time"]))
         if day and a >= 0: a = max(0, a - 24)  # 只有日期：按当天最晚时刻算
-        c = cand.get(i["url"])
+        c, hours = cand[i["url"]]["time"] if i["url"] in cand else None, max(hours, cand.get(i["url"], {}).get("hours", 0))
+        src = cand.get(i["url"], {}); full = " ".join(filter(None, (src.get("title"), src.get("text"))))
+        if not quoted(i["text_en"], full) and not i.get("quote_checked"): e.append("text_en 不是候选原文里的原话；若摘自原文页，写 quote_checked（在哪里核对的）")
+        miss = [k for k in lacks({**i, "person_title": people(i) or i.get("role")}) if not (i.get("missing") or {}).get(k)]
+        if miss: e.append("缺字段：" + "、".join(miss) + "；先打开原文页补，确实没有再写 missing")
         if c:
             if day != bool(DAY.fullmatch(c)) or abs((when(c) - t).total_seconds()) > 60: e.append(f"时间与接口不一致，接口是 {c}")
         elif not re.search(r"\d", i.get("time_evidence") or ""): e.append("不在候选里，必须写 time_evidence（页面上的时间原文）")
@@ -54,12 +65,17 @@ def titles(items):
     for i in items:
         i.pop("person_title", None); i.pop("fields", None); i.pop("prize", None); i.pop("star", None)
         hit = people(i)
-        if not hit: continue
+        if not hit:
+            if i.get("role"): i["person_title"] = i["role"]
+            continue
         many = len([n for n in re.split(r"[,，、]", i["person"]) if n.strip()]) > 1
         i["person_title"] = "；".join((p["name"] + "：" if many else "") + p["title"] for p in hit)
         if i["type"] != "echo" and any(p.get("star") for p in hit): i["star"] = kind(i)
         if any("fields" in p for p in hit): i["fields"] = True
         if any("prize" in p for p in hit): i["prize"] = True
+    for i in items:  # 已经补上的就不再标缺
+        if i.get("missing"): i["missing"] = {k: v for k, v in i["missing"].items() if k in lacks(i)}
+        if not i.get("missing"): i.pop("missing", None)
 
 def render(feed):
     """生成 read.html：不用脚本就能读的纯文字版，给只会打开链接的 AI 用。"""
@@ -68,7 +84,7 @@ def render(feed):
     tm = lambda s: s + "（只有日期，钟点不明）" if DAY.fullmatch(s) else when(s).astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     tag = {"claimed": "仅声称", "lean": "Lean 已通过", "expert": "专家已核", "refuted": "有漏洞或已撤回"}
     out = []
-    for k, name in (("move", "大佬动向"), ("stance", "人物表态"), ("news", "数学家本人"), ("proof", "AI 证明"), ("bio", "生物学"), ("echo", "旧话印证")):
+    for k, name in (("move", "大佬动向"), ("stance", "人物表态"), ("clash", "冲突与反常"), ("news", "数学家本人"), ("proof", "AI 证明"), ("bio", "生物学"), ("echo", "旧话印证")):
         L = [i for i in feed["items"] if (i.get("star") if k == "move" else i["type"] == k)]; out.append(f"<h2>{name}（{len(L)} 条）</h2>")
         if not L: out.append("<p>暂无内容。</p>")
         for i in L:
@@ -76,7 +92,8 @@ def render(feed):
             if k == "move": m.append("类别：" + i["star"])
             if i.get("event"): m.append(f"{i['event']['label']} {i['event']['date']}")
             if i.get("verify"): m.append("核实状态：" + tag.get(i["verify"], i["verify"]))
-            out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>")
+            out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>" + (f"<p>冲突点：{h(i['conflict_zh'])}</p>" if i.get("conflict_zh") else "") + (f"<p>硬数字：{h(i['numbers'])}</p>" if i.get("numbers") else "")
+                       + ("<p>缺：" + h("；".join(f"{k}（{v}）" for k, v in i["missing"].items())) + "</p>" if i.get("missing") else ""))
             if i.get("then"): t = i["then"]; out.append(f"<p>当年说过（{h(t['date'])}）：{h(t['quote_zh'])}<br>{h(t['quote_en'])}<br>{a(t['url'], '当年出处')}</p>")
             out.append(f"<blockquote>{h(i['text_en'])}</blockquote><p>原文：{a(i['url'], i['url'])}</p></article>")
     M = feed.get("meetings") or []
@@ -98,13 +115,17 @@ def render(feed):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    p = argparse.ArgumentParser(); p.add_argument("new", nargs="?"); p.add_argument("--candidates"); p.add_argument("--feed", default=str(ROOT / "data/feed.json"))
+    p = argparse.ArgumentParser(); p.add_argument("new", nargs="?"); p.add_argument("--candidates"); p.add_argument("--audit", action="store_true"); p.add_argument("--feed", default=str(ROOT / "data/feed.json"))
     p.add_argument("--hours", type=float, default=24); p.add_argument("--keep-days", type=float, default=7); a = p.parse_args()
     f = pathlib.Path(a.feed); feed = json.loads(f.read_text(encoding="utf-8")); page = f.resolve().parent.parent / "read.html"
+    if a.audit:
+        L = feed["items"]; print(f"feed {len(L)} 条，meetings {len(feed.get('meetings') or [])} 条；基本字段缺失 {sum(any(not i.get(k) for k in REQ) for i in L)} 条")
+        for k in MUST: B = [i for i in L if k in lacks(i)]; print(f"缺{k}：{len(B)} 条" + (f"，其中没写原因 {sum(k not in (i.get('missing') or {}) for i in B)} 条" if B else ""))
+        return
     if not a.new: titles(feed["items"]); f.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"); page.write_text(render(feed), encoding="utf-8"); return print("已按现有数据重新补头衔、生成 read.html")
     now = dt.datetime.now(dt.timezone.utc)
     new = json.loads(pathlib.Path(a.new).read_text(encoding="utf-8")); new = new["items"] if isinstance(new, dict) else new
-    cand = {c["url"]: c["time"] for c in json.loads(pathlib.Path(a.candidates).read_text(encoding="utf-8"))["items"]} if a.candidates else {}
+    cand = {c["url"]: c for c in json.loads(pathlib.Path(a.candidates).read_text(encoding="utf-8"))["items"]} if a.candidates else {}
     bad = [(n, i.get("title_zh", "?"), e) for n, i in enumerate(new) if (e := check(i, now, a.hours, cand))]
     if bad:
         for n, t, e in bad: print(f"第 {n} 条《{t}》: {'；'.join(e)}")
@@ -112,6 +133,7 @@ def main():
     key = lambda i: (i["type"], i["url"]); d = {key(i): i for i in feed["items"]}; before = len(d)
     for i in new:
         i["id"] = hashlib.sha1("|".join(key(i)).encode()).hexdigest()[:12]; d[key(i)] = i
+        if (w := cand.get(i["url"], {}).get("hours", 0)) > 24: i["hours"] = w  # 来源自己的时间窗，网页“24 小时”按它显示
     keep = [i for i in d.values() if now - when(i["time"]) <= dt.timedelta(days=a.keep_days)]
     titles(keep); keep.sort(key=lambda i: when(i["time"]), reverse=True)
     feed = {**feed, "updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": keep}  # 保留 meetings 等其他字段
