@@ -148,7 +148,7 @@ const MOVES=['表态','出事','演讲访谈','新论文','去向','新项目','
 const inTab=(i,t)=>t==='move'?!!i.star:i.type===t||(t==='clash'&&!!i.clash);
 // 冲突优先：每 24 小时一段，新的一段在前，同一段里有冲突的排最前
 const first=L=>{const d=i=>Math.floor(age(i.time)/24);return[...L].sort((a,b)=>d(a)-d(b)||(b.type==='trouble')-(a.type==='trouble')||!!b.clash-!!a.clash||new Date(b.time)-new Date(a.time))};
-const S={tab:'move',platform:'',person:'',kind:'',hours:0,days:7};
+const S={tab:'move',platform:'',person:'',kind:'',hours:0,days:30};
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch{}};
 // 内容来自外部平台：只用 textContent 写入，链接只放行 http(s)
@@ -239,7 +239,7 @@ function meetings(){
 }
 function empty(h,p,act){const d=el('div','empty');d.append(el('b','',h),el('p','',p));if(act)d.append(act);return d}
 const platforms=()=>[...new Set([...sources.map(s=>s.platform),...items.map(i=>i.platform)])];
-const go=t=>{const long=x=>x==='move'||x==='trouble';if(long(t))S.hours=0;else if(long(S.tab))S.hours=24;S.days=7;S.tab=t;S.platform=S.person=S.kind='';render();scrollTo(0,0)};
+const go=t=>{const long=x=>x==='move'||x==='trouble';if(long(t))S.hours=0;else if(long(S.tab))S.hours=24;S.days=30;S.tab=t;S.platform=S.person=S.kind='';render();scrollTo(0,0)};
 function home(s){const a=s.arg;switch(s.kind){
  case'wpcom':return'https://'+a;case'mastodon':return'https://mathstodon.xyz/@'+a;case'mastodon_tag':return'https://mathstodon.xyz/tags/'+a;
  case'bluesky':return'https://bsky.app/profile/'+a;case'bluesky_search':return'https://bsky.app/search?q='+encodeURIComponent(a);
