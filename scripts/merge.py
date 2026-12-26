@@ -26,7 +26,7 @@ def quoted(q, text): return all(norm(x) in norm(text) for x in re.split(r"…|\.
 def check(i, now, hours, cand):
     e = [f"缺少 {k}" for k in REQ if not (isinstance(i.get(k), str) and i[k].strip())]
     if e: return e
-    if i["type"] not in ("stance", "news", "proof", "bio", "echo", "move", "clash"): e.append("type 只能是 stance/news/proof/bio/echo/move/clash")
+    if i["type"] not in ("stance", "news", "proof", "bio", "echo", "move", "clash", "ai"): e.append("type 只能是 stance/news/proof/bio/echo/move/clash/ai")
     if not web(i["url"]): e.append("url 不是网页链接")
     try:
         t = when(i["time"]); a = (now - t).total_seconds() / 3600; day = bool(DAY.fullmatch(i["time"]))
@@ -44,6 +44,11 @@ def check(i, now, hours, cand):
     except ValueError as x: e.append(f"time 无效: {x}")
     if i["type"] == "move" and not any(p.get("star") for p in people(i)): e.append("move 只收重点名单（people.json 里标 star）的人")
     if (i["type"] == "move" or "move" in i) and i.get("move") not in MOVES: e.append("move 必须写: " + "/".join(MOVES))
+    k = i.get("clash")  # 冲突条目写清：谁、对谁、对方或行业原说法
+    if i["type"] == "clash" and not k: e.append("冲突条目必须写 clash")
+    if k and not (isinstance(k, dict) and all(str(k.get(x) or "").strip() for x in ("who", "whom", "claim_zh"))): e.append("clash 要写 who（谁）、whom（对谁）、claim_zh（对方原说法）")
+    o = i.get("origin")  # 流传的访谈片段：原始出处和日期；核不到就写 date: null，网页标“原始日期未核”
+    if o is not None and not (isinstance(o, dict) and o.get("title") and "date" in o and (o["date"] is None or DAY.fullmatch(o["date"]))): e.append("origin 要写 title 和 date（YYYY-MM-DD；核不到写 null）")
     v = i.get("event")
     if v and not (isinstance(v, dict) and v.get("label") and DAY.fullmatch(v.get("date") or "")): e.append("event 要写 label 和 date（YYYY-MM-DD）")
     if i["type"] == "proof" and i.get("verify") not in VERIFY: e.append("proof 必须写 verify: " + "/".join(sorted(VERIFY)))
@@ -77,6 +82,9 @@ def titles(items):
         if i.get("missing"): i["missing"] = {k: v for k, v in i["missing"].items() if k in lacks(i)}
         if not i.get("missing"): i.pop("missing", None)
 
+def first(L):
+    """冲突优先：以 24 小时为一段，新的一段在前；同一段里有冲突的排最前。"""
+    now = dt.datetime.now(dt.timezone.utc); return sorted(L, key=lambda i: (int((now - when(i["time"])).total_seconds() // 86400), not i.get("clash"), -when(i["time"]).timestamp()))
 def render(feed):
     """生成 read.html：不用脚本就能读的纯文字版，给只会打开链接的 AI 用。"""
     h = lambda s: html.escape(str(s or ""))
@@ -84,15 +92,16 @@ def render(feed):
     tm = lambda s: s + "（只有日期，钟点不明）" if DAY.fullmatch(s) else when(s).astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     tag = {"claimed": "仅声称", "lean": "Lean 已通过", "expert": "专家已核", "refuted": "有漏洞或已撤回"}
     out = []
-    for k, name in (("move", "大佬动向"), ("stance", "人物表态"), ("clash", "冲突与反常"), ("news", "数学家本人"), ("proof", "AI 证明"), ("bio", "生物学"), ("echo", "旧话印证")):
-        L = [i for i in feed["items"] if (i.get("star") if k == "move" else i["type"] == k)]; out.append(f"<h2>{name}（{len(L)} 条）</h2>")
+    for k, name in (("move", "大佬动向"), ("stance", "人物表态"), ("clash", "冲突与反常"), ("news", "数学动态"), ("ai", "AI 进展"), ("proof", "AI 证明"), ("bio", "生物学"), ("echo", "旧话印证")):
+        L = first([i for i in feed["items"] if (i.get("star") if k == "move" else i["type"] == k or (k == "clash" and i.get("clash")))]); out.append(f"<h2>{name}（{len(L)} 条）</h2>")
         if not L: out.append("<p>暂无内容。</p>")
         for i in L:
             m = [i["person"] + (f"（{i['person_title']}）" if i.get("person_title") else ""), i["platform"], "原文发布 " + tm(i["time"])]
             if k == "move": m.append("类别：" + i["star"])
+            if i.get("origin"): m.append(f"原始访谈：{i['origin']['title']}，" + (i["origin"]["date"] or "原始日期未核"))
             if i.get("event"): m.append(f"{i['event']['label']} {i['event']['date']}")
             if i.get("verify"): m.append("核实状态：" + tag.get(i["verify"], i["verify"]))
-            out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>" + (f"<p>冲突点：{h(i['conflict_zh'])}</p>" if i.get("conflict_zh") else "") + (f"<p>硬数字：{h(i['numbers'])}</p>" if i.get("numbers") else "")
+            out.append(f"<article><h3>{h(i['title_zh'])}</h3><p>{h('｜'.join(m))}</p><p>{h(i['summary_zh'])}</p>" + (f"<p>冲突点：{h(i['conflict_zh'])}</p>" if i.get("conflict_zh") else "") + (f"<p>谁对谁：{h(i['clash']['who'])} 对 {h(i['clash']['whom'])}<br>对方原说法：{h(i['clash']['claim_zh'])}</p>" if i.get("clash") else "") + (f"<p>硬数字：{h(i['numbers'])}</p>" if i.get("numbers") else "")
                        + ("<p>缺：" + h("；".join(f"{k}（{v}）" for k, v in i["missing"].items())) + "</p>" if i.get("missing") else ""))
             if i.get("then"): t = i["then"]; out.append(f"<p>当年说过（{h(t['date'])}）：{h(t['quote_zh'])}<br>{h(t['quote_en'])}<br>{a(t['url'], '当年出处')}</p>")
             out.append(f"<blockquote>{h(i['text_en'])}</blockquote><p>原文：{a(i['url'], i['url'])}</p></article>")

@@ -237,5 +237,15 @@
  {"name": "Kit Yates", "title": "数学与公众传播教授，科普作者"},
  {"name": "Francis Su", "title": "数学教授、作家"},
  {"name": "Eugenia Cheng", "title": "纯数学家、科普作者"},
- {"name": "Ryan Williams", "title": "麻省理工学院教授，计算复杂性"}
+ {"name": "Ryan Williams", "title": "麻省理工学院教授，计算复杂性"},
+ {"name": "Gary Marcus", "title": "纽约大学荣休教授，认知科学", "star": true, "area": "AI", "zh": "马库斯", "q": "AI"},
+ {"name": "Melanie Mitchell", "title": "圣塔菲研究所教授，计算机科学", "star": true, "area": "AI", "q": "AI"},
+ {"name": "Judea Pearl", "title": "图灵奖得主，加州大学洛杉矶分校教授", "star": true, "area": "AI", "prize": true},
+ {"name": "Stuart Russell", "alias": ["Stuart J. Russell"], "title": "加州大学伯克利分校教授，计算机科学", "star": true, "area": "AI", "q": "AI"},
+ {"name": "Daron Acemoglu", "alias": ["Daron Acemoğlu"], "title": "诺贝尔经济学奖得主，麻省理工学院教授", "star": true, "area": "AI", "prize": true, "q": "AI"},
+ {"name": "Joseph Stiglitz", "title": "诺贝尔经济学奖得主，哥伦比亚大学教授", "star": true, "area": "AI", "prize": true, "q": "AI"},
+ {"name": "Paul Krugman", "title": "诺贝尔经济学奖得主，纽约市立大学研究生中心教授", "star": true, "area": "AI", "prize": true, "q": "AI"},
+ {"name": "Arvind Narayanan", "title": "普林斯顿大学教授，计算机科学", "star": true, "area": "AI", "q": "AI"},
+ {"name": "Emily M. Bender", "alias": ["Emily Bender"], "title": "华盛顿大学教授，计算语言学", "star": true, "area": "AI", "q": "AI"},
+ {"name": "Douglas Hofstadter", "title": "认知科学家，《哥德尔、埃舍尔、巴赫》作者", "star": true, "area": "AI"}
 ]

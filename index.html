@@ -140,12 +140,14 @@ article+h3.sec,h3.sec+article{border-top:1px solid var(--line)}
 <div id="toast" role="status" hidden></div>
 <script>
 const $=id=>document.getElementById(id), KEY='mib-hidden';
-const TABS=[['move','大佬动向'],['meet','会议讲座'],['stance','人物表态'],['clash','冲突与反常'],['news','数学家本人'],['proof','AI 证明'],['bio','生物学'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
+const TABS=[['move','大佬动向'],['meet','会议讲座'],['stance','人物表态'],['clash','冲突与反常'],['news','数学动态'],['ai','AI 进展'],['proof','AI 证明'],['bio','生物学'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
 const HOURS=[[6,'6 小时'],[12,'12 小时'],[24,'24 小时'],[0,'全部']];
 const VERIFY={claimed:'仅声称',lean:'Lean 已通过',expert:'专家已核',refuted:'有漏洞或已撤回'};
 let meets=[],meetAt=null,roster=[],items=[],sources=[],status={sources:{}},updated=null,timer,hidden=new Set();
 const MOVES=['表态','演讲访谈','新论文','去向','新项目','获奖'];
-const inTab=(i,t)=>t==='move'?!!i.star:i.type===t;
+const inTab=(i,t)=>t==='move'?!!i.star:i.type===t||(t==='clash'&&!!i.clash);
+// 冲突优先：每 24 小时一段，新的一段在前，同一段里有冲突的排最前
+const first=L=>{const d=i=>Math.floor(age(i.time)/24);return[...L].sort((a,b)=>d(a)-d(b)||!!b.clash-!!a.clash||new Date(b.time)-new Date(a.time))};
 const S={tab:'move',platform:'',person:'',kind:'',hours:0,days:7};
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch{}};
@@ -160,16 +162,16 @@ const age=t=>isDay(t)?Math.max(0,(Date.now()-new Date(t))/36e5-24):(Date.now()-n
 const pub=t=>isDay(t)?`${+t.slice(5,7)}/${+t.slice(8)}（钟点不明）`:fmt(t);
 const rel=t=>{if(isDay(t))return[`${+t.slice(5,7)}/${+t.slice(8)}`,'钟点不明'];const h=age(t);return h<1?[Math.max(1,Math.round(h*60)),'分钟前']:h<48?[Math.floor(h),'小时前']:[Math.floor(h/24),'天前']};
 function toast(msg,undo){const t=$('toast');t.replaceChildren(el('span','',msg));if(undo)t.append(btn('','撤销',()=>{undo();t.hidden=true}));t.hidden=false;clearTimeout(timer);timer=setTimeout(()=>t.hidden=true,4000)}
-const text=i=>[i.title_zh,i.summary_zh,i.conflict_zh&&`冲突点：${i.conflict_zh}`,i.numbers&&`硬数字：${i.numbers}`,i.then&&`${i.then.date}，${i.person}：${i.then.quote_zh}\n${i.then.url}`,i.text_en,`${i.person}${i.person_title?`（${i.person_title}）`:''}｜${i.platform}｜原文发布 ${pub(i.time)}`,i.url].filter(Boolean).join('\n\n');
+const text=i=>[i.title_zh,i.summary_zh,i.conflict_zh&&`冲突点：${i.conflict_zh}`,i.clash&&`${i.clash.who} 对 ${i.clash.whom}。对方原说法：${i.clash.claim_zh}`,i.origin&&`原始访谈：${i.origin.title}，${i.origin.date||'原始日期未核'}`,i.numbers&&`硬数字：${i.numbers}`,i.then&&`${i.then.date}，${i.person}：${i.then.quote_zh}\n${i.then.url}`,i.text_en,`${i.person}${i.person_title?`（${i.person_title}）`:''}｜${i.platform}｜原文发布 ${pub(i.time)}`,i.url].filter(Boolean).join('\n\n');
 async function copy(i,s=text(i)){try{await navigator.clipboard.writeText(s)}catch{const a=el('textarea');a.value=s;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok)return toast('复制失败，请手动选择文字')}toast('已复制')}
 function card(i){
  const a=el('article'),w=el('div','when'),c=el('div'),[n,u]=rel(i.time);
  w.append(el('b',isDay(i.time)?'day':'',n),u);
- const m=el('div','who');const nm=el('b','',i.person),jt=i.person_title&&el('span',i.fields||i.prize?'medal':'job',i.person_title);m.append(...(i.fields||i.prize?[jt,nm]:[nm,jt]).filter(Boolean));m.append(el('span','',i.platform));const t=el('time','','原文发布 '+pub(i.time));t.dateTime=i.time;m.append(t);if(i.event)m.append(el('span','',`${i.event.label} ${i.event.date}`));
+ const m=el('div','who');const nm=el('b','',i.person),jt=i.person_title&&el('span',i.fields||i.prize?'medal':'job',i.person_title);m.append(...(i.fields||i.prize?[jt,nm]:[nm,jt]).filter(Boolean));m.append(el('span','',i.platform));const t=el('time','','原文发布 '+pub(i.time));t.dateTime=i.time;m.append(t);if(i.origin)m.append(el('span','','原始访谈：'+i.origin.title+(i.origin.date?'，'+i.origin.date:'')),...(i.origin.date?[]:[el('span','tag','原始日期未核')]));if(i.event)m.append(el('span','',`${i.event.label} ${i.event.date}`));
  if(S.tab==='move'&&i.star)m.prepend(el('span','tag ok',i.star));
  if(i.verify)m.append(el('span','tag'+(i.verify==='lean'||i.verify==='expert'?' ok':''),VERIFY[i.verify]||i.verify));
  if(age(i.time)>24)m.append(el('span','tag','已过 24 小时'));
- c.append(m,el('h3','',i.title_zh),el('p','',i.summary_zh));if(i.conflict_zh||i.numbers)c.append(facts([['冲突',i.conflict_zh],['数字',i.numbers]]));
+ c.append(m,el('h3','',i.title_zh),el('p','',i.summary_zh));if(i.conflict_zh||i.numbers)c.append(facts([['冲突',i.conflict_zh],['双方',i.clash&&`${i.clash.who} 对 ${i.clash.whom}`],['对方说',i.clash&&i.clash.claim_zh],['数字',i.numbers]]));
  if(i.missing)m.append(el('span','tag','缺'+Object.keys(i.missing).join('、')));
  if(i.then){const d=el('div','then');d.append(el('div','d',`当年说过（${i.then.date}）`),el('p','',i.then.quote_zh),el('p','en',i.then.quote_en||''),link(i.then.url,'当年出处'));c.append(d)}
  const en=el('p','en',i.text_en);en.lang='en';c.append(en);
@@ -274,7 +276,7 @@ function render(){
  const people={};items.filter(i=>inTab(i,S.tab)&&inTime(i)).forEach(i=>people[i.person]=(people[i.person]||0)+1);
  opts('person','全部人物',[...Object.keys(CATS),...Object.keys(people).filter(n=>!who({person:n},'日本名家')).sort((a,b)=>people[b]-people[a]||a.localeCompare(b))]);
  $('hours').replaceChildren(...HOURS.map(([v,s])=>{const b=btn('',s,()=>{S.hours=v;render()});b.setAttribute('aria-pressed',S.hours===v);return b}));
- const L=pool();$('title').replaceChildren(el('i','',`${S.platform||S.person||TABS.find(t=>t[0]===S.tab)[1]}，`),`${L.length} 条`);
+ const L=first(pool());$('title').replaceChildren(el('i','',`${S.platform||S.person||TABS.find(t=>t[0]===S.tab)[1]}，`),`${L.length} 条`);
  $('list').replaceChildren(...(L.length?L.map(card):[!items.length?empty('还没有抓取内容',`已经接好 ${sources.length} 个来源。抓取之后，最近 24 小时的内容会按时间排在这里。`,btn('btn','看看有哪些来源',()=>go('source'))):empty('这个范围里没有内容','换个平台、人物，或者把时间放宽。',btn('btn','清除筛选',()=>{S.platform=S.person=S.kind='';S.hours=0;render()}))]));
  const f=$('foot');f.replaceChildren();if(L.length)f.append(el('span','','时间是原文发布时间，已换算成你所在的时区。'));if(hidden.size)f.append(el('span','',`已隐藏 ${hidden.size} 条`),btn('','恢复',()=>{hidden.clear();save();render()}));
 }

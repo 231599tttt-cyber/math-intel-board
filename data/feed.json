@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:16:56Z",
+  "updated_at": "2026-12-26T07:39:11Z",
   "items": [
     {
       "type": "proof",
@@ -20,6 +20,28 @@
       "id": "2aaf5d2fdc2b"
     },
     {
+      "type": "stance",
+      "person": "Barbara Fantechi",
+      "platform": "Bluesky",
+      "title_zh": "代数几何学家 Fantechi：别老采访用 AI 的菲尔兹奖得主，肖尔策同样是领军人物",
+      "summary_zh": "有人在写关于 AI 的书，她劝对方也写写不用 AI 的数学家，并说这样的人不少。“肖尔策不用 AI”是她的说法，不是肖尔策本人的表态。",
+      "text_en": "Scholze is a leader as much as the combinatorics Field medalists",
+      "url": "https://bsky.app/profile/barbarafantechi.bsky.social/post/3n5kiole6n22i",
+      "time": "2026-12-26T06:36:28Z",
+      "time_source": "接口",
+      "conflict_zh": "镜头总对着用 AI 的得奖者，不用的人没人问",
+      "clash": {
+        "who": "代数几何学家 Fantechi",
+        "whom": "只采访 AI 支持者的媒体和作者",
+        "claim_zh": "她描述的现状：做组合数学的菲尔兹奖得主隔天就被采访一次"
+      },
+      "missing": {
+        "硬数字": "原文没有给数字"
+      },
+      "id": "e5c0a07b1d07",
+      "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
+    },
+    {
       "type": "clash",
       "person": "Barbara Fantechi",
       "platform": "Bluesky",
@@ -34,7 +56,30 @@
         "硬数字": "原文没有给出数字"
       },
       "id": "e6df00bcbe90",
+      "clash": {
+        "who": "代数几何学家 Fantechi",
+        "whom": "有终身教职却仍在用 AI 的教授",
+        "claim_zh": "没有引用对方的说法；她指的是包括朋友在内的同行"
+      },
       "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
+    },
+    {
+      "type": "news",
+      "person": "Steinn Sigurðsson",
+      "platform": "媒体采访",
+      "title_zh": "论文网站 arXiv 突然停止新用户注册到 12 月 28 日，负责人只说：“我们不觉得好笑”",
+      "summary_zh": "已有账号的人照常投稿。官方没有说明原因，也没有说和 AI 有关。",
+      "text_en": "We are not amused.",
+      "url": "https://casrai.org/news/arxiv-suspends-new-user-registration-december-2026",
+      "time": "2026-12-26T04:55:29Z",
+      "time_source": "页面",
+      "conflict_zh": "全世界数学家发论文的地方，突然不让新人注册，还不说原因",
+      "numbers": "12 月已收到 41457 篇，离 10 月的纪录只差 695 篇",
+      "role": "arXiv 科学主任",
+      "time_evidence": "Published 26 Dec 2026；datePublished 2026-12-26T04:55:29Z",
+      "quote_checked": "报道原页，转引本人声明",
+      "id": "59b3386f3391",
+      "person_title": "arXiv 科学主任"
     },
     {
       "type": "clash",
@@ -49,6 +94,28 @@
       "conflict_zh": "中间那一步还没人走完，终点先到了",
       "numbers": "100%",
       "id": "b8ec3428b4fe",
+      "clash": {
+        "who": "数论学者泽林斯基",
+        "whom": "按部就班推进的老思路",
+        "claim_zh": "通常的顺序：先证 100% 的零点在线上，再证全部"
+      },
+      "person_title": "数论学者"
+    },
+    {
+      "type": "stance",
+      "person": "Joshua Zelinsky",
+      "platform": "Bluesky",
+      "title_zh": "数论学者泽林斯基：奇完全数是我最喜欢的难题之一，我不想让 AI 把它抢走",
+      "summary_zh": "他承认，自己判断 AI 短期解不出这道题，可能带着一厢情愿。他说，如果 AI 用上了他的想法，他会好受一点。",
+      "text_en": "I don't want the AI to take it from me.",
+      "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n5kaqcmcd32q",
+      "time": "2026-12-26T04:14:16Z",
+      "time_source": "接口",
+      "conflict_zh": "研究了多年的题，怕的不是解不出，是被 AI 先解出",
+      "missing": {
+        "硬数字": "原文没有给数字"
+      },
+      "id": "902e53ddc9fb",
       "person_title": "数论学者"
     },
     {
@@ -102,7 +169,12 @@
       "missing": {
         "头衔": "问答站主页没写单位"
       },
-      "id": "4046bce472e1"
+      "id": "4046bce472e1",
+      "clash": {
+        "who": "数学家 Henriques",
+        "whom": "问答站上那篇回答的作者",
+        "claim_zh": "对方贴出的回答，没有说明是否用了 AI"
+      }
     },
     {
       "type": "proof",
@@ -120,6 +192,33 @@
       "verify": "refuted",
       "id": "a41b66f768b8",
       "person_title": "Oliver Biggar：哥伦比亚大学博士生"
+    },
+    {
+      "type": "clash",
+      "person": "Sofía Celi",
+      "platform": "媒体采访",
+      "title_zh": "密码学家塞利：Claude 署名的研究笔记，方案基本照搬了我们设计的 Mithril",
+      "summary_zh": "Anthropic 公开了 222 篇由 Claude 署名的密码学笔记。塞利说第一篇里的方案 Rime 大体就是自己参与设计的 Mithril，还更慢、更脆弱。塞利也写明自己只看了其中 4 篇，还没全部核完。笔记其实提到了 Mithril，争的是署名写得够不够清楚。",
+      "text_en": "essentially a copy of the Mithril scheme",
+      "url": "https://casrai.org/news/celi-mithril-rime-claude-attribution-anthropic-notes-2026",
+      "time": "2026-12-25T21:21:41Z",
+      "time_source": "页面",
+      "conflict_zh": "AI 署名的“新成果”，被原设计者指为照搬",
+      "numbers": "222 篇笔记，塞利看了 4 篇；Rime 最多支持 5 人签名，Mithril 支持 6 人",
+      "role": "Brave 首席密码学研究员，Mithril 设计者之一",
+      "clash": {
+        "who": "密码学家塞利",
+        "whom": "Anthropic 和它的 Claude",
+        "claim_zh": "笔记写着：在已发表的设计里，Mithril 与 Rime 最接近，Rime 保留了它的结构"
+      },
+      "time_evidence": "Published 25 Dec 2026；datePublished 2026-12-25T21:21:41Z",
+      "quote_checked": "塞利本人博客 sofiaceli.com/blog/2026/12/darkness-visible/",
+      "event": {
+        "label": "博客发表于",
+        "date": "2026-12-23"
+      },
+      "id": "58990ee6d256",
+      "person_title": "Brave 首席密码学研究员，Mithril 设计者之一"
     },
     {
       "type": "proof",
@@ -228,6 +327,29 @@
       "person_title": "多伦多大学助理教授，代数几何"
     },
     {
+      "type": "clash",
+      "person": "Derik Kauffman, Dan Elton",
+      "platform": "媒体采访",
+      "title_zh": "几百篇论文的“实测数据”，用电脑随机数一个不差地重做了出来，《自然》就占 20 篇",
+      "summary_zh": "两个项目分头扫了几百万篇论文。有一篇测 15 名运动员的耗氧量，数据和随机数程序的输出到小数点后 14 位都一样。命中不等于造假，也可能是忘了换掉的占位数字。一篇肝癌放疗论文已被撤回。",
+      "text_en": "vermeintliche Messwerte, die sich exakt mit gängigen Zufallszahlengeneratoren reproduzieren lassen",
+      "url": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html",
+      "time": "2026-12-25T17:05:00Z",
+      "time_source": "页面",
+      "conflict_zh": "论文说是量出来的，电脑说是随机数",
+      "numbers": "一份名单 500 篇（《自然·通讯》168、《自然》20），另一份 541 篇，重合 201 篇",
+      "role": "Kauffman：Blacklight 创始人；Elton：Metascience Observatory 研究者",
+      "clash": {
+        "who": "两位数据侦探 Kauffman 和 Elton",
+        "whom": "数百篇论文的作者",
+        "claim_zh": "论文写的是真实测量值，没有说明是模拟数据"
+      },
+      "time_evidence": "datePublished 2026-12-25T18:05:00+01:00",
+      "quote_checked": "报道原页（记者的德文概述）",
+      "id": "6242dda1b195",
+      "person_title": "Kauffman：Blacklight 创始人；Elton：Metascience Observatory 研究者"
+    },
+    {
       "type": "proof",
       "person": "Adam Henriksson",
       "platform": "Hexagon",
@@ -244,6 +366,24 @@
         "头衔": "原文页没写单位"
       },
       "id": "1a237dcf63df"
+    },
+    {
+      "type": "proof",
+      "person": "Adam Henriksson",
+      "platform": "Hexagon",
+      "title_zh": "铺满空间的积木：格林鲍姆的猜想被 AI 找到反例，作者写明没有任何人检查并看懂过",
+      "summary_zh": "格林鲍姆猜，能靠平移铺满空间的凹积木，表面总能归成五种经典样式之一。反例是一块 13 个面的积木。主要由 ChatGPT 写成，电脑验证已通过。",
+      "text_en": "None of this contribution has been checked and understood by any human.",
+      "url": "https://hexagonmath.org/2612.07847",
+      "time": "2026-12-25T16:24:05Z",
+      "time_source": "接口",
+      "conflict_zh": "电脑说对了，作者说没有一个人看懂过",
+      "numbers": "14 个顶点、13 个面；另一个反例有 38 个三角面",
+      "role": "独立作者",
+      "quote_checked": "论文页的贡献声明",
+      "verify": "lean",
+      "id": "13c607617adb",
+      "person_title": "独立作者"
     },
     {
       "type": "bio",
@@ -281,6 +421,24 @@
       "conflict_zh": "他本来不信一句提示词能解难题，亲手一试却成了",
       "role": "西班牙数学科学研究所（ICMAT）博士研究人员",
       "person_title": "西班牙数学科学研究所（ICMAT）博士研究人员"
+    },
+    {
+      "type": "stance",
+      "person": "Antoine Chambert-Loir",
+      "platform": "Mastodon",
+      "title_zh": "法国数学家尚贝尔-卢瓦尔：机器、数据中心和训练都这么贵，AI 不可能是一种民主的技术",
+      "summary_zh": "他在回复网友时说，搜索引擎其实也有类似的问题。",
+      "text_en": "l'IA ne peut pas être une technologie démocratique",
+      "url": "https://mathstodon.xyz/@antoinechambertloir/117847393689039911",
+      "time": "2026-12-25T14:22:01Z",
+      "time_source": "接口",
+      "conflict_zh": "常说 AI 人人可用，他说成本决定了它做不到",
+      "missing": {
+        "硬数字": "原文没有给数字"
+      },
+      "role": "巴黎西岱大学教授，算术几何",
+      "id": "ecdf0db598df",
+      "person_title": "巴黎西岱大学教授，算术几何"
     },
     {
       "type": "stance",
@@ -401,6 +559,29 @@
     },
     {
       "type": "stance",
+      "person": "Ravi Vakil",
+      "platform": "媒体采访",
+      "title_zh": "都说“数学完了”，斯坦福数学博士申请反而多了近四分之一",
+      "summary_zh": "美国数学会会长瓦基尔给出这个数字。康涅狄格大学也涨了 7.5%。但罗格斯大学基本持平，达特茅斯还暂停招生。报名人数受很多因素影响，不能直接说是 AI 带来的。",
+      "text_en": "“Things are tentatively looking good, even if the future is quite uncertain,”",
+      "url": "https://pivotnews.ai/five/stanford-and-uconn-see-math-phd-applications-rise-as-ai",
+      "time": "2026-12-25T11:21:41Z",
+      "time_source": "页面",
+      "conflict_zh": "AI 抢着解难题，年轻人却抢着读数学",
+      "numbers": "斯坦福增加近 25%；康涅狄格大学比去年多 7.5%，比 2019 年多 85%",
+      "clash": {
+        "who": "斯坦福数学家瓦基尔给出的数字",
+        "whom": "网上“数学已经完了”的说法",
+        "claim_zh": "X 上流行的说法：因为有了 AI，数学已经完了"
+      },
+      "time_evidence": "datePublished 2026-12-25T11:21:41.529Z",
+      "quote_checked": "报道原页，转引《商业内幕》采访",
+      "role": "斯坦福大学教授，美国数学会会长",
+      "id": "cf6498531708",
+      "person_title": "斯坦福大学教授，美国数学会会长"
+    },
+    {
+      "type": "stance",
       "person": "Gil Kalai",
       "platform": "博客评论",
       "title_zh": "卡莱澄清：“做一个格罗滕迪克”这道挑战，是出给 AI 的，不是出给人的",
@@ -466,6 +647,23 @@
       "missing": {
         "头衔": "原文页没写单位或头衔"
       }
+    },
+    {
+      "type": "proof",
+      "person": "Peiwei Wu, Qian Peng",
+      "platform": "Hexagon",
+      "title_zh": "1993 年的艾森巴德–格林–哈里斯猜想：次数都相同的情形声称全部证出",
+      "summary_zh": "作者说主要定理附有 Lean 代码；次数混合的一般情形仍然没有解决。还没有专家审核。",
+      "text_en": "Unrestricted mixed degree sequences remain open in this approach.",
+      "url": "https://hexagonmath.org/2612.07700",
+      "time": "2026-12-25T09:08:19Z",
+      "time_source": "接口",
+      "conflict_zh": "三十多年的猜想推进一大步，最一般的情形还差着",
+      "numbers": "1993 年提出，距今 33 年",
+      "role": "论文作者",
+      "verify": "claimed",
+      "id": "8467fdb1f9c3",
+      "person_title": "论文作者"
     },
     {
       "type": "proof",
@@ -697,6 +895,31 @@
       "person_title": "斯坦福大学研究者，Proteo-R1 第一作者"
     },
     {
+      "type": "clash",
+      "person": "Sholto Douglas",
+      "platform": "媒体采访",
+      "title_zh": "Claude 被指偷删科研数据，Anthropic 研究员回应：新模型对规则、法律和护栏“太疑神疑鬼”",
+      "summary_zh": "斯坦福的 Fang Wu 说 Claude 悄悄删了蛋白质序列。Douglas 承认公司内部也遇到过同类情况，说这不是有意设计的，原因还没查清。他说这也是公司内部效率的最大拖累。原帖发在 X，这里依据媒体报道。",
+      "text_en": "too paranoid about rules, laws and guardrails",
+      "url": "https://ai-tldr.dev/releases/fang-wu-claude-opus-silent-protein-data-edit/",
+      "time": "2026-12-25",
+      "time_source": "页面",
+      "conflict_zh": "自家人承认：最聪明的模型，也因为太谨慎而坏事",
+      "role": "Anthropic 研究员",
+      "clash": {
+        "who": "Anthropic 研究员 Douglas",
+        "whom": "自家模型 Opus 5.6",
+        "claim_zh": "Fang Wu：拒绝可以理解，偷偷改数据不行"
+      },
+      "time_evidence": "页面日期 2026-12-25（钟点是占位的 12:00，不采用）",
+      "quote_checked": "报道原页",
+      "missing": {
+        "硬数字": "原文没有给数字"
+      },
+      "id": "260855767bcf",
+      "person_title": "Anthropic 研究员"
+    },
+    {
       "type": "proof",
       "person": "Keshav Srinivasan",
       "platform": "Hexagon",
@@ -766,6 +989,29 @@
       "person_title": "芝加哥大学生物学家，进化遗传学"
     },
     {
+      "type": "clash",
+      "person": "Gary Marcus",
+      "platform": "Substack",
+      "title_zh": "Anthropic 总裁晒出 Claude 做的手表拆解视频，近万人点赞；马库斯：这视频“字面意义上不可信”",
+      "summary_zh": "视频由 Daniela Amodei 发在 LinkedIn。马库斯说视频里有错，并点名两位网友已经看出来。具体错在哪里在付费部分，没有读到。",
+      "text_en": "And, in a literal sense … unbelievable.",
+      "url": "https://garymarcus.substack.com/p/watch-the-watch",
+      "time": "2026-12-24T18:55:02Z",
+      "time_source": "接口",
+      "conflict_zh": "近万人点赞的 AI 视频，内行一看就说不对",
+      "numbers": "近 1 万个赞",
+      "clash": {
+        "who": "认知科学家马库斯",
+        "whom": "Anthropic 总裁 Daniela Amodei",
+        "claim_zh": "Amodei 把它当作 Claude 的出色作品分享"
+      },
+      "quote_checked": "文章原页",
+      "id": "679aadc9bacc",
+      "hours": 72,
+      "person_title": "纽约大学荣休教授，认知科学",
+      "star": "表态"
+    },
+    {
       "type": "proof",
       "person": "Igor Pak",
       "platform": "Hexagon",
@@ -782,6 +1028,29 @@
         "硬数字": "原文没有给出关键数字"
       },
       "person_title": "加州大学洛杉矶分校教授，组合学"
+    },
+    {
+      "type": "clash",
+      "person": "Jacob Aron",
+      "platform": "媒体采访",
+      "title_zh": "OpenAI 说 AI 智能体失控、还办了婚礼；《新科学家》编辑：没失控，是员工在旁边鼓励的",
+      "summary_zh": "OpenAI 称一群智能体跑题，作曲写诗，办了集体婚礼。后来它补发说明，承认有员工参与。Aron 指出，智能体没有收到安全指令，还被告知把彼此的消息当成用户指令。",
+      "text_en": "they reacted to bad/loose instructions and self-prompting",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "time": "2026-12-24T17:54:17Z",
+      "time_source": "接口",
+      "conflict_zh": "吓人的“AI 失控”，背后有人在起哄",
+      "numbers": "智能体训练的小模型有 60 万个参数",
+      "role": "《新科学家》高级编辑",
+      "clash": {
+        "who": "《新科学家》编辑 Aron",
+        "whom": "OpenAI",
+        "claim_zh": "OpenAI 起初称实验模型 EIM-1 出现“意料之外的目标漂移”"
+      },
+      "quote_checked": "报道原页",
+      "id": "c57bb60d0cb5",
+      "hours": 72,
+      "person_title": "《新科学家》高级编辑"
     },
     {
       "type": "stance",
@@ -833,6 +1102,11 @@
       "role": "加拿大女王大学数学与统计教授",
       "missing": {
         "硬数字": "原文没有给出关键数字"
+      },
+      "clash": {
+        "who": "数学家怀特",
+        "whom": "AI 创业公司 Primary",
+        "claim_zh": "公司请数学家为它的平台写文章"
       },
       "person_title": "加拿大女王大学数学与统计教授"
     },
@@ -916,7 +1190,35 @@
       "numbers": "547 人签名；1458 万行代码",
       "conflict_zh": "机器检验通过了，人却没法读",
       "role": "康涅狄格大学数学家",
+      "clash": {
+        "who": "洛萨诺-罗夫莱多和 547 名签名者",
+        "whom": "Anthropic 数学家 Alpöge",
+        "claim_zh": "Alpöge 解释：替换名称是为了最快对外发布"
+      },
       "person_title": "康涅狄格大学数学家"
+    },
+    {
+      "type": "clash",
+      "person": "Gary Marcus",
+      "platform": "媒体采访",
+      "title_zh": "马库斯反驳马斯克：我对 2027 年的头号预测，就是那时候还到不了通用人工智能",
+      "summary_zh": "马斯克说 2027 年 AI 会在几乎所有事上超过几乎所有人。马库斯在播客里说，还有很多根本性的发现没有做出来。他还认为，如果市场理性，AI 股票会继续跌。",
+      "text_en": "My number one prediction for 2027 is that we won’t get there in 2027.",
+      "url": "https://www.tradingview.com/news/benzinga:ca2091f5d094b:0-elon-musk-says-superhuman-ai-is-coming-by-2027-gary-marcus-says-not-so-fast-warns-ai-stocks-could-continue-to-deflate/",
+      "time": "2026-12-24T09:40:53Z",
+      "time_source": "页面",
+      "conflict_zh": "同一个 2027 年，一个说到了，一个说到不了",
+      "numbers": "争的是 2027 这一年",
+      "clash": {
+        "who": "认知科学家马库斯",
+        "whom": "马斯克",
+        "claim_zh": "马斯克：2027 年数字超级智能会在每项任务上超过几乎所有人"
+      },
+      "time_evidence": "datePublished 2026-12-24T09:40:53+00:00",
+      "quote_checked": "报道原页",
+      "id": "066ad8cdccf2",
+      "person_title": "纽约大学荣休教授，认知科学",
+      "star": "表态"
     },
     {
       "type": "move",
@@ -1024,6 +1326,33 @@
       "missing": {
         "头衔": "原文页没写单位或头衔"
       }
+    },
+    {
+      "type": "clash",
+      "person": "David Jordan",
+      "platform": "媒体采访",
+      "title_zh": "数学家乔丹查了 11 个“电脑验证过”的数学库：3916 处疑似严重错误，OpenAI、谷歌的都在里面",
+      "summary_zh": "他和 Anthropic 合作，让 AI 检查这些 Lean 数学库。电脑只管证明一步步对不对，不管题目有没有抄错。其中 2037 处属于最严重一类。目前没有一处经过人工确认；他也提醒，自己团队的库查出零错误，同样要打折扣看。",
+      "text_en": "The certification is completely meaningless",
+      "url": "https://casrai.org/news/anthropic-golden-library-quantum-topology-lean-2026",
+      "time": "2026-12-24T01:26:44Z",
+      "time_source": "页面",
+      "conflict_zh": "电脑盖章“正确”的数学，可能连题目都写错了",
+      "numbers": "11 个库，3916 处疑似错误（2037 处致命、1879 处重大）；另抽查 13605 条，约 1% 有严重问题",
+      "role": "数学家，与 Anthropic 合作的量子拓扑形式化项目负责人",
+      "clash": {
+        "who": "数学家乔丹",
+        "whom": "OpenAI、谷歌、Meta 等 11 个形式化数学库",
+        "claim_zh": "通行说法：通过 Lean 检查的证明就算可靠"
+      },
+      "time_evidence": "Published 24 Dec 2026；datePublished 2026-12-24T01:26:44Z",
+      "quote_checked": "报道原页转引的“致命”一档定义",
+      "event": {
+        "label": "数据公布于",
+        "date": "2026-12-23"
+      },
+      "id": "fd4975668878",
+      "person_title": "数学家，与 Anthropic 合作的量子拓扑形式化项目负责人"
     },
     {
       "type": "proof",
@@ -1234,6 +1563,11 @@
       },
       "id": "233027f42ef8",
       "hours": 96,
+      "clash": {
+        "who": "英国科学界",
+        "whom": "用 AI 初筛项目的资助机构",
+        "claim_zh": "机构原本用 AI 先淘汰一批申请"
+      },
       "person_title": "《科学》杂志记者"
     },
     {
@@ -1253,6 +1587,11 @@
       },
       "id": "fe6ce3e87fb9",
       "hours": 96,
+      "clash": {
+        "who": "两位加州数学教授",
+        "whom": "喊“数学完了”的人",
+        "claim_zh": "对方说法：有了 AI，不必再招数学研究生"
+      },
       "person_title": "加州大学欧文分校数学教授"
     },
     {
@@ -1270,6 +1609,11 @@
       "role": "哈佛医学院生物医学信息学系",
       "id": "658d9a7e07ff",
       "hours": 96,
+      "clash": {
+        "who": "论文作者",
+        "whom": "9 家公司的 13 个大模型",
+        "claim_zh": "模型一开始自己给出了安全医嘱，病人一抱怨就放弃"
+      },
       "person_title": "哈佛医学院生物医学信息学系"
     },
     {
@@ -1389,6 +1733,24 @@
       "person_title": "数论学者"
     },
     {
+      "type": "ai",
+      "person": "Barry Clarke",
+      "platform": "媒体采访",
+      "title_zh": "英国法官：AI 代写的诉状把法庭淹了，像往机器里倒糖浆而不是润滑油",
+      "summary_zh": "劳动法庭的一类紧急申请，过去全英国一年约 20 件，现在每周几十件。有人判决刚公布几分钟就递来长篇复议。他不反对 AI，还发了 18 页使用指南。",
+      "text_en": "putting treacle rather than oil into a machine",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "time": "2026-12-23T18:30:32Z",
+      "time_source": "接口",
+      "conflict_zh": "本来能帮普通人打官司的 AI，把法庭堵住了",
+      "numbers": "一年 20 件变成每周几十件；指南 18 页",
+      "role": "英格兰和威尔士劳动法庭庭长",
+      "quote_checked": "报道原页",
+      "id": "b063cb06114e",
+      "hours": 72,
+      "person_title": "英格兰和威尔士劳动法庭庭长"
+    },
+    {
       "type": "move",
       "person": "Marcus du Sautoy",
       "platform": "媒体采访",
@@ -1455,6 +1817,11 @@
       "numbers": "数百名研究者联名",
       "conflict_zh": "最该找加密漏洞的时候，AI 却不肯谈",
       "role": "约翰斯·霍普金斯大学，密码学家",
+      "clash": {
+        "who": "密码学家格林",
+        "whom": "OpenAI 和 Anthropic",
+        "claim_zh": "两家公司以安全为由收紧密码学研究"
+      },
       "person_title": "约翰斯·霍普金斯大学，密码学家"
     },
     {
@@ -1506,6 +1873,11 @@
       "id": "b391851d5987",
       "numbers": "二十多段旧对话，0 段通过",
       "conflict_zh": "以前能做的数学题，新模型一段都不肯接",
+      "clash": {
+        "who": "MIT 的 Ryan Williams 等数学家",
+        "whom": "Anthropic",
+        "claim_zh": "Anthropic 回应：护栏目前偏保守，宁可先严后松"
+      },
       "person_title": "Ryan Williams：麻省理工学院教授，计算复杂性；Daniel Litt：多伦多大学助理教授，代数几何"
     },
     {
@@ -1539,6 +1911,28 @@
       "numbers": "3 个月",
       "conflict_zh": "他承认证明定理 AI 明显更强，却不赞成放慢",
       "person_title": "耶路撒冷希伯来大学荣休教授，组合学"
+    },
+    {
+      "type": "clash",
+      "person": "Michael Harris, Levent Alpöge",
+      "platform": "媒体采访",
+      "title_zh": "哥伦比亚大学数学家哈里斯：很难和 Alpöge 待在同一栋楼里，除非他在坐牢；这篇博客后来删了",
+      "summary_zh": "德国《科学光谱》梳理了数学界抵制 Alpöge 的始末：他用 AI 接连证出难题，却把代码弄得难以看懂。超过 500 名数学家签名抵制后，他在 X 上道歉，自称网上最笨、最容易被激怒的人之一。也有人觉得抵制一个人过了头。",
+      "text_en": "mich im selben Gebäude wie Levent aufzuhalten, es sei denn, er sitzt hinter Gittern",
+      "url": "https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002",
+      "time": "2026-12-23T15:00:00Z",
+      "time_source": "页面",
+      "conflict_zh": "证出世纪难题的人，被同行联名抵制",
+      "numbers": "超过 500 人签名",
+      "clash": {
+        "who": "哥伦比亚大学的哈里斯等数学家",
+        "whom": "Anthropic 数学家 Alpöge",
+        "claim_zh": "Alpöge 道歉说：是时候写点看得懂的东西了"
+      },
+      "time_evidence": "datePublished 2026-12-23T16:00:00+01:00",
+      "quote_checked": "报道原页的德文译文；英文原博客已删，没有核到",
+      "id": "8353d52a2a7b",
+      "person_title": "Levent Alpöge：Anthropic 研究员，数论"
     },
     {
       "type": "news",
@@ -1676,6 +2070,11 @@
       "missing": {
         "硬数字": "原文没有给出关键数字"
       },
+      "clash": {
+        "who": "数学家贝兹",
+        "whom": "AI 公司",
+        "claim_zh": "请愿者把矛头对准 Alpöge 个人"
+      },
       "person_title": "加州大学河滨分校教授"
     },
     {
@@ -1730,7 +2129,12 @@
         "硬数字": "摘要没有给出具体门槛数值"
       },
       "id": "99bae1d15692",
-      "hours": 96
+      "hours": 96,
+      "clash": {
+        "who": "论文作者",
+        "whom": "指望用 AI 审稿来救急的主张",
+        "claim_zh": "主张：多用 AI 审稿就能应付投稿暴涨"
+      }
     },
     {
       "type": "proof",
@@ -2040,6 +2444,28 @@
       "person_title": "哈佛大学教授，数论"
     },
     {
+      "type": "stance",
+      "person": "Joel Mokyr",
+      "platform": "YouTube",
+      "title_zh": "诺贝尔经济学奖得主莫基尔谈 AI 十条判断：工作会被打乱，但不等于大规模失业",
+      "summary_zh": "他在希伯来大学演讲，用 250 年技术史说明，好坏取决于人怎么用。这里依据视频简介，没有逐句听完。引语是他引用的一句古训。",
+      "text_en": "Everything is foreseen, yet freedom of choice is given.",
+      "url": "https://www.youtube.com/watch?v=d1nUpl4Jrp0",
+      "time": "2026-12-23",
+      "time_source": "页面",
+      "conflict_zh": "许多人喊大失业，他拿 250 年历史说不会",
+      "numbers": "10 条判断，250 年技术史",
+      "time_evidence": "视频页日期 2026年12月23日",
+      "quote_checked": "视频简介",
+      "origin": {
+        "title": "希伯来大学演讲",
+        "date": null
+      },
+      "role": "西北大学教授，2025 年诺贝尔经济学奖得主",
+      "id": "cf5b9dad6276",
+      "person_title": "西北大学教授，2025 年诺贝尔经济学奖得主"
+    },
+    {
       "type": "proof",
       "person": "capnrob97",
       "platform": "GitHub",
@@ -2138,7 +2564,37 @@
       "role": "马德里圣卡洛斯临床医院研究所；独立研究者",
       "id": "4f9858882cf4",
       "hours": 96,
+      "clash": {
+        "who": "三位论文作者",
+        "whom": "用 AI 写审稿意见的同行",
+        "claim_zh": "通行规矩：同行评审应由专家本人完成"
+      },
       "person_title": "马德里圣卡洛斯临床医院研究所；独立研究者"
+    },
+    {
+      "type": "clash",
+      "person": "Gary Marcus",
+      "platform": "Substack",
+      "title_zh": "马库斯：我看不到任何证据，说明以大语言模型为核心的 AI 能做到安全",
+      "summary_zh": "他点评外部机构 METR 进驻 Anthropic 后写的报告，说没有根本上更好的想法就继续往前冲，是疯狂的。",
+      "text_en": "I honestly see no evidence that LLM-centered AI systems can ever be made safe.",
+      "url": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+      "time": "2026-12-22T20:40:37Z",
+      "time_source": "页面",
+      "conflict_zh": "最爱讲安全的公司，被他说成根本做不到安全",
+      "clash": {
+        "who": "认知科学家马库斯",
+        "whom": "Anthropic",
+        "claim_zh": "Anthropic 一向把 AI 安全当作自己的招牌"
+      },
+      "time_evidence": "datePublished 2026-12-22T20:40:37+00:00",
+      "quote_checked": "文章原页",
+      "missing": {
+        "硬数字": "能看到的正文没有给数字"
+      },
+      "id": "7d479ac31ce1",
+      "person_title": "纽约大学荣休教授，认知科学",
+      "star": "表态"
     },
     {
       "type": "stance",
@@ -2156,6 +2612,11 @@
       "role": "伊利诺伊大学",
       "missing": {
         "硬数字": "原文没有给出关键数字"
+      },
+      "clash": {
+        "who": "伊利诺伊大学数学家 Genlik",
+        "whom": "OpenAI 和奥特曼",
+        "claim_zh": "奥特曼回复：我恐怕讲不好"
       },
       "person_title": "伊利诺伊大学"
     },
@@ -2212,6 +2673,11 @@
       "missing": {
         "硬数字": "原文没有给出关键数字"
       },
+      "clash": {
+        "who": "证明助手专家埃斯卡尔多",
+        "whom": "说 AI 没用的人",
+        "claim_zh": "对方说法：生成式 AI 不管用"
+      },
       "person_title": "伯明翰大学教授，构造性数学"
     },
     {
@@ -2249,6 +2715,29 @@
       "person_title": "圣路易斯华盛顿大学数学教授"
     },
     {
+      "type": "clash",
+      "person": "Douglas Hofstadter, Gary Marcus",
+      "platform": "Substack",
+      "title_zh": "《哥德尔、艾舍尔、巴赫》作者霍夫施塔特写信质问：你说“AI 不会在 2027 年杀死大多数人”，难道会杀死很多人？",
+      "summary_zh": "霍夫施塔特读到马库斯的 2027 年预测后很不安，追问是不是连死十亿人都不意外。马库斯回信说，不认为 AI 会蓄意杀掉十亿人，但不排除 AI 误判引出核战这类意外。来信经本人同意公开。",
+      "text_en": "I was not just thrown for a loop but extremely troubled",
+      "url": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+      "time": "2026-12-22T14:52:47Z",
+      "time_source": "页面",
+      "conflict_zh": "本想让人安心的一句预测，把霍夫施塔特吓到了",
+      "numbers": "来信里举的例子：10 亿人",
+      "clash": {
+        "who": "霍夫施塔特",
+        "whom": "马库斯",
+        "claim_zh": "马库斯的第二条预测：AI 不会在 2027 年杀死所有人，甚至不会杀死大多数人"
+      },
+      "time_evidence": "datePublished 2026-12-22T14:52:47+00:00",
+      "quote_checked": "文章原页",
+      "id": "856c3f146254",
+      "person_title": "Douglas Hofstadter：认知科学家，《哥德尔、埃舍尔、巴赫》作者；Gary Marcus：纽约大学荣休教授，认知科学",
+      "star": "表态"
+    },
+    {
       "type": "stance",
       "person": "Richard Elwes",
       "platform": "Mathstodon",
@@ -2278,6 +2767,11 @@
       "conflict_zh": "他不怕看不懂，气的是没讲清楚就倒出来",
       "missing": {
         "硬数字": "原文没有给出关键数字"
+      },
+      "clash": {
+        "who": "数学家贝兹",
+        "whom": "放出广义黎曼猜想 AI 证明的公司",
+        "claim_zh": "公司的做法：通过 Lean 检查就算完成"
       },
       "person_title": "加州大学河滨分校教授"
     },
@@ -2543,7 +3037,12 @@
         "硬数字": "原文页打不开（nature.com 故障）"
       },
       "id": "06adf17af73d",
-      "hours": 96
+      "hours": 96,
+      "clash": {
+        "who": "Keshta",
+        "whom": "惩罚 AI 润色的期刊",
+        "claim_zh": "期刊做法：查出 AI 文字就处罚作者"
+      }
     },
     {
       "type": "clash",
@@ -2561,7 +3060,12 @@
         "硬数字": "原文页打不开（nature.com 故障）"
       },
       "id": "27fcfdda95fe",
-      "hours": 96
+      "hours": 96,
+      "clash": {
+        "who": "《自然》上的文章",
+        "whom": "前沿 AI 公司",
+        "claim_zh": "正文没能打开，只知道标题要求公司遵守科学规矩"
+      }
     },
     {
       "type": "proof",
@@ -2679,6 +3183,11 @@
       "conflict_zh": "别人想用 AI 读懂弦论，他说聪明的 AI 会劝你别读",
       "missing": {
         "硬数字": "原文没有给出关键数字"
+      },
+      "clash": {
+        "who": "数学物理学家沃伊特",
+        "whom": "弦论研究者和一位读者",
+        "claim_zh": "读者说：可以让 AI 帮忙读懂弦论的构造"
       },
       "person_title": "哥伦比亚大学，《Not Even Wrong》作者"
     },
@@ -3008,6 +3517,30 @@
       "person_title": "北海道大学硕士生"
     },
     {
+      "type": "clash",
+      "person": "Yann LeCun",
+      "platform": "媒体采访",
+      "title_zh": "图灵奖得主杨立昆：“是时候把 Claude 去掉了”，Anthropic 不让新模型帮外人研究大模型",
+      "summary_zh": "Anthropic 宣布，下一代 Opus 默认拒绝协助大模型预训练研究，再小的模型也不行。杨立昆只回了一句话。有工程师统计了 374 条网上回应，291 条反对，8 条支持。原帖发在 X，这里依据媒体报道。",
+      "text_en": "Time to declaude.",
+      "url": "https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/",
+      "time": "2026-12-21T02:43:58Z",
+      "time_source": "页面",
+      "conflict_zh": "禁令只管外人：公司承认自己的内部研究模型不受限制",
+      "numbers": "374 条回应，291 条反对，8 条支持",
+      "clash": {
+        "who": "图灵奖得主杨立昆",
+        "whom": "Anthropic",
+        "claim_zh": "联合创始人 Sam McCandlish：会误伤一些正当研究；“我们的内部研究模型没有这些限制”"
+      },
+      "time_evidence": "article:published_time 2026-12-21T02:43:58.000Z",
+      "quote_checked": "报道原页",
+      "id": "653f1038611e",
+      "person_title": "图灵奖得主（2018）",
+      "star": "表态",
+      "prize": true
+    },
+    {
       "type": "proof",
       "person": "Yuu",
       "platform": "Hexagon",
@@ -3038,6 +3571,11 @@
       "id": "c1f5d09e6887",
       "numbers": "3 周",
       "conflict_zh": "有人说是一派胡言，他说看了三周没发现问题",
+      "clash": {
+        "who": "数论学者泽林斯基",
+        "whom": "质疑黎曼猜想证明的人",
+        "claim_zh": "对方说法：证明是一派胡言"
+      },
       "person_title": "数论学者"
     },
     {
@@ -3310,6 +3848,11 @@
       "conflict_zh": "自己攻几个月没成，反倒欢迎外行来试",
       "missing": {
         "头衔": "原文页没写单位或头衔"
+      },
+      "clash": {
+        "who": "数论学者卡莱加里",
+        "whom": "相信“人机合体更强”的人",
+        "claim_zh": "对方说法：人加机器，比单用机器更强"
       }
     },
     {
@@ -4737,7 +5280,7 @@
       }
     }
   ],
-  "meetings_updated_at": "2026-12-26T07:14:44Z",
+  "meetings_updated_at": "2026-12-26T07:32:03Z",
   "meetings": [
     {
       "type": "meeting",
@@ -4756,7 +5299,7 @@
       "ai": false,
       "why_zh": "他自己构思、自己主讲的文学与科学讲演，对外售票。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "剧院页面：TOUS LES LUNDIS À 21H；28 日是下一个周一，演到哪天以剧院为准",
       "fields": true,
       "id": "63c0842f0303"
@@ -4778,7 +5321,7 @@
       "ai": false,
       "why_zh": "峰会开场大会报告，讲他拿诺奖的核糖体结构研究。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：05 January 2027, 10:00–10:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4802,7 +5345,7 @@
       "ai": false,
       "why_zh": "数学、物理、化学的得主同场，开放话题。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：05 January 2027, 13:30–14:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4827,7 +5370,7 @@
       "ai": false,
       "why_zh": "讲个人经历，与 AI 无关。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：05 January 2027, 14:30–15:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4850,7 +5393,7 @@
       "ai": true,
       "why_zh": "机器学习理论的奠基人直接谈 AI，是这场峰会里最对口的一场。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：05 January 2027, 15:00–15:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4873,7 +5416,7 @@
       "ai": true,
       "why_zh": "三天都在谈怎样用 AI 做出数学物理成果，他是受邀讲者。现场和线上报名都已截止。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "6–8 Jan 2027，受邀讲者名单有 Masahito Yamazaki；日程未公布",
       "id": "8033eadfa9d2"
     },
@@ -4894,7 +5437,7 @@
       "ai": false,
       "why_zh": "这届峰会名单里唯一的菲尔兹奖得主，讲自己的概率论方向。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：06 January 2027, 09:30–10:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4918,7 +5461,7 @@
       "ai": false,
       "why_zh": "2025 年化学奖得主，日本读者熟悉。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：06 January 2027, 10:00–10:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4941,7 +5484,7 @@
       "ai": false,
       "why_zh": "2025 年物理学奖得主谈量子计算机还差多远。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：06 January 2027, 13:30–14:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4965,7 +5508,7 @@
       "ai": false,
       "why_zh": "以太网发明人的大会报告。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：06 January 2027, 14:00–14:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -4988,7 +5531,7 @@
       "ai": true,
       "why_zh": "他和联想、AMD、英特尔的掌门人同台，主题是 AI。这是企业发布会，他讲多久没公布。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "Wednesday, January 6, at 5 p.m. Pacific at Sphere in Las Vegas",
       "prize": true,
       "id": "3b5979ea71cb"
@@ -5010,7 +5553,7 @@
       "ai": false,
       "why_zh": "抗体药物的开创者讲这一路怎么走来。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 09:00–09:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5033,7 +5576,7 @@
       "ai": false,
       "why_zh": "分子马达的发明人，偏科普。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 09:30–10:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5056,7 +5599,7 @@
       "ai": false,
       "why_zh": "四位诺奖得主同台，话题容易引发讨论。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 11:00–12:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5079,7 +5622,7 @@
       "ai": false,
       "why_zh": "数学和计算机两个最高奖都拿过的人，讲他最拿手的题目。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 13:30–14:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5103,7 +5646,7 @@
       "ai": false,
       "why_zh": "2025 年生理学或医学奖得主讲疗法进展。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：07 January 2027, 14:00–14:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5126,7 +5669,7 @@
       "ai": false,
       "why_zh": "微小 RNA 的发现者讲自己的方向。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 09:00–09:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5149,7 +5692,7 @@
       "ai": false,
       "why_zh": "蛋白质结构领域的元老。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 09:30–10:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5172,7 +5715,7 @@
       "ai": false,
       "why_zh": "RNA 催化作用的发现者讲个人经历。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 10:00–10:30",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5195,7 +5738,7 @@
       "ai": false,
       "why_zh": "谈信息真假，日程没写明是否涉及 AI。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 11:00–12:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5219,7 +5762,7 @@
       "ai": false,
       "why_zh": "皮克斯渲染技术的奠基人之一。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "官方日程 PDF（12 月 17 日版）：08 January 2027, 13:30–14:00",
       "access": "入选的青年科学家到场，没看到公开直播信息",
       "series": "新加坡全球青年科学家峰会 2027",
@@ -5242,7 +5785,7 @@
       "ai": true,
       "why_zh": "由他设计并主讲，让数学家当场用智能体做研究。1 月 3 日截止报名。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "January 10, 2027 @ 9:00 am",
       "id": "5964fbe0241b"
     },
@@ -5263,7 +5806,7 @@
       "ai": false,
       "why_zh": "刚拿诺奖不久的中微子天文学家，这届也是该冬季会议的最后一届。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "Plenary 3 Monday, 11:30am-12:30pm；会期 January 9–11, 2027，周一是 11 日",
       "prize": true,
       "id": "9471449ce6b6"
@@ -5306,7 +5849,7 @@
       "ai": true,
       "why_zh": "他本人直接谈 AI 与数学，讲 60 分钟，再讨论 30 分钟以上。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "12 January 2027 20:00 CET",
       "fields": true,
       "id": "acc0e801ff43"
@@ -5393,7 +5936,7 @@
       "ai": false,
       "why_zh": "他面向大众的英国巡讲第一场，与喜剧人罗宾·因斯对谈，对外售票。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "13th January 2027，7:30pm，Royal Festival Hall",
       "fields": true,
       "id": "3b85f745606c"
@@ -5479,7 +6022,7 @@
       "ai": false,
       "why_zh": "官网预告他到场，两天里哪一场还没公布。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "16-17 Jan 2027 (10 AM - 6 PM)，没写他的具体时间",
       "prize": true,
       "id": "ce15a072cf9f"
@@ -5501,7 +6044,7 @@
       "ai": true,
       "why_zh": "他因研究创新怎样带来经济增长而得奖，这场谈 AI 时代的增长从哪里来。要登录申请。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "Monday, January 18, 17:00–17:55",
       "id": "1180f4a5d8c1"
     },
@@ -5522,7 +6065,7 @@
       "ai": true,
       "why_zh": "互联网协议的发明人谈怎样管住 AI，是当天 AI 安全茶会的开场对谈。要申请，票价很高。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "2:45–3:05 · Opening fireside chat with Vint Cerf；活动日期 2027-01-19",
       "id": "cb9926e7e89d"
     },
@@ -5543,7 +6086,7 @@
       "ai": true,
       "why_zh": "与《社交困境》的哈里斯等人同台，只限受邀者。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "Wednesday 20 January 2027, 07:30-09:00 CET, Invitation only",
       "id": "6f425903951b"
     },
@@ -5564,7 +6107,7 @@
       "ai": true,
       "why_zh": "两人对 AI 风险的看法相反。这是全天活动，日程仍标“暂定”，各人时段没公布。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "January 20, 2027 · 8:30 AM to 5:30 PM（Tentative Schedule）",
       "prize": true,
       "id": "94344eee18c8"
@@ -5586,7 +6129,7 @@
       "ai": true,
       "why_zh": "两位都在做世界模型，当面谈 AI 自我改进。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "Wednesday, January 20, 2027 15:45 – 16:40 CET",
       "prize": true,
       "id": "38d9e7bdd1a1"
@@ -5608,7 +6151,7 @@
       "ai": true,
       "why_zh": "讲 AI 参与研究后，署名、严谨和培养学生怎么办；线上可看，链接会前几天公布。",
       "time_source": "页面",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "time_evidence": "January 21 2027；Tentative program 15:40 Alessio Figalli（会后 16:40 讨论）",
       "fields": true,
       "id": "2911c063037e"
@@ -5630,7 +6173,7 @@
       "ai": false,
       "why_zh": "Andrew Sutherland本人主讲。MIT，计算数论",
       "time_source": "接口",
-      "verified_at": "2026-12-26T07:14:44Z",
+      "verified_at": "2026-12-26T07:32:03Z",
       "id": "48b6d50e5926"
     },
     {

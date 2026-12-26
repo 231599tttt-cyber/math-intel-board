@@ -15,13 +15,16 @@ MATH = re.compile(r"mathemati|\bmaths?\b|conjecture|theorem|\bproofs?\b|Erd[őo]
 
 # 学术规范：假参考文献、同行评审、撤稿这一类
 INTEG = re.compile(r"peer[- ]review|\breviewers?\b|\breferees?\b|(?:fabricat|hallucinat|fake|phantom|non-?existent)\w* (?:\w+ )?(?:reference|citation|paper|data|stud)|(?:reference|citation)s? (?:error|fabricat|hallucinat)|retract(?:ion|ed)|paper mill|plagiari|misconduct|(?:research|academic|scientific) integrity|reproducibility|scholarly|scientific publishing|preprints?\b|同行评审|撤稿|学术不端|审稿", re.I)
-GENAI = re.compile(r"artificial intelligence|generative AI|chatbot|large language|foundation model", re.I)
+GENAI = re.compile(r"artificial intelligence|generative AI|chatbot|large language|foundation model|machine learning|deep learning|neural net|superintelligen|\bAGI\b|künstliche Intelligenz|\bKI\b|inteligencia artificial|intelligence artificielle|\bIA\b", re.I)
 # 冲突与反常：打赌、质疑、漏洞、撤回、认错、课堂实验
 CLASH = re.compile(r"\bbet(?:s|ting)?\b|\bwager|unsound|misformali|vacuous|loophole|\bflaw|\bgaps? in|\berrors? in|erroneous|(?:incorrect|wrong|bogus|invalid) (?:proof|claim|result)|retract|withdraw|refut|debunk|disput|controvers|s[kc]eptic|overclaim|hoax|boycott|petition|resign|backlash|I was wrong|contrary to|cheat|my (?:class|students)|\bexams?\b|classroom|打赌|争议|质疑|漏洞|撤回|反转|课堂|賭け|撤回|誤り", re.I)
+# 具名人物的冲突表态：反驳共识、互怼、批评、警告、认错、被震住。和 WORDS 配套，改一处记得改另一处
+CONFLICT = re.compile(r"disagree|critici[sz]|\bwrong|mistake|not (?:\w+ )?intelligen|surrender|\badmit|conced|\bwarn|slam|blast|rebuk|reject|refut|dismiss|debunk|overhyp|\bhype|bubble|nonsense|bullshit|slop|danger|threat|regret|chang\w+ (?:his|her|my|their) (?:mind|tune)|shock|stunn|astonish|terrif|scared|afraid|panic|immoral|unethical|boycott|protest|open letter|resign|s[kc]eptic|doubt|fraud|not convinced|no longer|myth|批评|批判|反对|警告|警鐘|错了|承认|投降|质疑|炮轰|反驳|震惊|泡沫|誤り|懸念|反論|脅威|critique|avertit|met en garde|warnt|advierte", re.I)
+WORDS = '(disagrees OR criticizes OR wrong OR "not intelligence" OR surrender OR admits OR warns OR warning OR mistake OR skeptical)'
 class Any:  # 几条规则命中一条就留
     def __init__(s, *rx): s.rx = rx
     def search(s, t): return next((m for x in s.rx if (m := x.search(t))), None)
-FILTERS = {"ai": AI, "research": Any(AI, MATH, INTEG, GENAI), True: MATH, "clash": Any(CLASH, INTEG)}
+FILTERS = {"ai": AI, "research": Any(AI, MATH, INTEG, GENAI), True: MATH, "clash": Any(CLASH, INTEG, CONFLICT)}  # research：跟 AI 有关，或跟数学、学术规范有关，满足一个就留
 
 PEOPLE = json.loads((DATA / "people.json").read_text(encoding="utf-8"))
 NAMES = {n.lower(): p for p in PEOPLE for n in [p["name"], *p.get("alias", [])]}
@@ -29,7 +32,7 @@ FIELDS = re.compile(r"\b(?:" + "|".join(re.escape(n) for n, p in NAMES.items() i
 JP = re.compile(r"\b(?:" + "|".join(re.escape(n) for n, p in NAMES.items() if "jp" in p and " " in n) + r")\b", re.I)
 STARS = [p for p in PEOPLE if p.get("star")]
 # 标题里常只写姓。常见姓必须写全名才算，免得认错人
-COMMON = set("Wang Deng Zhang Li Cox Church Baker Chu Clarke Brown Cook Greene Green Carroll Gross Sutton Kaplan Nurse Ono Hales Huh Yau Thompson Sullivan Meyer Freedman Nagel Randall Smirnov Lions Werner Topol Thorne Aspect Deutsch Franklin Barish Kim Avila Regev".split())
+COMMON = set("Marcus Mitchell Russell Pearl Bender Wang Deng Zhang Li Cox Church Baker Chu Clarke Brown Cook Greene Green Carroll Gross Sutton Kaplan Nurse Ono Hales Huh Yau Thompson Sullivan Meyer Freedman Nagel Randall Smirnov Lions Werner Topol Thorne Aspect Deutsch Franklin Barish Kim Avila Regev".split())
 def star_names(p):
     out = [n for n in [p["name"], p.get("zh"), *p.get("alias", [])] if n]; last = p["name"].split()[-1]
     return out + ([last] if " " in p["name"] and last not in COMMON and len(last) > 2 else [])
@@ -74,7 +77,7 @@ def rss(u, since):
         out.append(item(f.get("creator") or f.get("author") or "", clean(f.get("title")), clean(f.get("encoded") or f.get("content") or f.get("description") or f.get("summary")),
                         f.get("link"), f.get("pubDate") or f.get("published") or f.get("date")))
     return out
-def youtube(u, since): time.sleep(1); return rss(u, since)
+def youtube(u, since): time.sleep(0.5); return rss(u, since)
 def wpcom(site, since):
     d = js(f"https://public-api.wordpress.com/rest/v1.1/sites/{site}/comments?number=100&order=DESC")
     return [item(c["author"]["name"], "", clean(c["content"]), c["URL"], c["date"]) for c in d["comments"]]
@@ -135,14 +138,17 @@ def arxiv_star(cat, since):  # 公告里作者全名与重点名单一致才留
         hit = [FULL[a.strip().lower()]["name"] for a in re.split(r",| and ", i["author"]) if a.strip().lower() in FULL]
         if hit: i["stars"] = hit; out.append(i)
     return out
-def people_news(area, since):
+def people_clash(area, since):
+    """同一批人名再加冲突关键词主动搜，不等源头更新。命中的词可能只在正文里，标题未必点名。"""
+    return people_news(area, since, " " + WORDS, 8)
+def people_news(area, since, extra="", size=5):
     """用 people.json 里的名字搜英文新闻。同名多的人单独搜并加限定词。链接是 Google 跳转，收录前要找到报道原址。"""
     L = [p for p in STARS if p.get("area") == area and not (p.get("jp") and not p["name"].isascii())]; plain = [p for p in L if not p.get("q")]
-    qs = [" OR ".join(f'"{p["name"]}"' for p in plain[k:k + 5]) for k in range(0, len(plain), 5)] + [f'"{p["name"]}" {p["q"]}' for p in L if p.get("q")]
+    qs = [" OR ".join(f'"{p["name"]}"' for p in plain[k:k + size]) for k in range(0, len(plain), size)] + [f'"{p["name"]}" {p["q"]}' for p in L if p.get("q")]
     out, bad = {}, 0
     def one(q):
         for again in (2, 1, 0):
-            try: return rss("https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=" + up.quote(q + " when:2d"), since)
+            try: return rss("https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=" + up.quote((f"({q}){extra}" if extra else q) + (" when:3d" if extra else " when:2d")), since)
             except Exception:
                 if not again: return None
                 time.sleep(3)
@@ -152,6 +158,16 @@ def people_news(area, since):
     if bad and bad == len(qs): raise OSError("新闻搜索全部被拒")
     if bad: print(f"注意  {area}：{len(qs)} 组人名里有 {bad} 组没搜成")
     for i in out.values(): i["text"] = ""
+    return list(out.values())
+def podcast(names, since):
+    """苹果播客目录的公开搜索接口，给出每集的发布日期。只留标题或简介里点到本人的；书评朗读类的批量节目去掉。"""
+    out = {}
+    for n in names.split("|"):
+        time.sleep(3)  # 接口限每分钟约 20 次
+        for x in js("https://itunes.apple.com/search?media=podcast&entity=podcastEpisode&limit=200&term=" + up.quote(n), t=30)["results"]:
+            t = clean(x.get("description") or x.get("shortDescription"))
+            if "9Natree" in x.get("collectionName", "") or parse(x["releaseDate"]).timestamp() < since or n.split()[-1].lower() not in (x["trackName"] + t).lower(): continue
+            out[x["trackViewUrl"]] = item(x.get("collectionName", ""), x["trackName"], t, x["trackViewUrl"], x["releaseDate"], about=n)
     return list(out.values())
 def github(repo, since):
     d = js(f"https://api.github.com/repos/{repo}/commits?per_page=100")
@@ -215,9 +231,9 @@ def sutherland(u, since):
         r = ur.urlopen(ur.Request(u + p, headers=UA), timeout=30)
         return (item("Andrew Sutherland", "核验页 " + p, clean(re.sub(r"<(script|style).*?</\1>", "", r.read().decode("utf-8", "replace"), flags=re.S)), u + p, None, note="网页最后修改于 " + (r.headers.get("Last-Modified") or "未知") + "，这不是发布时间，要从正文里找"))
     return list(cf.ThreadPoolExecutor(8).map(one, dict.fromkeys(re.findall(r'href="([a-z0-9-]+/)"', get(u).decode("utf-8", "replace")))))
-KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, mo_user, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, crossref, proofs, physics, illposed, sutherland, dated, zmc, people_news, arxiv_star)}
-SERIAL = {"youtube": "yt", "arxiv": "ax", "arxiv_rss": "ax", "arxiv_star": "ax", "people_news": "pnews", "stackexchange": "se", "mo_user": "se", "github": "gh", "github_search": "gh", "crossref": "cr"}  # 同站限速，逐个请求
-LIMIT = {"bluesky": 4, "bluesky_search": 4, "mastodon": 5, "hn": 3}  # 同站最多几路并发，太多会被断开连接
+KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, mo_user, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, crossref, proofs, physics, illposed, sutherland, dated, zmc, people_news, people_clash, podcast, arxiv_star)}
+SERIAL = {"podcast": "pod", "people_clash": "pclash", "arxiv": "ax", "arxiv_rss": "ax", "arxiv_star": "ax", "people_news": "pnews", "stackexchange": "se", "mo_user": "se", "github": "gh", "github_search": "gh", "crossref": "cr"}  # 同站限速，逐个请求
+LIMIT = {"youtube": 3, "bluesky": 4, "bluesky_search": 4, "mastodon": 5, "hn": 3}  # 同站最多几路并发，太多会被断开连接
 
 CONJ = re.compile(r"conjectur|open problem|disprov|counterexample|Erd[őo]s|hypothesis|猜想", re.I)
 def source_person(i):
@@ -230,12 +246,16 @@ def brief(items, undated):
     """给人（或 AI）先读的精简清单：重点人物在前，论文只留与猜想有关的，已收录的不再列。"""
     same = lambda u: u.replace("https://www.nature.com/articles/", "https://doi.org/10.1038/")  # 同一篇两种网址
     old = {same(i["url"]) for i in json.loads((DATA / "feed.json").read_text(encoding="utf-8"))["items"]}
-    G = {k: [] for k in ("大佬动向", "菲尔兹奖得主", "重点人物", "冲突与反常", "期刊论文与学术规范", "期刊论文：其余 AI 论文，只列题目", "三个 AI 讨论站", "MathOverflow：具名、汇总、命名", "本人动态（不谈数学也列）", "其他具名作者", "AI 与猜想：论文", "AI 与猜想：仓库", "媒体与搜索", "生物学")}; per = {}
+    G = {k: [] for k in ("冲突表态：具名人物，最先看", "大佬动向", "冲突搜索：标题没点名", "访谈与播客", "菲尔兹奖得主", "重点人物", "冲突与反常", "期刊论文与学术规范", "期刊论文：其余 AI 论文，只列题目", "AI 进展与争论", "三个 AI 讨论站", "MathOverflow：具名、汇总、命名", "本人动态（不谈数学也列）", "其他具名作者", "AI 与猜想：论文", "AI 与猜想：仓库", "媒体与搜索", "生物学")}; per = {}
     for i in items:
         if same(i["url"]) in old or "Hamzah Equation" in i["title"]: continue  # 后者是 Zenodo 上批量刷出来的自动论文
         if i["platform"] == "Bluesky" and not known(i["source"]) and (i.get("score") or 0) < 3: continue
         if i.get("star"):  # 按人名找来的：标题里点到名字的才列，同一人最多 4 条
             hit = i.get("stars") or [p["name"] for p in stars_in(i["title"])]
+            if CONFLICT.search(i["title"]) and i["platform"] != "arXiv":  # 冲突优先：点到名的排最前，没点名的另列
+                k = "冲突表态：具名人物，最先看" if hit else "冲突搜索：标题没点名"; per[k + "".join(hit[:1])] = per.get(k + "".join(hit[:1]), 0) + 1
+                if per[k + "".join(hit[:1])] <= (6 if hit else 60) and (hit or FILTERS["research"].search(i["title"])): G[k].append(f"[{i['time'][5:16]}] {'、'.join(hit[:4])} | {i['title'][:170]} | {i['url']}")
+                continue
             if hit and per.get("*" + hit[0], 0) < 4:
                 per["*" + hit[0]] = per.get("*" + hit[0], 0) + 1
                 G["大佬动向"].append(f"[{i['time'][5:16]}] {'、'.join(hit[:4])} | {i['platform']} | {i['title'][:150]} | {i['url']}" + ("\n    " + i["text"][:300] if i["text"] else ""))
@@ -247,6 +267,8 @@ def brief(items, undated):
         if p and pf != "arXiv":
             per[p["name"]] = per.get(p["name"], 0) + 1
             if per[p["name"]] > 12: continue  # 一个人最多列 12 条，最新的在前；其余在 json 里
+        if p and pf not in ("GitHub", "arXiv", "Hexagon", "论文库") and len(t) > 60 and CONFLICT.search(t) and (AI.search(t) or MATH.search(t) or GENAI.search(t) or INTEG.search(t)):
+            G["冲突表态：具名人物，最先看"].append(line + "\n    " + i["text"][:600]); continue
         if i.get("journal") and not (INTEG.search(t) or MATH.search(i["title"]) or i["journal"] in ("Nature", "Science")): G["期刊论文：其余 AI 论文，只列题目"].append(f"[{i['time'][5:16]}] {i['journal']} | {i['title'][:120]} | {i['url']}"); continue
         if i.get("group"): G[i["group"]].append(line + (f" | {i['journal']}" if i.get("journal") else "") + (f" | {i['role'][:160]}" if i.get("role") else "") + "\n    " + i["text"][:260]); continue
         clash = CLASH.search(t) or INTEG.search(t)
@@ -255,7 +277,7 @@ def brief(items, undated):
             if tag or AI.search(t) or (" " in i["author"].strip() and (i.get("rep") or 0) >= 5000 and (clash or (i.get("score") or 0) >= 8)):
                 G["MathOverflow：具名、汇总、命名"].append(line + f" | 赞 {i.get('score')} 声望 {i.get('rep')} {'、'.join(sorted(tag))}\n    " + i["text"][:240])
             continue
-        topic = AI.search(t) or MATH.search(t) or pf == "官方主页"
+        topic = AI.search(t) or MATH.search(t) or GENAI.search(t) or pf == "官方主页"
         if p and pf not in ("GitHub", "arXiv", "Hexagon") and (len(t) > 60 or pf == "官方主页") and ("fields" in p or topic or clash): G["菲尔兹奖得主" if "fields" in p else "重点人物"].append(line + "\n    " + i["text"][:600])
         elif p and pf in ("Bluesky", "Mathstodon", "博客") and len(t) > 40: G["本人动态（不谈数学也列）"].append(line + " " + i["text"][:200].replace("\n", " "))
         elif pf in ("arXiv", "Hexagon", "Anonymath", "论文库"):
@@ -279,6 +301,7 @@ def main():
         for again in (3, 2, 1, 0):
             try: return s, KINDS[s["kind"]](s["arg"], min(since, now.timestamp() - 3600 * s.get("hours", 0))), None
             except Exception as e:
+                if s["kind"] == "youtube" and again < 3: again = 0  # 限流时重试一次就够，拖得太久
                 if not again or (isinstance(e, ur.HTTPError) and not (e.code in (429, 503) and s["kind"] in ("youtube", "rss", "crossref"))) or (not isinstance(e, ur.HTTPError) and again < 3): return s, [], f"{type(e).__name__}: {e}"[:120]
                 time.sleep(2)  # 网络抖动重试一次；YouTube 和新闻搜索的限流会时好时坏，最多重试三次；其余明确拒绝不重试
     groups, tick = {}, itertools.count()

@@ -1,6 +1,6 @@
 ---
 name: math-intel-board
-description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进展，核实日期后更新“数学情报”网页。用户说“抓取”“更新数学情报”“数学选题”“math-intel-board”时使用。只在用户要求时运行。
+description: 抓取近 24 小时大佬谈 AI 或数学的表态、公开冲突、数学与 AI 的硬进展、AI 证明猜想，核实日期后更新“数学情报”网页。用户说“抓取”“更新数学情报”“数学选题”“math-intel-board”时使用。只在用户要求时运行。
 ---
 
 # 数学情报抓取
@@ -15,13 +15,13 @@ description: 抓取近 24 小时数学家本人动态和 AI 证明猜想的进�
 
 1. 在仓库里 `git pull`，然后运行（Windows 先设 `PYTHONUTF8=1`）：
    `python scripts/fetch_candidates.py --hours 24 --out <临时目录>/candidates.json`
-   约两三分钟。它同时写出 `candidates.md`：已去掉收录过的和杂讯，“大佬动向”排在最前，是按人名搜来的，标题只点到姓的要核对是不是本人。
+   约两三分钟。它同时写出 `candidates.md`：已去掉收录过的和杂讯，“冲突表态”排在最前，先挑这一组；“大佬动向”和“冲突搜索”是按人名、冲突词搜来的，标题只点到姓的要核对是不是本人。
 2. 只读 `candidates.md`，一次读完就挑选，约 30 条为宜。要看某条全文时，再按网址去 `candidates.json` 里取。
 3. 只有这几类需要打开原文：
    - 准备收录的证明：看摘要页上 AI 的角色、Lean 状态和人类理解程度。一次批量取完。
-   - 新闻搜索的结果：链接是 Google 跳转，要打开报道核对谁说的、哪天说的，`url` 填报道原址。打不开就不收。
+   - 新闻搜索的结果：链接是 Google 跳转，要打开报道核对谁说的、哪天说的，`url` 填报道原址。打不开、要注册或付费才能看的就跳过，换免费出处，换不到就不收。
    - `无日期` 的条目，以及 echo 的旧话出处。
-4. `kind` 为 `browser` 的来源，用一次批量操作看完。失败的来源脚本已自动重试，不再逐个手动试，最后告诉用户即可。遇到人机验证或禁止访问就跳过。不抓 X，用户已明确不要。
+4. `kind` 为 `browser` 的来源，用一次批量操作看完。失败的来源脚本已自动重试，不再逐个手动试，最后告诉用户即可。遇到人机验证或禁止访问就跳过。不抓 X 和它的镜像，用户已明确不要；媒体报道里转述的 X 原话可以收，链接填报道，摘要写明原帖在 X。不注册账号，不付费。YouTube 搜索类来源打开结果页看近几天的，片段照“访谈片段”一条处理。
 5. 写成下面的格式，存为 `new_items.json`，运行 `python scripts/merge.py <new_items.json> --candidates <candidates.json>`。它会自动补头衔。它拒绝整批时，修正或删掉不合格的条目，不要改时间来通过校验。
 6. 提交 `data/feed.json`、`read.html` 和 `data/source_status.json`，先 `git pull --rebase` 再推送（GitHub 上的自动巡查每小时会提交一次）。冲突在 `read.html` 或 `data/watch.json` 上时，取远端的 `watch.json`，运行 `python scripts/merge.py` 重新生成 `read.html` 后继续。打开线上网页确认。告诉用户新增几条、哪些来源没抓到、这次抓取截止到几点、预览链接。
 
@@ -51,14 +51,19 @@ GitHub Actions（`.github/workflows/watch.yml`）每小时运行 `scripts/watch.
 
 ## 收录标准
 
+- 口径：跟 AI 有关，或专门跟数学有关，满足一个就留，不必两样都沾。菲尔兹奖、诺贝尔奖得主谈 AI，完全不涉及证明也收。纯数学、纯 AI 科技进展，有硬事实或反差的都收。
+- 冲突优先：具名人物表态里有冲突的先挑、字段写最全。包括：公开否定 AI 行业共识；数学家互怼或质疑对方证明；批评 AI 公司、同行、期刊评审；本人认错、认输、被 AI 震住；旧预言被印证或打脸。没有冲突的普通表态也收，网页自动排后面（每 24 小时一段，段内有 `clash` 的在前）。
+- 主动搜，不等订阅源推送：来源里的 `people_clash` 用冲突词（`WORDS`，含 disagrees、criticizes、wrong、not intelligence、surrender、admit、warning）加人物名单搜，“冲突搜索”用多种语言搜。
 - 过滤口径要宽：具名人物加冲突、具名人物加反常结论、旧话被印证，都保留。不能因为“不是猜想”“不是大佬表态”就去掉。本人打赌、课堂实验、个人动态也算。
-- 厂商发布和对齐报告不收（AI 公司的来源已从清单去掉；公司放出的证明仍按 `proof` 收）。
+- 厂商发布和对齐报告不收，除非有具名人物表态或硬数字反差（AI 公司的来源已从清单去掉；公司放出的证明仍按 `proof` 收）。
 - `clash`（冲突与反常）：论文、新闻、帖子里有明确对立面或反常识结论的，例如假参考文献、同行评审、AI 审稿、形式化漏洞、AI 证明被质疑。论文以 online 发表日为准。
 - `stance`（网页上叫“人物表态”）：具名数学家本人对 AI 证明、某个猜想或数学界变化表明看法、判断或态度的话，例如评价某个证明、预测、担忧、主张。这是最主要的一类，拿不准时放这里。
 - `move`（大佬动向，最重要，先挑这一栏）：重点名单里的人做了什么，不要求有本人原话。字段 `move` 必填：新论文、演讲访谈、去向（跳槽、加入或离开机构）、新项目、获奖。要有可靠报道、机构官网或论文页，`text_en` 放原文里说明这件事的一句。
   - 表明看法、公开争论都算表态，用 `stance`，网页会自动并进大佬动向的“表态”。重点人物发言多的，同一天最多收两三条，数学和物理优先。
   - 只是出席、合影、被顺带提到、旧闻重发、股价消息，不收。去世的消息要有两处可靠来源。
-- `news`（网页上叫“数学家本人”）：数学家本人的其他动态，不是在表明看法：通报核验结果、推荐文章、提问、活动、获奖、谜题等。
+- `news`（网页上叫“数学动态”）：数学家的其他动态和纯数学进展，不是在表明看法：通报核验结果、推荐文章、提问、活动、获奖、谜题等。
+- `ai`（网页上叫“AI 进展”）：不涉及数学的 AI 科技进展与争论，要有硬数字、硬事实或反差。
+- 访谈片段：流传的老片段照收，`time` 填流传帖或报道的发布时间，`origin` 写原始访谈出处和日期。日期核不到写 `"date": null`，网页标“原始日期未核”。不许把流传日期写成访谈日期。
 - `stance` 和 `news` 都只收具名本人的文章、评论、帖子、访谈或直接引语。匿名评论、网友转述、媒体自己的总结不收。`person` 写真实姓名；账号与本人对不上就不收。
 - `proof`：AI 参与证明、反证或形式化的猜想，各平台都收。可以没有数学家发言，`person` 写作者或机构。
 - `bio`（生物学）：AI 与生物学的重大进展，或生物学本身的重大发现、重要人物表态。来源在 `sources.json` 里标 `"field": "bio"`，候选清单单列“生物学”一组。只收原始报道或本人原话，公司通稿、市场报告、转载不收。
@@ -75,6 +80,7 @@ GitHub Actions（`.github/workflows/watch.yml`）每小时运行 `scripts/watch.
 4. 最扎人的一句原话 `text_en`，逐字摘录，不超过 15 个词。脚本会和候选正文比对；摘自别处的，写 `quote_checked` 说明在哪里核对的。
 5. 关键硬数字 `numbers`。
 6. 冲突点一句话 `conflict_zh`，不能写得比原文重。
+7. 有明确对立面的，任何类型都加 `clash`：`who`（谁）、`whom`（对谁）、`claim_zh`（对方或行业原说法）。`type` 为 `clash` 时必填。对方原说法只写原文页里有的，没有就写明没有引用。
 
 `python scripts/merge.py --audit` 统计哪些条目缺字段。Proofs and Prompts、Physics and Prompts、Ill-Posed 的文章必须有作者全名，显示没抓到的要打开原文补。
 
@@ -89,7 +95,7 @@ GitHub Actions（`.github/workflows/watch.yml`）每小时运行 `scripts/watch.
 
 ## 增加来源
 
-在 `data/sources.json` 加一行：`platform`、`name`、`kind`、`arg`。`kind` 见抓取脚本里的 `KINDS`，脚本抓不了的写 `browser`。`"filter": true` 表示只留与数学有关的。加完运行 `python scripts/fetch_candidates.py --check` 确认能通。账号要先核对是不是本人。
+在 `data/sources.json` 加一行：`platform`、`name`、`kind`、`arg`。`kind` 见抓取脚本里的 `KINDS`，脚本抓不了的写 `browser`。`"filter": "research"` 表示只留与 AI 或数学有关的。加完运行 `python scripts/fetch_candidates.py --check` 确认能通。账号要先核对是不是本人。
 
 Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，再按猜想的重要性挑。Zenodo 和新 GitHub 仓库大多是未审核的自发布内容，只收能对上具体猜想、且证据清楚的，`verify` 写 `claimed`。
 
@@ -104,7 +110,9 @@ Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，
 
 ```json
 {
-  "type": "move | stance | news | clash | proof | bio | echo",
+  "type": "move | stance | news | clash | ai | proof | bio | echo",
+  "clash": {"who": "谁", "whom": "对谁", "claim_zh": "对方原说法"},
+  "origin": {"title": "原始访谈出处（仅片段类）", "date": null},
   "role": "头衔与单位（人物表里没有时必填）",
   "numbers": "关键硬数字",
   "conflict_zh": "冲突点一句话",
@@ -126,4 +134,4 @@ Hexagon 每天有两三百篇，先看 `authorship` 和 `human_understanding`，
 }
 ```
 
-`then` 仅 echo 填写。`event` 可省略。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。`"filter": "ai"` 的来源只留提到 AI 的内容；`"research"` 留 AI、数学、学术规范；`"clash"` 留冲突类。`"hours"` 是该来源自己的时间窗（MathOverflow 48 小时，期刊和 arXiv 专题 96 小时，因为登记和公告会晚一两天）；`"group"` 是它在精简清单里的分组。
+`then` 仅 echo 填写。`event` 可省略。`id` 由脚本生成。平台名用 `data/sources.json` 里的 `platform`。`"filter": "ai"` 的来源只留提到 AI 的内容；`"research"` 留 AI、数学、学术规范；`"clash"` 留冲突类。`"hours"` 是该来源自己的时间窗（MathOverflow 48 小时，冲突搜索和 AI 进展 72 小时，期刊和 arXiv 专题 96 小时，因为登记和公告会晚一两天）；`"group"` 是它在精简清单里的分组。
