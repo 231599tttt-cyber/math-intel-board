@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T10:19:39Z",
+ "checked_at": "2026-12-26T16:30:52Z",
  "hours": 72,
  "sources": 22,
  "errors": [
@@ -158,42 +158,6 @@
    "title": "Link Erdős problem 471 to OEIS A404042",
    "url": "https://github.com/teorth/erdosproblems/commit/9e4663083ac6d838dd86cd96d8f72f3248517c30",
    "first_seen": "2026-12-24T06:22:20Z"
-  },
-  {
-   "time": "2026-12-23T15:18:59Z",
-   "platform": "媒体采访",
-   "source": "Quanta Magazine",
-   "author": "Emily Buder",
-   "title": "The Year Mathematics Changed Forever",
-   "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23T15:15:13Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "8crsk",
-   "title": "Problem 52: record Palomar-registered Lean 4 formalization",
-   "url": "https://github.com/teorth/erdosproblems/commit/9b47811847f206674af9921d322f2922e27f5138",
-   "first_seen": "2026-12-24T06:22:20Z"
-  },
-  {
-   "time": "2026-12-23T15:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章（取作者全名）",
-   "author": "Gil Kalai",
-   "title": "“Be a Grothendieck!”—On AI and Mathematics",
-   "url": "https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23T12:00:00Z",
-   "platform": "Proofs and Prompts",
-   "source": "全部文章（取作者全名）",
-   "author": "Simon Machado",
-   "title": "Who turned mathematics into a benchmark?",
-   "url": "https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/",
-   "first_seen": "2026-12-23T20:01:16Z"
   }
  ]
 }
