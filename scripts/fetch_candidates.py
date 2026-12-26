@@ -48,7 +48,14 @@ def known(s): return next((NAMES[x.strip()] for x in re.split(r"[（(,，]", s.l
 
 DAY = re.compile(r"\d{4}-\d\d-\d\d")
 TOKEN = __import__("os").environ.get("GITHUB_TOKEN")  # 在 GitHub 上自动运行时才有，用来放宽 GitHub 接口的次数限制
-def get(u, t=40, data=None, h={}): return ur.urlopen(ur.Request(u, data, {**UA, **({"Authorization": "Bearer " + TOKEN} if TOKEN and u.startswith("https://api.github.com/") else {}), **h}), timeout=t).read()
+GN = {"bad": 0}  # 谷歌新闻连续被拒的次数
+def fetch(u, t=40, data=None, h={}): return ur.urlopen(ur.Request(u, data, {**UA, **({"Authorization": "Bearer " + TOKEN} if TOKEN and u.startswith("https://api.github.com/") else {}), **h}), timeout=t).read()
+def get(u, t=40, data=None, h={}):
+    """谷歌新闻限流时连续被拒 5 次就不再请求，其余新闻搜索直接记为失败，免得整次抓取卡住。"""
+    if "news.google.com" not in u: return fetch(u, t, data, h)
+    if GN["bad"] >= 5: raise RuntimeError("谷歌新闻限流，已跳过")
+    try: r = fetch(u, 15, data, h); GN["bad"] = 0; return r
+    except Exception: GN["bad"] += 1; raise
 def js(u, **k): return json.loads(get(u, **k))
 def clean(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 def iso(ts): return dt.datetime.fromtimestamp(ts, UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -155,8 +162,8 @@ def people_news(area, since, extra="", size=5):
     def one(q):
         for again in (2, 1, 0):
             try: return rss("https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=" + up.quote(("when:3d " if extra else "when:2d ") + (f"({q}){extra}" if extra else q)), since)  # 时间条件必须放最前，放后面时词一多谷歌就不认
-            except Exception:
-                if not again: return None
+            except Exception as e:
+                if not again or isinstance(e, RuntimeError): return None
                 time.sleep(3)
     for r in cf.ThreadPoolExecutor(2).map(one, qs):
         if r is None: bad += 1; continue
@@ -313,6 +320,7 @@ def main():
         for again in (3, 2, 1, 0):
             try: return s, KINDS[s["kind"]](s["arg"], min(since, now.timestamp() - 3600 * s.get("hours", 0))), None
             except Exception as e:
+                if isinstance(e, RuntimeError): return s, [], str(e)
                 if s["kind"] == "youtube" and again < 3: again = 0  # 限流时重试一次就够，拖得太久
                 if not again or (isinstance(e, ur.HTTPError) and not (e.code in (429, 503) and s["kind"] in ("youtube", "rss", "crossref"))) or (not isinstance(e, ur.HTTPError) and again < 3): return s, [], f"{type(e).__name__}: {e}"[:120]
                 time.sleep(2)  # 网络抖动重试一次；YouTube 和新闻搜索的限流会时好时坏，最多重试三次；其余明确拒绝不重试

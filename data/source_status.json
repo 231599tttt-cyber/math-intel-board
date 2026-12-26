@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T13:19:55Z",
+ "checked_at": "2026-12-26T13:29:52Z",
  "sources": {
   "博客/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -243,9 +243,9 @@
   },
   "博客评论/John Baez 评论区": {
    "ok": true,
-   "latest": "2026-12-26T12:51:41Z",
+   "latest": "2026-12-26T13:24:18Z",
    "fetched": 100,
-   "kept": 19
+   "kept": 20
   },
   "博客评论/Kevin Buzzard 评论区": {
    "ok": true,
@@ -543,9 +543,9 @@
   },
   "Bluesky/John Baez": {
    "ok": true,
-   "latest": "2026-12-26T13:16:11Z",
+   "latest": "2026-12-26T13:28:32Z",
    "fetched": 99,
-   "kept": 9
+   "kept": 11
   },
   "Bluesky/Steven Strogatz": {
    "ok": true,
@@ -1042,10 +1042,9 @@
   },
   "Hexagon/全部新论文": {
    "ok": true,
-   "truncated": true,
-   "latest": "2026-12-26T13:08:42Z",
+   "latest": "2026-12-26T13:23:32Z",
    "fetched": 600,
-   "kept": 600
+   "kept": 596
   },
   "Anonymath/最新论文": {
    "ok": true,
@@ -1056,9 +1055,9 @@
   "论文库/Zenodo：猜想 + AI/Lean": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-26T13:20:06Z",
+   "latest": "2026-12-26T13:29:17Z",
    "fetched": 100,
-   "kept": 99
+   "kept": 100
   },
   "论文库/IACR 密码学预印本（筛 AI、猜想）": {
    "ok": true,
@@ -1110,14 +1109,14 @@
   },
   "GitHub/新仓库：conjecture lean proof": {
    "ok": true,
-   "latest": "2026-12-26T13:08:59Z",
+   "latest": "2026-12-26T13:09:15Z",
    "fetched": 50,
    "kept": 38
   },
   "GitHub/新仓库：erdos problem proof": {
    "ok": true,
-   "latest": "2026-12-26T12:35:32Z",
-   "fetched": 24,
+   "latest": "2026-12-26T13:09:15Z",
+   "fetched": 25,
    "kept": 4
   },
   "证明核验/Andrew Sutherland 的 Lean 核验页": {
@@ -1337,176 +1336,200 @@
    "kept": 0
   },
   "媒体采访/新闻搜索：\"Fields Medalist\"": {
-   "ok": true,
-   "latest": "2026-12-26T03:20:09Z",
-   "fetched": 5,
-   "kept": 2
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：\"Fields Medal\" AI": {
-   "ok": true,
-   "latest": "2026-12-25T20:32:27Z",
-   "fetched": 4,
-   "kept": 2
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：\"médaille Fields\"": {
-   "ok": true,
-   "latest": "2026-12-26T10:06:00Z",
-   "fetched": 2,
-   "kept": 1
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：菲尔兹奖": {
-   "ok": true,
-   "latest": "2026-12-26T10:35:40Z",
-   "fetched": 17,
-   "kept": 5
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：フィールズ賞": {
-   "ok": true,
-   "latest": "2026-12-26T03:00:00Z",
-   "fetched": 5,
-   "kept": 3
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：日本数学家（一）": {
-   "ok": true,
-   "latest": "2026-12-26T01:52:47Z",
-   "fetched": 2,
-   "kept": 1
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：日本数学家（二）": {
-   "ok": true,
-   "latest": "2026-12-26T03:00:00Z",
-   "fetched": 8,
-   "kept": 5
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：数学者 AI": {
-   "ok": true,
-   "latest": "2026-12-26T06:03:53Z",
-   "fetched": 39,
-   "kept": 8
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：日本诺奖得主": {
-   "ok": true,
-   "latest": "2026-12-26T08:35:00Z",
-   "fetched": 40,
-   "kept": 11
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：日本物理学家": {
-   "ok": true,
-   "latest": "2026-12-25T11:38:54Z",
-   "fetched": 2,
-   "kept": 0
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/生物学·新闻搜索：AI biology": {
-   "ok": true,
-   "latest": "2026-12-26T12:51:00Z",
-   "fetched": 63,
-   "kept": 35
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/生物学·新闻搜索：biology breakthrough": {
-   "ok": true,
-   "latest": "2026-12-26T09:26:15Z",
-   "fetched": 9,
-   "kept": 3
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：打赌、质疑、课堂实验里的数学家": {
-   "ok": true,
-   "latest": "2026-12-26T09:35:00Z",
-   "fetched": 7,
-   "kept": 1
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：假引用与 AI 审稿": {
-   "ok": true,
-   "latest": "2026-12-26T12:20:20Z",
-   "fetched": 9,
-   "kept": 5
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/新闻搜索：Pérez-Marco、Pachter、Strogatz、Buzzard、Woit": {
-   "ok": true,
+   "ok": false,
    "latest": null,
    "fetched": 0,
-   "kept": 0
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/大佬出事搜索：诺奖、菲尔兹奖、图灵奖得主": {
-   "ok": true,
-   "latest": "2026-12-26T09:32:14Z",
-   "fetched": 2,
-   "kept": 0
-  },
-  "媒体采访/大佬出事搜索：教授、名校论文造假": {
-   "ok": true,
-   "truncated": true,
-   "latest": "2026-12-26T12:20:20Z",
-   "fetched": 34,
-   "kept": 17
-  },
-  "媒体采访/大佬出事搜索：抢发与署名之争": {
-   "ok": true,
+   "ok": false,
    "latest": null,
    "fetched": 0,
-   "kept": 0
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
+  },
+  "媒体采访/大佬出事搜索：教授、名校论文造假": {
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
+  },
+  "媒体采访/大佬出事搜索：抢发与署名之争": {
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/大佬出事搜索：中文": {
-   "ok": true,
-   "latest": "2026-12-26T04:46:41Z",
-   "fetched": 15,
-   "kept": 2
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/大佬出事搜索：日文": {
-   "ok": true,
-   "latest": "2026-12-25T10:30:00Z",
-   "fetched": 9,
-   "kept": 1
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/冲突搜索：诺奖、图灵奖得主谈 AI": {
-   "ok": true,
-   "latest": "2026-12-26T01:19:07Z",
-   "fetched": 3,
-   "kept": 0
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/冲突搜索：菲尔兹奖得主与数学家": {
-   "ok": true,
-   "latest": "2026-12-26T05:00:00Z",
-   "fetched": 14,
-   "kept": 11
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/冲突搜索：AI 先驱": {
-   "ok": true,
-   "truncated": true,
-   "latest": "2026-12-26T12:36:01Z",
-   "fetched": 22,
-   "kept": 22
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/冲突搜索：中文": {
-   "ok": true,
-   "latest": "2026-12-26T10:30:08Z",
-   "fetched": 15,
-   "kept": 14
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/冲突搜索：日文": {
-   "ok": true,
-   "latest": "2026-12-26T01:52:47Z",
-   "fetched": 12,
-   "kept": 11
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/冲突搜索：法文": {
-   "ok": true,
-   "truncated": true,
-   "latest": "2026-12-26T12:30:00Z",
-   "fetched": 29,
-   "kept": 10
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/冲突搜索：德文": {
-   "ok": true,
-   "latest": "2026-12-25T17:56:18Z",
-   "fetched": 8,
-   "kept": 7
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "媒体采访/冲突搜索：西班牙文": {
-   "ok": true,
-   "truncated": true,
-   "latest": "2026-12-26T11:00:00Z",
-   "fetched": 43,
-   "kept": 30
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "谷歌新闻限流，已跳过"
   },
   "Nature/Nature 期刊与新闻（筛 AI、数学、学术规范）": {
    "ok": false,
@@ -1553,9 +1576,9 @@
   },
   "Hacker News/搜索：AI math": {
    "ok": true,
-   "latest": "2026-12-26T10:55:56Z",
+   "latest": "2026-12-26T10:08:56Z",
    "fetched": 100,
-   "kept": 9
+   "kept": 2
   },
   "Hacker News/搜索：conjecture": {
    "ok": true,
@@ -1650,28 +1673,32 @@
    "kept": 0
   },
   "媒体采访/大佬动向：按人名搜新闻（数学）": {
-   "ok": true,
-   "latest": "2026-12-26T10:35:59Z",
-   "fetched": 15,
-   "kept": 10
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "媒体采访/大佬动向：按人名搜新闻（物理）": {
-   "ok": true,
-   "latest": "2026-12-26T07:13:00Z",
-   "fetched": 7,
-   "kept": 2
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "媒体采访/大佬动向：按人名搜新闻（AI）": {
-   "ok": true,
-   "latest": "2026-12-26T13:16:00Z",
-   "fetched": 92,
-   "kept": 29
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "媒体采访/大佬动向：按人名搜新闻（生物）": {
-   "ok": true,
-   "latest": "2026-12-26T02:30:00Z",
-   "fetched": 13,
-   "kept": 3
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "博客/Quantum Frontiers（Preskill 所在的加州理工量子所）": {
    "ok": true,
@@ -1752,53 +1779,60 @@
    "kept": 0
   },
   "媒体采访/大佬出事：人名加道歉、撤稿、被查（数学）": {
-   "ok": true,
+   "ok": false,
    "latest": null,
    "fetched": 0,
-   "kept": 0
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "媒体采访/大佬出事：人名加道歉、撤稿、被查（物理）": {
-   "ok": true,
+   "ok": false,
    "latest": null,
    "fetched": 0,
-   "kept": 0
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "媒体采访/大佬出事：人名加道歉、撤稿、被查（AI）": {
-   "ok": true,
-   "latest": "2026-12-25T20:33:45Z",
-   "fetched": 15,
-   "kept": 15
-  },
-  "媒体采访/大佬出事：人名加道歉、撤稿、被查（生物）": {
-   "ok": true,
-   "latest": "2026-12-25T12:12:32Z",
-   "fetched": 5,
-   "kept": 5
-  },
-  "媒体采访/冲突搜索：人名加冲突词（数学）": {
-   "ok": true,
-   "latest": "2026-12-25T04:56:13Z",
-   "fetched": 3,
-   "kept": 1
-  },
-  "媒体采访/冲突搜索：人名加冲突词（物理）": {
-   "ok": true,
+   "ok": false,
    "latest": null,
    "fetched": 0,
-   "kept": 0
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
+  },
+  "媒体采访/大佬出事：人名加道歉、撤稿、被查（生物）": {
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
+  },
+  "媒体采访/冲突搜索：人名加冲突词（数学）": {
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
+  },
+  "媒体采访/冲突搜索：人名加冲突词（物理）": {
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "媒体采访/冲突搜索：人名加冲突词（AI）": {
-   "ok": true,
-   "truncated": true,
-   "latest": "2026-12-26T09:44:00Z",
-   "fetched": 29,
-   "kept": 17
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "媒体采访/冲突搜索：人名加冲突词（生物）": {
-   "ok": true,
-   "latest": "2026-12-25T13:47:27Z",
-   "fetched": 4,
-   "kept": 1
+   "ok": false,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0,
+   "error": "OSError: 新闻搜索全部被拒"
   },
   "播客/苹果播客搜索：重点人物（一）": {
    "ok": true,
