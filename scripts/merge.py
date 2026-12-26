@@ -26,7 +26,7 @@ def quoted(q, text): return all(norm(x) in norm(text) for x in re.split(r"…|\.
 def check(i, now, hours, cand):
     e = [f"缺少 {k}" for k in REQ if not (isinstance(i.get(k), str) and i[k].strip())]
     if e: return e
-    if i["type"] not in ("stance", "news", "proof", "bio", "echo", "move", "clash", "ai"): e.append("type 只能是 stance/news/proof/bio/echo/move/clash/ai")
+    if i["type"] not in ("stance", "news", "proof", "bio", "echo", "move", "clash", "ai", "trouble"): e.append("type 只能是 stance/news/proof/bio/echo/move/clash/ai/trouble")
     if not web(i["url"]): e.append("url 不是网页链接")
     try:
         t = when(i["time"]); a = (now - t).total_seconds() / 3600; day = bool(DAY.fullmatch(i["time"]))
@@ -62,6 +62,7 @@ def people(i): return list({p["name"]: p for n in re.split(r"[,，、（）()]",
 def kind(i):
     """大佬动向里归哪一类。没写 move 的旧条目按类型和平台推断。"""
     if i.get("move"): return i["move"]
+    if i["type"] == "trouble": return "出事"
     if i["type"] == "proof" or (i["type"] == "news" and i["platform"] in ("arXiv", "Hexagon")): return "新论文"
     if i["type"] == "news" and i["platform"] in ("媒体采访", "YouTube"): return "演讲访谈"
     return "表态"
@@ -83,8 +84,8 @@ def titles(items):
         if not i.get("missing"): i.pop("missing", None)
 
 def first(L):
-    """冲突优先：以 24 小时为一段，新的一段在前；同一段里有冲突的排最前。"""
-    now = dt.datetime.now(dt.timezone.utc); return sorted(L, key=lambda i: (int((now - when(i["time"])).total_seconds() // 86400), not i.get("clash"), -when(i["time"]).timestamp()))
+    """以 24 小时为一段，新的一段在前；同一段里大佬出事最前，其次有冲突的。"""
+    now = dt.datetime.now(dt.timezone.utc); return sorted(L, key=lambda i: (int((now - when(i["time"])).total_seconds() // 86400), i["type"] != "trouble", not i.get("clash"), -when(i["time"]).timestamp()))
 def render(feed):
     """生成 read.html：不用脚本就能读的纯文字版，给只会打开链接的 AI 用。"""
     h = lambda s: html.escape(str(s or ""))
@@ -92,7 +93,7 @@ def render(feed):
     tm = lambda s: s + "（只有日期，钟点不明）" if DAY.fullmatch(s) else when(s).astimezone(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     tag = {"claimed": "仅声称", "lean": "Lean 已通过", "expert": "专家已核", "refuted": "有漏洞或已撤回"}
     out = []
-    for k, name in (("move", "大佬动向"), ("stance", "人物表态"), ("clash", "冲突与反常"), ("news", "数学动态"), ("ai", "AI 进展"), ("proof", "AI 证明"), ("bio", "生物学"), ("echo", "旧话印证")):
+    for k, name in (("move", "大佬动向"), ("trouble", "大佬出事"), ("stance", "人物表态"), ("clash", "冲突与反常"), ("news", "数学动态"), ("ai", "AI 进展"), ("proof", "AI 证明"), ("bio", "生物学"), ("echo", "旧话印证")):
         L = first([i for i in feed["items"] if (i.get("star") if k == "move" else i["type"] == k or (k == "clash" and i.get("clash")))]); out.append(f"<h2>{name}（{len(L)} 条）</h2>")
         if not L: out.append("<p>暂无内容。</p>")
         for i in L:
@@ -120,7 +121,7 @@ def render(feed):
     up = f"抓取时间：{tm(feed['updated_at'])}。" if feed["updated_at"] else "还没有抓取过。"
     return ('<!DOCTYPE html>\n<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>数学情报：文字版</title>'
             '<style>body{max-width:720px;margin:24px auto;padding:0 16px;font:16px/1.7 system-ui,sans-serif;overflow-wrap:anywhere}article{border-top:1px solid #ccc}blockquote{margin:0;color:#555}</style></head><body>\n'
-            f'<h1>数学情报：文字版</h1>\n<p>{up}每条写的是原文发布时间，保留最近 7 天。完整数据：<a href="data/feed.json">feed.json</a></p>\n' + "\n".join(out) + "\n</body></html>\n")
+            f'<h1>数学情报：文字版</h1>\n<p>{up}每条写的是原文发布时间，保留最近 7 天，大佬出事留 30 天。完整数据：<a href="data/feed.json">feed.json</a></p>\n' + "\n".join(out) + "\n</body></html>\n")
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
@@ -143,7 +144,7 @@ def main():
     for i in new:
         i["id"] = hashlib.sha1("|".join(key(i)).encode()).hexdigest()[:12]; d[key(i)] = i
         if (w := cand.get(i["url"], {}).get("hours", 0)) > 24: i["hours"] = w  # 来源自己的时间窗，网页“24 小时”按它显示
-    keep = [i for i in d.values() if now - when(i["time"]) <= dt.timedelta(days=a.keep_days)]
+    keep = [i for i in d.values() if now - when(i["time"]) <= dt.timedelta(days=30 if i["type"] == "trouble" else a.keep_days)]  # 大佬出事常有后续，留 30 天
     titles(keep); keep.sort(key=lambda i: when(i["time"]), reverse=True)
     feed = {**feed, "updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": keep}  # 保留 meetings 等其他字段
     f.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"); page.write_text(render(feed), encoding="utf-8")

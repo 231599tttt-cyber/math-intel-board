@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T07:39:57Z",
+ "checked_at": "2026-12-26T13:19:55Z",
  "sources": {
   "博客/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "博客/John Baez": {
    "ok": true,
-   "latest": "2026-12-25T12:00:47Z",
+   "latest": "2026-12-26T12:00:06Z",
    "fetched": 20,
    "kept": 1
   },
@@ -171,9 +171,9 @@
   },
   "博客/John D. Cook": {
    "ok": true,
-   "latest": "2026-12-22T12:42:33Z",
+   "latest": "2026-12-26T13:14:26Z",
    "fetched": 30,
-   "kept": 0
+   "kept": 1
   },
   "博客/Cathy O'Neil（mathbabe）": {
    "ok": true,
@@ -215,7 +215,7 @@
    "ok": true,
    "latest": "2026-12-25T11:08:07Z",
    "fetched": 25,
-   "kept": 1
+   "kept": 0
   },
   "博客/Lean 社区博客": {
    "ok": true,
@@ -227,7 +227,7 @@
    "ok": true,
    "latest": "2026-12-26T01:16:40Z",
    "fetched": 100,
-   "kept": 3
+   "kept": 2
   },
   "博客评论/Frank Calegari 评论区": {
    "ok": true,
@@ -237,15 +237,15 @@
   },
   "博客评论/Gil Kalai 评论区": {
    "ok": true,
-   "latest": "2026-12-25T18:55:19Z",
+   "latest": "2026-12-26T08:37:14Z",
    "fetched": 100,
-   "kept": 2
+   "kept": 3
   },
   "博客评论/John Baez 评论区": {
    "ok": true,
-   "latest": "2026-12-26T03:28:35Z",
+   "latest": "2026-12-26T12:51:41Z",
    "fetched": 100,
-   "kept": 13
+   "kept": 19
   },
   "博客评论/Kevin Buzzard 评论区": {
    "ok": true,
@@ -255,9 +255,9 @@
   },
   "博客评论/Timothy Gowers 评论区": {
    "ok": true,
-   "latest": "2026-12-21T17:01:21Z",
+   "latest": "2026-12-26T08:37:16Z",
    "fetched": 100,
-   "kept": 0
+   "kept": 1
   },
   "博客评论/Igor Pak 评论区": {
    "ok": true,
@@ -273,9 +273,9 @@
   },
   "博客评论/Scott Aaronson 评论区": {
    "ok": true,
-   "latest": "2026-12-26T01:43:33Z",
-   "fetched": 27,
-   "kept": 18
+   "latest": "2026-12-26T12:32:33Z",
+   "fetched": 24,
+   "kept": 16
   },
   "博客评论/Peter Woit 评论区": {
    "ok": true,
@@ -285,9 +285,9 @@
   },
   "博客评论/Proofs and Prompts 评论区": {
    "ok": true,
-   "latest": "2026-12-26T04:50:36Z",
-   "fetched": 35,
-   "kept": 16
+   "latest": "2026-12-26T12:15:30Z",
+   "fetched": 36,
+   "kept": 13
   },
   "博客评论/Computational Complexity 评论区": {
    "ok": true,
@@ -317,7 +317,7 @@
    "ok": true,
    "latest": "2026-12-25T12:35:23Z",
    "fetched": 40,
-   "kept": 1
+   "kept": 0
   },
   "Mathstodon/Petra Schwer": {
    "ok": true,
@@ -345,15 +345,15 @@
   },
   "Mathstodon/John Baez": {
    "ok": true,
-   "latest": "2026-12-25T23:22:37Z",
+   "latest": "2026-12-26T13:09:23Z",
    "fetched": 40,
-   "kept": 8
+   "kept": 7
   },
   "Mathstodon/Antoine Chambert-Loir": {
    "ok": true,
-   "latest": "2026-12-25T22:23:35Z",
+   "latest": "2026-12-26T11:14:58Z",
    "fetched": 40,
-   "kept": 15
+   "kept": 9
   },
   "Mathstodon/Katie Steckles": {
    "ok": true,
@@ -365,7 +365,7 @@
    "ok": true,
    "latest": "2026-12-25T08:45:36Z",
    "fetched": 40,
-   "kept": 1
+   "kept": 0
   },
   "Mathstodon/K. P. Hart": {
    "ok": true,
@@ -519,9 +519,9 @@
   },
   "Mathstodon/话题 #math": {
    "ok": true,
-   "latest": "2026-12-26T07:00:12Z",
+   "latest": "2026-12-26T13:12:05Z",
    "fetched": 80,
-   "kept": 50
+   "kept": 49
   },
   "Mathstodon/话题 #AIforMath": {
    "ok": true,
@@ -533,7 +533,7 @@
    "ok": true,
    "latest": "2026-12-25T13:13:55Z",
    "fetched": 40,
-   "kept": 1
+   "kept": 0
   },
   "Mathstodon/话题 #NumberTheory": {
    "ok": true,
@@ -543,9 +543,9 @@
   },
   "Bluesky/John Baez": {
    "ok": true,
-   "latest": "2026-12-26T00:10:21Z",
+   "latest": "2026-12-26T13:16:11Z",
    "fetched": 99,
-   "kept": 7
+   "kept": 9
   },
   "Bluesky/Steven Strogatz": {
    "ok": true,
@@ -569,7 +569,7 @@
    "ok": true,
    "latest": "2026-12-26T03:04:33Z",
    "fetched": 100,
-   "kept": 2
+   "kept": 1
   },
   "Bluesky/搜索：Terence Tao": {
    "ok": true,
@@ -587,13 +587,13 @@
    "ok": true,
    "latest": "2026-12-25T10:56:10Z",
    "fetched": 100,
-   "kept": 1
+   "kept": 0
   },
   "Bluesky/生物学·搜索：virtual cell AI": {
    "ok": true,
    "latest": "2026-12-25T22:05:51Z",
    "fetched": 90,
-   "kept": 2
+   "kept": 1
   },
   "Bluesky/Francis Su": {
    "ok": true,
@@ -628,7 +628,7 @@
   "Bluesky/Joshua Zelinsky": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-26T04:28:37Z",
+   "latest": "2026-12-26T13:13:17Z",
    "fetched": 100,
    "kept": 100
   },
@@ -682,9 +682,9 @@
   },
   "Bluesky/搜索：Penrose AI": {
    "ok": true,
-   "latest": "2026-12-25T16:03:25Z",
+   "latest": "2026-12-26T09:59:55Z",
    "fetched": 92,
-   "kept": 1
+   "kept": 3
   },
   "Bluesky/搜索：Scholze AI": {
    "ok": true,
@@ -700,9 +700,9 @@
   },
   "Bluesky/Barbara Fantechi": {
    "ok": true,
-   "latest": "2026-12-26T06:50:40Z",
-   "fetched": 74,
-   "kept": 21
+   "latest": "2026-12-26T13:19:49Z",
+   "fetched": 75,
+   "kept": 35
   },
   "Bluesky/Leah Berman": {
    "ok": true,
@@ -712,9 +712,9 @@
   },
   "Bluesky/Jeremy Kun": {
    "ok": true,
-   "latest": "2026-12-25T20:05:01Z",
+   "latest": "2026-12-26T13:08:58Z",
    "fetched": 89,
-   "kept": 3
+   "kept": 13
   },
   "Bluesky/搜索：conjecture proved AI": {
    "ok": true,
@@ -732,13 +732,13 @@
    "ok": true,
    "latest": "2026-12-25T23:49:49Z",
    "fetched": 99,
-   "kept": 8
+   "kept": 6
   },
   "Bluesky/Adam Kucharski": {
    "ok": true,
    "latest": "2026-12-26T07:40:16Z",
-   "fetched": 83,
-   "kept": 0
+   "fetched": 82,
+   "kept": 1
   },
   "Bluesky/Ryan Williams": {
    "ok": true,
@@ -786,19 +786,19 @@
    "ok": true,
    "latest": "2026-12-25T09:39:13Z",
    "fetched": 100,
-   "kept": 1
+   "kept": 0
   },
   "Bluesky/搜索：Riemann hypothesis AI": {
    "ok": true,
-   "latest": "2026-12-26T06:37:00Z",
+   "latest": "2026-12-26T13:16:46Z",
    "fetched": 100,
-   "kept": 3
+   "kept": 7
   },
   "Bluesky/生物学·搜索：protein design AI": {
    "ok": true,
    "latest": "2026-12-25T21:40:49Z",
    "fetched": 94,
-   "kept": 5
+   "kept": 2
   },
   "Bluesky/Kit Yates": {
    "ok": true,
@@ -820,21 +820,21 @@
   },
   "MathOverflow/新问题": {
    "ok": true,
-   "latest": "2026-12-26T05:43:20Z",
+   "latest": "2026-12-26T10:01:04Z",
    "fetched": 100,
-   "kept": 22
+   "kept": 21
   },
   "MathOverflow/新回答": {
    "ok": true,
-   "latest": "2026-12-26T00:37:55Z",
+   "latest": "2026-12-26T11:08:51Z",
    "fetched": 100,
-   "kept": 15
+   "kept": 19
   },
   "MathOverflow/新评论": {
    "ok": true,
-   "latest": "2026-12-26T07:22:06Z",
+   "latest": "2026-12-26T13:13:53Z",
    "fetched": 100,
-   "kept": 80
+   "kept": 74
   },
   "MathOverflow/站务讨论区": {
    "ok": true,
@@ -892,9 +892,9 @@
   },
   "问答论坛/Math.SE：人工智能标签": {
    "ok": true,
-   "latest": "2026-12-26T03:15:08Z",
+   "latest": "2026-12-02T01:35:22Z",
    "fetched": 100,
-   "kept": 1
+   "kept": 0
   },
   "MathOverflow/小泽登高": {
    "ok": true,
@@ -936,7 +936,7 @@
    "ok": true,
    "latest": "2026-12-23T15:00:00Z",
    "fetched": 10,
-   "kept": 2
+   "kept": 1
   },
   "Substack/Michael Harris（Silicon Reckoner）": {
    "ok": true,
@@ -1020,7 +1020,7 @@
    "ok": true,
    "latest": "2026-12-24T00:44:39Z",
    "fetched": 60,
-   "kept": 8
+   "kept": 7
   },
   "arXiv/形式化验证的漏洞": {
    "ok": true,
@@ -1042,9 +1042,10 @@
   },
   "Hexagon/全部新论文": {
    "ok": true,
-   "latest": "2026-12-26T07:38:18Z",
+   "truncated": true,
+   "latest": "2026-12-26T13:08:42Z",
    "fetched": 600,
-   "kept": 570
+   "kept": 600
   },
   "Anonymath/最新论文": {
    "ok": true,
@@ -1055,9 +1056,9 @@
   "论文库/Zenodo：猜想 + AI/Lean": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-26T07:25:19Z",
+   "latest": "2026-12-26T13:20:06Z",
    "fetched": 100,
-   "kept": 100
+   "kept": 99
   },
   "论文库/IACR 密码学预印本（筛 AI、猜想）": {
    "ok": true,
@@ -1080,14 +1081,14 @@
   "GitHub/DeepMind 形式化猜想库": {
    "ok": true,
    "latest": "2026-12-25T20:28:05Z",
-   "fetched": 200,
-   "kept": 153
+   "fetched": 100,
+   "kept": 4
   },
   "GitHub/陶哲轩：优化常数": {
    "ok": true,
-   "latest": "2026-12-25T09:11:40Z",
+   "latest": "2026-12-26T09:19:08Z",
    "fetched": 100,
-   "kept": 20
+   "kept": 70
   },
   "GitHub/陶哲轩：分析 Lean 版": {
    "ok": true,
@@ -1097,27 +1098,27 @@
   },
   "GitHub/Lean 数学库 mathlib4": {
    "ok": true,
-   "latest": "2026-12-26T06:54:16Z",
+   "latest": "2026-12-26T11:50:01Z",
    "fetched": 100,
    "kept": 23
   },
   "GitHub/新仓库：erdos lean": {
    "ok": true,
-   "latest": "2026-12-26T07:39:27Z",
+   "latest": "2026-12-26T13:17:14Z",
    "fetched": 50,
-   "kept": 44
+   "kept": 38
   },
   "GitHub/新仓库：conjecture lean proof": {
    "ok": true,
-   "latest": "2026-12-26T07:27:34Z",
-   "fetched": 44,
-   "kept": 35
+   "latest": "2026-12-26T13:08:59Z",
+   "fetched": 50,
+   "kept": 38
   },
   "GitHub/新仓库：erdos problem proof": {
    "ok": true,
-   "latest": "2026-12-26T07:39:27Z",
-   "fetched": 20,
-   "kept": 8
+   "latest": "2026-12-26T12:35:32Z",
+   "fetched": 24,
+   "kept": 4
   },
   "证明核验/Andrew Sutherland 的 Lean 核验页": {
    "ok": true,
@@ -1132,18 +1133,16 @@
    "kept": 0
   },
   "YouTube/普林斯顿高等研究院 IAS": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-21T13:46:12Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/Fields Institute": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-17T15:02:28Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/Numberphile2": {
    "ok": true,
@@ -1164,11 +1163,10 @@
    "kept": 0
   },
   "YouTube/诺贝尔奖官方频道": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-25T14:00:08Z",
+   "fetched": 15,
+   "kept": 1
   },
   "YouTube/Big Think": {
    "ok": true,
@@ -1177,11 +1175,10 @@
    "kept": 0
   },
   "YouTube/The Diary Of A CEO": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-24T08:00:32Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/海德堡桂冠论坛": {
    "ok": true,
@@ -1190,18 +1187,16 @@
    "kept": 0
   },
   "YouTube/World Science Festival": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-24T20:00:07Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/SAIR": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-21T07:15:12Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/3Blue1Brown": {
    "ok": true,
@@ -1216,11 +1211,10 @@
    "kept": 0
   },
   "YouTube/Breaking Math": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-21T02:16:53Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/Institute of Art and Ideas（彭罗斯常上）": {
    "ok": true,
@@ -1229,18 +1223,16 @@
    "kept": 1
   },
   "YouTube/英国皇家研究所": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-25T12:16:34Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/牛津大学数学系": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-23T16:09:48Z",
+   "fetched": 15,
+   "kept": 1
   },
   "YouTube/Simons Foundation": {
    "ok": true,
@@ -1249,18 +1241,16 @@
    "kept": 0
   },
   "YouTube/Numberphile": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-21T12:07:35Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/Quanta Magazine": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-19T17:23:58Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/Curt Jaimungal（Theories of Everything）": {
    "ok": true,
@@ -1269,18 +1259,16 @@
    "kept": 4
   },
   "YouTube/山崎雅人": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-19T04:05:00Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/Closer To Truth": {
-   "ok": false,
-   "latest": null,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "latest": "2026-12-25T19:30:28Z",
+   "fetched": 15,
+   "kept": 0
   },
   "YouTube/StarTalk": {
    "ok": true,
@@ -1302,7 +1290,7 @@
   },
   "媒体采访/Scientific American（筛 AI、数学）": {
    "ok": true,
-   "latest": "2026-12-25T13:00:00Z",
+   "latest": "2026-12-26T12:00:00Z",
    "fetched": 50,
    "kept": 0
   },
@@ -1338,9 +1326,9 @@
   },
   "媒体采访/The Decoder（AI 科技）": {
    "ok": true,
-   "latest": "2026-12-25T19:35:47Z",
+   "latest": "2026-12-26T11:32:50Z",
    "fetched": 10,
-   "kept": 7
+   "kept": 8
   },
   "媒体采访/Simons Foundation（筛 AI、数学）": {
    "ok": true,
@@ -1351,31 +1339,31 @@
   "媒体采访/新闻搜索：\"Fields Medalist\"": {
    "ok": true,
    "latest": "2026-12-26T03:20:09Z",
-   "fetched": 6,
-   "kept": 6
+   "fetched": 5,
+   "kept": 2
   },
   "媒体采访/新闻搜索：\"Fields Medal\" AI": {
    "ok": true,
    "latest": "2026-12-25T20:32:27Z",
-   "fetched": 5,
-   "kept": 3
+   "fetched": 4,
+   "kept": 2
   },
   "媒体采访/新闻搜索：\"médaille Fields\"": {
    "ok": true,
-   "latest": "2026-12-25T11:13:04Z",
+   "latest": "2026-12-26T10:06:00Z",
    "fetched": 2,
    "kept": 1
   },
   "媒体采访/新闻搜索：菲尔兹奖": {
    "ok": true,
-   "latest": "2026-12-26T04:59:28Z",
-   "fetched": 20,
+   "latest": "2026-12-26T10:35:40Z",
+   "fetched": 17,
    "kept": 5
   },
   "媒体采访/新闻搜索：フィールズ賞": {
    "ok": true,
    "latest": "2026-12-26T03:00:00Z",
-   "fetched": 7,
+   "fetched": 5,
    "kept": 3
   },
   "媒体采访/新闻搜索：日本数学家（一）": {
@@ -1387,50 +1375,50 @@
   "媒体采访/新闻搜索：日本数学家（二）": {
    "ok": true,
    "latest": "2026-12-26T03:00:00Z",
-   "fetched": 7,
-   "kept": 4
+   "fetched": 8,
+   "kept": 5
   },
   "媒体采访/新闻搜索：数学者 AI": {
    "ok": true,
-   "latest": "2026-12-26T03:30:47Z",
+   "latest": "2026-12-26T06:03:53Z",
    "fetched": 39,
-   "kept": 9
+   "kept": 8
   },
   "媒体采访/新闻搜索：日本诺奖得主": {
    "ok": true,
-   "latest": "2026-12-25T22:54:41Z",
-   "fetched": 39,
-   "kept": 29
+   "latest": "2026-12-26T08:35:00Z",
+   "fetched": 40,
+   "kept": 11
   },
   "媒体采访/新闻搜索：日本物理学家": {
    "ok": true,
    "latest": "2026-12-25T11:38:54Z",
-   "fetched": 3,
-   "kept": 1
+   "fetched": 2,
+   "kept": 0
   },
   "媒体采访/生物学·新闻搜索：AI biology": {
    "ok": true,
-   "latest": "2026-12-26T06:30:19Z",
-   "fetched": 59,
-   "kept": 31
+   "latest": "2026-12-26T12:51:00Z",
+   "fetched": 63,
+   "kept": 35
   },
   "媒体采访/生物学·新闻搜索：biology breakthrough": {
    "ok": true,
-   "latest": "2026-12-26T05:04:25Z",
-   "fetched": 10,
-   "kept": 2
+   "latest": "2026-12-26T09:26:15Z",
+   "fetched": 9,
+   "kept": 3
   },
   "媒体采访/新闻搜索：打赌、质疑、课堂实验里的数学家": {
    "ok": true,
-   "latest": "2026-12-25T12:01:54Z",
-   "fetched": 9,
-   "kept": 0
+   "latest": "2026-12-26T09:35:00Z",
+   "fetched": 7,
+   "kept": 1
   },
   "媒体采访/新闻搜索：假引用与 AI 审稿": {
    "ok": true,
-   "latest": "2026-12-24T18:50:35Z",
-   "fetched": 6,
-   "kept": 0
+   "latest": "2026-12-26T12:20:20Z",
+   "fetched": 9,
+   "kept": 5
   },
   "媒体采访/新闻搜索：Pérez-Marco、Pachter、Strogatz、Buzzard、Woit": {
    "ok": true,
@@ -1438,56 +1426,87 @@
    "fetched": 0,
    "kept": 0
   },
+  "媒体采访/大佬出事搜索：诺奖、菲尔兹奖、图灵奖得主": {
+   "ok": true,
+   "latest": "2026-12-26T09:32:14Z",
+   "fetched": 2,
+   "kept": 0
+  },
+  "媒体采访/大佬出事搜索：教授、名校论文造假": {
+   "ok": true,
+   "truncated": true,
+   "latest": "2026-12-26T12:20:20Z",
+   "fetched": 34,
+   "kept": 17
+  },
+  "媒体采访/大佬出事搜索：抢发与署名之争": {
+   "ok": true,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0
+  },
+  "媒体采访/大佬出事搜索：中文": {
+   "ok": true,
+   "latest": "2026-12-26T04:46:41Z",
+   "fetched": 15,
+   "kept": 2
+  },
+  "媒体采访/大佬出事搜索：日文": {
+   "ok": true,
+   "latest": "2026-12-25T10:30:00Z",
+   "fetched": 9,
+   "kept": 1
+  },
   "媒体采访/冲突搜索：诺奖、图灵奖得主谈 AI": {
    "ok": true,
    "latest": "2026-12-26T01:19:07Z",
-   "fetched": 4,
+   "fetched": 3,
    "kept": 0
   },
   "媒体采访/冲突搜索：菲尔兹奖得主与数学家": {
    "ok": true,
    "latest": "2026-12-26T05:00:00Z",
-   "fetched": 15,
+   "fetched": 14,
    "kept": 11
   },
   "媒体采访/冲突搜索：AI 先驱": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-26T06:30:19Z",
-   "fetched": 26,
-   "kept": 25
+   "latest": "2026-12-26T12:36:01Z",
+   "fetched": 22,
+   "kept": 22
   },
   "媒体采访/冲突搜索：中文": {
    "ok": true,
-   "latest": "2026-12-26T05:17:44Z",
-   "fetched": 13,
-   "kept": 12
+   "latest": "2026-12-26T10:30:08Z",
+   "fetched": 15,
+   "kept": 14
   },
   "媒体采访/冲突搜索：日文": {
    "ok": true,
    "latest": "2026-12-26T01:52:47Z",
-   "fetched": 13,
-   "kept": 12
+   "fetched": 12,
+   "kept": 11
   },
   "媒体采访/冲突搜索：法文": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-25T19:45:21Z",
-   "fetched": 31,
-   "kept": 12
+   "latest": "2026-12-26T12:30:00Z",
+   "fetched": 29,
+   "kept": 10
   },
   "媒体采访/冲突搜索：德文": {
    "ok": true,
    "latest": "2026-12-25T17:56:18Z",
-   "fetched": 9,
-   "kept": 8
+   "fetched": 8,
+   "kept": 7
   },
   "媒体采访/冲突搜索：西班牙文": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-25T21:08:00Z",
-   "fetched": 41,
-   "kept": 29
+   "latest": "2026-12-26T11:00:00Z",
+   "fetched": 43,
+   "kept": 30
   },
   "Nature/Nature 期刊与新闻（筛 AI、数学、学术规范）": {
    "ok": false,
@@ -1506,23 +1525,23 @@
    "ok": true,
    "latest": "2026-12-26T04:36:13Z",
    "fetched": 100,
-   "kept": 2
+   "kept": 1
   },
   "Hacker News/搜索：theorem": {
    "ok": true,
-   "latest": "2026-12-26T07:37:35Z",
+   "latest": "2026-12-26T12:45:11Z",
    "fetched": 100,
-   "kept": 29
+   "kept": 32
   },
   "Hacker News/搜索：Lean proof": {
    "ok": true,
    "latest": "2026-12-25T20:15:08Z",
    "fetched": 100,
-   "kept": 1
+   "kept": 0
   },
   "Hacker News/搜索：mathematics": {
    "ok": true,
-   "latest": "2026-12-26T04:36:13Z",
+   "latest": "2026-12-26T10:08:56Z",
    "fetched": 100,
    "kept": 1
   },
@@ -1530,19 +1549,19 @@
    "ok": true,
    "latest": "2026-12-25T13:19:16Z",
    "fetched": 100,
-   "kept": 1
+   "kept": 0
   },
   "Hacker News/搜索：AI math": {
    "ok": true,
-   "latest": "2026-12-26T07:37:35Z",
+   "latest": "2026-12-26T10:55:56Z",
    "fetched": 100,
-   "kept": 10
+   "kept": 9
   },
   "Hacker News/搜索：conjecture": {
    "ok": true,
-   "latest": "2026-12-26T04:36:28Z",
+   "latest": "2026-12-26T12:50:38Z",
    "fetched": 100,
-   "kept": 2
+   "kept": 3
   },
   "Hacker News/搜索：Erdős": {
    "ok": true,
@@ -1552,9 +1571,9 @@
   },
   "LessWrong/最新 100 篇（筛 AI、数学）": {
    "ok": true,
-   "latest": "2026-12-26T07:12:04Z",
+   "latest": "2026-12-26T12:54:15Z",
    "fetched": 100,
-   "kept": 9
+   "kept": 7
   },
   "官方主页/望月新一 最新情報": {
    "ok": true,
@@ -1632,27 +1651,27 @@
   },
   "媒体采访/大佬动向：按人名搜新闻（数学）": {
    "ok": true,
-   "latest": "2026-12-26T07:12:06Z",
-   "fetched": 18,
-   "kept": 9
+   "latest": "2026-12-26T10:35:59Z",
+   "fetched": 15,
+   "kept": 10
   },
   "媒体采访/大佬动向：按人名搜新闻（物理）": {
    "ok": true,
    "latest": "2026-12-26T07:13:00Z",
-   "fetched": 9,
-   "kept": 6
+   "fetched": 7,
+   "kept": 2
   },
   "媒体采访/大佬动向：按人名搜新闻（AI）": {
    "ok": true,
-   "latest": "2026-12-26T06:25:51Z",
-   "fetched": 89,
-   "kept": 41
+   "latest": "2026-12-26T13:16:00Z",
+   "fetched": 92,
+   "kept": 29
   },
   "媒体采访/大佬动向：按人名搜新闻（生物）": {
    "ok": true,
-   "latest": "2026-12-25T20:09:38Z",
-   "fetched": 16,
-   "kept": 4
+   "latest": "2026-12-26T02:30:00Z",
+   "fetched": 13,
+   "kept": 3
   },
   "博客/Quantum Frontiers（Preskill 所在的加州理工量子所）": {
    "ok": true,
@@ -1732,29 +1751,54 @@
    "fetched": 100,
    "kept": 0
   },
+  "媒体采访/大佬出事：人名加道歉、撤稿、被查（数学）": {
+   "ok": true,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0
+  },
+  "媒体采访/大佬出事：人名加道歉、撤稿、被查（物理）": {
+   "ok": true,
+   "latest": null,
+   "fetched": 0,
+   "kept": 0
+  },
+  "媒体采访/大佬出事：人名加道歉、撤稿、被查（AI）": {
+   "ok": true,
+   "latest": "2026-12-25T20:33:45Z",
+   "fetched": 15,
+   "kept": 15
+  },
+  "媒体采访/大佬出事：人名加道歉、撤稿、被查（生物）": {
+   "ok": true,
+   "latest": "2026-12-25T12:12:32Z",
+   "fetched": 5,
+   "kept": 5
+  },
   "媒体采访/冲突搜索：人名加冲突词（数学）": {
    "ok": true,
-   "latest": "2026-12-25T19:54:52Z",
-   "fetched": 153,
-   "kept": 2
+   "latest": "2026-12-25T04:56:13Z",
+   "fetched": 3,
+   "kept": 1
   },
   "媒体采访/冲突搜索：人名加冲突词（物理）": {
    "ok": true,
-   "latest": "2026-12-21T05:00:00Z",
-   "fetched": 151,
+   "latest": null,
+   "fetched": 0,
    "kept": 0
   },
   "媒体采访/冲突搜索：人名加冲突词（AI）": {
    "ok": true,
-   "latest": "2026-12-26T05:10:21Z",
-   "fetched": 98,
-   "kept": 14
+   "truncated": true,
+   "latest": "2026-12-26T09:44:00Z",
+   "fetched": 29,
+   "kept": 17
   },
   "媒体采访/冲突搜索：人名加冲突词（生物）": {
    "ok": true,
    "latest": "2026-12-25T13:47:27Z",
-   "fetched": 41,
-   "kept": 0
+   "fetched": 4,
+   "kept": 1
   },
   "播客/苹果播客搜索：重点人物（一）": {
    "ok": true,
@@ -1765,8 +1809,8 @@
   "播客/苹果播客搜索：重点人物（二）": {
    "ok": true,
    "latest": "2026-12-26T05:30:54Z",
-   "fetched": 5,
-   "kept": 5
+   "fetched": 4,
+   "kept": 4
   },
   "Substack/Gary Marcus": {
    "ok": true,
@@ -1830,9 +1874,9 @@
   },
   "媒体采访/Wired AI": {
    "ok": true,
-   "latest": "2026-12-24T11:00:00Z",
+   "latest": "2026-12-26T10:30:00Z",
    "fetched": 10,
-   "kept": 3
+   "kept": 4
   },
   "媒体采访/New Scientist 科技（筛 AI、数学）": {
    "ok": true,
@@ -1850,13 +1894,13 @@
    "ok": true,
    "latest": "2026-12-24T20:00:57Z",
    "fetched": 25,
-   "kept": 2
+   "kept": 1
   },
   "媒体采访/Futurism（筛冲突）": {
    "ok": true,
-   "latest": "2026-12-25T13:01:00Z",
-   "fetched": 87,
-   "kept": 16
+   "latest": "2026-12-26T12:51:00Z",
+   "fetched": 79,
+   "kept": 18
   },
   "媒体采访/Retraction Watch 撤稿观察": {
    "ok": true,
@@ -1866,9 +1910,9 @@
   },
   "媒体采访/CASRAI 科研诚信新闻（筛 AI、数学）": {
    "ok": true,
-   "latest": "2026-12-26T06:54:00Z",
+   "latest": "2026-12-26T13:07:14Z",
    "fetched": 50,
-   "kept": 15
+   "kept": 7
   },
   "Substack/Paul Krugman（筛 AI）": {
    "ok": true,

@@ -140,14 +140,14 @@ article+h3.sec,h3.sec+article{border-top:1px solid var(--line)}
 <div id="toast" role="status" hidden></div>
 <script>
 const $=id=>document.getElementById(id), KEY='mib-hidden';
-const TABS=[['move','大佬动向'],['meet','会议讲座'],['stance','人物表态'],['clash','冲突与反常'],['news','数学动态'],['ai','AI 进展'],['proof','AI 证明'],['bio','生物学'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
+const TABS=[['move','大佬动向'],['trouble','大佬出事'],['meet','会议讲座'],['stance','人物表态'],['clash','冲突与反常'],['news','数学动态'],['ai','AI 进展'],['proof','AI 证明'],['bio','生物学'],['echo','旧话印证'],['people','人物名单'],['source','来源']];
 const HOURS=[[6,'6 小时'],[12,'12 小时'],[24,'24 小时'],[0,'全部']];
 const VERIFY={claimed:'仅声称',lean:'Lean 已通过',expert:'专家已核',refuted:'有漏洞或已撤回'};
 let meets=[],meetAt=null,roster=[],items=[],sources=[],status={sources:{}},updated=null,timer,hidden=new Set();
-const MOVES=['表态','演讲访谈','新论文','去向','新项目','获奖'];
+const MOVES=['表态','出事','演讲访谈','新论文','去向','新项目','获奖'];
 const inTab=(i,t)=>t==='move'?!!i.star:i.type===t||(t==='clash'&&!!i.clash);
 // 冲突优先：每 24 小时一段，新的一段在前，同一段里有冲突的排最前
-const first=L=>{const d=i=>Math.floor(age(i.time)/24);return[...L].sort((a,b)=>d(a)-d(b)||!!b.clash-!!a.clash||new Date(b.time)-new Date(a.time))};
+const first=L=>{const d=i=>Math.floor(age(i.time)/24);return[...L].sort((a,b)=>d(a)-d(b)||(b.type==='trouble')-(a.type==='trouble')||!!b.clash-!!a.clash||new Date(b.time)-new Date(a.time))};
 const S={tab:'move',platform:'',person:'',kind:'',hours:0,days:7};
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch{}};
@@ -239,7 +239,7 @@ function meetings(){
 }
 function empty(h,p,act){const d=el('div','empty');d.append(el('b','',h),el('p','',p));if(act)d.append(act);return d}
 const platforms=()=>[...new Set([...sources.map(s=>s.platform),...items.map(i=>i.platform)])];
-const go=t=>{if(t==='move')S.hours=0;else if(S.tab==='move')S.hours=24;S.days=7;S.tab=t;S.platform=S.person=S.kind='';render();scrollTo(0,0)};
+const go=t=>{const long=x=>x==='move'||x==='trouble';if(long(t))S.hours=0;else if(long(S.tab))S.hours=24;S.days=7;S.tab=t;S.platform=S.person=S.kind='';render();scrollTo(0,0)};
 function home(s){const a=s.arg;switch(s.kind){
  case'wpcom':return'https://'+a;case'mastodon':return'https://mathstodon.xyz/@'+a;case'mastodon_tag':return'https://mathstodon.xyz/tags/'+a;
  case'bluesky':return'https://bsky.app/profile/'+a;case'bluesky_search':return'https://bsky.app/search?q='+encodeURIComponent(a);
@@ -264,7 +264,7 @@ function peopleList(){return(S.person?[S.person]:['菲尔兹奖得主','物理�
  d.append(h,q);return d})}
 function render(){
  const src=S.tab==='source',ppl=S.tab==='people';
- $('tabs').replaceChildren(...TABS.map(([k,s])=>{const n=k==='meet'?live().filter(inDays).length:k==='source'?sources.length:k==='people'?roster.length:items.filter(i=>inTab(i,k)&&!hidden.has(i.id)&&inTime(i)).length,b=btn('',null,()=>go(k));b.append(el('span','',s),el('span','n',n));b.setAttribute('role','tab');b.setAttribute('aria-selected',k===S.tab);return b}));
+ $('tabs').replaceChildren(...TABS.map(([k,s])=>{const n=k==='meet'?live().filter(inDays).length:k==='source'?sources.length:k==='people'?roster.length:items.filter(i=>inTab(i,k)&&!hidden.has(i.id)&&(k==='trouble'||inTime(i))).length,b=btn('',null,()=>go(k));b.append(el('span','',s),el('span','n',n));b.setAttribute('role','tab');b.setAttribute('aria-selected',k===S.tab);return b}));
  $('kinds').hidden=true;$('filters').hidden=src;$('hours').hidden=src||ppl;$('platform').parentNode.hidden=ppl;
  if(ppl){const C=[...Object.keys(CATS),OTHER];$('person').replaceChildren(...['',...C].map(v=>{const b=btn('',null,()=>{S.person=S.person===v?'':v;render()});b.append(el('span','',v||'全部人物'),el('span','n',v?roster.filter(p=>inCat(p,v)).length:roster.length));b.setAttribute('aria-pressed',S.person===v);return b}));$('title').textContent=S.person?`${S.person}，${roster.filter(p=>inCat(p,S.person)).length} 位`:`盯着 ${roster.length} 位`;$('list').replaceChildren(...peopleList());$('foot').replaceChildren(el('span','','抓取时重点找这些人。他们有了新内容，才会出现在前面几栏。'));return}
  if(src){const auto=sources.filter(s=>s.kind!=='browser'),ok=auto.filter(s=>status.sources[s.platform+'/'+s.name]?.ok).length;
