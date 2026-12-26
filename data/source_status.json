@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T13:29:52Z",
+ "checked_at": "2026-12-26T15:12:56Z",
  "sources": {
   "博客/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -11,7 +11,7 @@
    "ok": true,
    "latest": "2026-12-25T14:08:38Z",
    "fetched": 10,
-   "kept": 1
+   "kept": 0
   },
   "博客/John Baez": {
    "ok": true,
@@ -171,9 +171,9 @@
   },
   "博客/John D. Cook": {
    "ok": true,
-   "latest": "2026-12-26T13:14:26Z",
+   "latest": "2026-12-26T13:39:35Z",
    "fetched": 30,
-   "kept": 1
+   "kept": 2
   },
   "博客/Cathy O'Neil（mathbabe）": {
    "ok": true,
@@ -243,9 +243,9 @@
   },
   "博客评论/John Baez 评论区": {
    "ok": true,
-   "latest": "2026-12-26T13:24:18Z",
+   "latest": "2026-12-26T13:44:30Z",
    "fetched": 100,
-   "kept": 20
+   "kept": 22
   },
   "博客评论/Kevin Buzzard 评论区": {
    "ok": true,
@@ -274,8 +274,8 @@
   "博客评论/Scott Aaronson 评论区": {
    "ok": true,
    "latest": "2026-12-26T12:32:33Z",
-   "fetched": 24,
-   "kept": 16
+   "fetched": 23,
+   "kept": 14
   },
   "博客评论/Peter Woit 评论区": {
    "ok": true,
@@ -286,8 +286,8 @@
   "博客评论/Proofs and Prompts 评论区": {
    "ok": true,
    "latest": "2026-12-26T12:15:30Z",
-   "fetched": 36,
-   "kept": 13
+   "fetched": 28,
+   "kept": 10
   },
   "博客评论/Computational Complexity 评论区": {
    "ok": true,
@@ -347,13 +347,13 @@
    "ok": true,
    "latest": "2026-12-26T13:09:23Z",
    "fetched": 40,
-   "kept": 7
+   "kept": 6
   },
   "Mathstodon/Antoine Chambert-Loir": {
    "ok": true,
    "latest": "2026-12-26T11:14:58Z",
    "fetched": 40,
-   "kept": 9
+   "kept": 3
   },
   "Mathstodon/Katie Steckles": {
    "ok": true,
@@ -519,9 +519,9 @@
   },
   "Mathstodon/话题 #math": {
    "ok": true,
-   "latest": "2026-12-26T13:12:05Z",
+   "latest": "2026-12-26T15:00:00Z",
    "fetched": 80,
-   "kept": 49
+   "kept": 48
   },
   "Mathstodon/话题 #AIforMath": {
    "ok": true,
@@ -543,9 +543,9 @@
   },
   "Bluesky/John Baez": {
    "ok": true,
-   "latest": "2026-12-26T13:28:32Z",
+   "latest": "2026-12-26T14:56:02Z",
    "fetched": 99,
-   "kept": 11
+   "kept": 16
   },
   "Bluesky/Steven Strogatz": {
    "ok": true,
@@ -573,9 +573,9 @@
   },
   "Bluesky/搜索：Terence Tao": {
    "ok": true,
-   "latest": "2026-12-25T16:52:46Z",
+   "latest": "2026-12-26T13:33:13Z",
    "fetched": 100,
-   "kept": 2
+   "kept": 3
   },
   "Bluesky/Terence Tao（陶哲轩）": {
    "ok": true,
@@ -627,10 +627,9 @@
   },
   "Bluesky/Joshua Zelinsky": {
    "ok": true,
-   "truncated": true,
-   "latest": "2026-12-26T13:13:17Z",
+   "latest": "2026-12-26T15:10:32Z",
    "fetched": 100,
-   "kept": 100
+   "kept": 97
   },
   "Bluesky/Kyle Ormsby": {
    "ok": true,
@@ -700,9 +699,9 @@
   },
   "Bluesky/Barbara Fantechi": {
    "ok": true,
-   "latest": "2026-12-26T13:19:49Z",
-   "fetched": 75,
-   "kept": 35
+   "latest": "2026-12-26T13:56:25Z",
+   "fetched": 76,
+   "kept": 34
   },
   "Bluesky/Leah Berman": {
    "ok": true,
@@ -749,7 +748,7 @@
   "Bluesky/Emily M. Bender": {
    "ok": true,
    "latest": "2026-12-24T22:57:05Z",
-   "fetched": 63,
+   "fetched": 62,
    "kept": 0
   },
   "Bluesky/搜索：Hinton warns AI": {
@@ -822,19 +821,19 @@
    "ok": true,
    "latest": "2026-12-26T10:01:04Z",
    "fetched": 100,
-   "kept": 21
+   "kept": 19
   },
   "MathOverflow/新回答": {
    "ok": true,
-   "latest": "2026-12-26T11:08:51Z",
+   "latest": "2026-12-26T14:31:28Z",
    "fetched": 100,
-   "kept": 19
+   "kept": 20
   },
   "MathOverflow/新评论": {
    "ok": true,
-   "latest": "2026-12-26T13:13:53Z",
+   "latest": "2026-12-26T15:05:03Z",
    "fetched": 100,
-   "kept": 74
+   "kept": 67
   },
   "MathOverflow/站务讨论区": {
    "ok": true,
@@ -936,7 +935,7 @@
    "ok": true,
    "latest": "2026-12-23T15:00:00Z",
    "fetched": 10,
-   "kept": 1
+   "kept": 0
   },
   "Substack/Michael Harris（Silicon Reckoner）": {
    "ok": true,
@@ -1020,7 +1019,7 @@
    "ok": true,
    "latest": "2026-12-24T00:44:39Z",
    "fetched": 60,
-   "kept": 7
+   "kept": 6
   },
   "arXiv/形式化验证的漏洞": {
    "ok": true,
@@ -1042,9 +1041,10 @@
   },
   "Hexagon/全部新论文": {
    "ok": true,
-   "latest": "2026-12-26T13:23:32Z",
+   "truncated": true,
+   "latest": "2026-12-26T15:08:33Z",
    "fetched": 600,
-   "kept": 596
+   "kept": 600
   },
   "Anonymath/最新论文": {
    "ok": true,
@@ -1055,7 +1055,7 @@
   "论文库/Zenodo：猜想 + AI/Lean": {
    "ok": true,
    "truncated": true,
-   "latest": "2026-12-26T13:29:17Z",
+   "latest": "2026-12-26T15:07:35Z",
    "fetched": 100,
    "kept": 100
   },
@@ -1087,7 +1087,7 @@
    "ok": true,
    "latest": "2026-12-26T09:19:08Z",
    "fetched": 100,
-   "kept": 70
+   "kept": 69
   },
   "GitHub/陶哲轩：分析 Lean 版": {
    "ok": true,
@@ -1097,21 +1097,21 @@
   },
   "GitHub/Lean 数学库 mathlib4": {
    "ok": true,
-   "latest": "2026-12-26T11:50:01Z",
+   "latest": "2026-12-26T13:37:55Z",
    "fetched": 100,
    "kept": 23
   },
   "GitHub/新仓库：erdos lean": {
    "ok": true,
-   "latest": "2026-12-26T13:17:14Z",
+   "latest": "2026-12-26T14:25:32Z",
    "fetched": 50,
-   "kept": 38
+   "kept": 34
   },
   "GitHub/新仓库：conjecture lean proof": {
    "ok": true,
-   "latest": "2026-12-26T13:09:15Z",
+   "latest": "2026-12-26T14:33:25Z",
    "fetched": 50,
-   "kept": 38
+   "kept": 37
   },
   "GitHub/新仓库：erdos problem proof": {
    "ok": true,
@@ -1253,7 +1253,7 @@
   },
   "YouTube/Curt Jaimungal（Theories of Everything）": {
    "ok": true,
-   "latest": "2026-12-25T14:00:28Z",
+   "latest": "2026-12-26T14:01:01Z",
    "fetched": 15,
    "kept": 4
   },
@@ -1325,7 +1325,7 @@
   },
   "媒体采访/The Decoder（AI 科技）": {
    "ok": true,
-   "latest": "2026-12-26T11:32:50Z",
+   "latest": "2026-12-26T13:36:24Z",
    "fetched": 10,
    "kept": 8
   },
@@ -1540,9 +1540,9 @@
   },
   "问答论坛/Lobsters 数学": {
    "ok": true,
-   "latest": "2026-12-24T22:50:33Z",
+   "latest": "2026-12-26T15:02:29Z",
    "fetched": 25,
-   "kept": 0
+   "kept": 1
   },
   "Hacker News/搜索：mathematician": {
    "ok": true,
@@ -1552,15 +1552,15 @@
   },
   "Hacker News/搜索：theorem": {
    "ok": true,
-   "latest": "2026-12-26T12:45:11Z",
+   "latest": "2026-12-26T15:10:46Z",
    "fetched": 100,
-   "kept": 32
+   "kept": 21
   },
   "Hacker News/搜索：Lean proof": {
    "ok": true,
    "latest": "2026-12-25T20:15:08Z",
    "fetched": 100,
-   "kept": 0
+   "kept": 1
   },
   "Hacker News/搜索：mathematics": {
    "ok": true,
@@ -1570,7 +1570,7 @@
   },
   "Hacker News/搜索：Terence Tao": {
    "ok": true,
-   "latest": "2026-12-25T13:19:16Z",
+   "latest": "2026-12-24T14:01:20Z",
    "fetched": 100,
    "kept": 0
   },
@@ -1756,9 +1756,9 @@
   },
   "Physics and Prompts/全部文章（取作者全名）": {
    "ok": true,
-   "latest": "2026-12-23T14:00:00Z",
-   "fetched": 1,
-   "kept": 1
+   "latest": null,
+   "fetched": 0,
+   "kept": 0
   },
   "Ill-Posed/全部文章（取原作者和原文链接）": {
    "ok": true,
@@ -1890,7 +1890,7 @@
   },
   "博客/Andrew Gelman": {
    "ok": true,
-   "latest": "2026-12-25T14:35:42Z",
+   "latest": "2026-12-26T14:42:29Z",
    "fetched": 50,
    "kept": 1
   },
@@ -1932,7 +1932,7 @@
   },
   "媒体采访/Futurism（筛冲突）": {
    "ok": true,
-   "latest": "2026-12-26T12:51:00Z",
+   "latest": "2026-12-26T14:50:00Z",
    "fetched": 79,
    "kept": 18
   },
@@ -1944,7 +1944,7 @@
   },
   "媒体采访/CASRAI 科研诚信新闻（筛 AI、数学）": {
    "ok": true,
-   "latest": "2026-12-26T13:07:14Z",
+   "latest": "2026-12-26T14:53:06Z",
    "fetched": 50,
    "kept": 7
   },

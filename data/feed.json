@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-26T13:32:26Z",
+  "updated_at": "2026-12-26T15:15:49Z",
   "items": [
+    {
+      "type": "proof",
+      "verify": "claimed",
+      "person": "Obayda Julien Assaad",
+      "role": "论文投稿人，单位未查到",
+      "platform": "Hexagon",
+      "title_zh": "本来想证明它，结果 ChatGPT 找到反例：1973 年统计学名著里就讨论过的“U 猜想”被宣布不成立",
+      "summary_zh": "猜想说，两个由正态随机数算出来的多项式，只要互相独立，就一定能拆成各用各的变量。作者原本想证明它，和 ChatGPT 反复讨论后开始怀疑猜想本身，反例由 ChatGPT 提出。论文只有一页，作者标明全部内容自己都看懂了，但还没有专家核对。",
+      "text_en": "We give a counterexample of degrees four and three.",
+      "url": "https://hexagonmath.org/2612.08442",
+      "time": "2026-12-26T15:08:14Z",
+      "time_source": "接口",
+      "numbers": "反例是一个 4 次和一个 3 次多项式；论文 1 页",
+      "conflict_zh": "人想证明它对，AI 却给出了它错的例子",
+      "id": "1f1704186aeb",
+      "person_title": "论文投稿人，单位未查到"
+    },
+    {
+      "type": "proof",
+      "verify": "lean",
+      "person": "hzyhhzy",
+      "role": "GitHub 用户，真实姓名未核",
+      "platform": "MathOverflow",
+      "title_zh": "有一种“超级无穷大”，被宣布根本不可能存在：AI 协助，电脑验证已通过",
+      "summary_zh": "它叫“伯克利基数”，是集合论里最强的一类无穷大假设。12 月 26 日有人在 GitHub 公开证明，说在不用选择公理的标准公理体系里，连一个都不能有。集合论学者 Taranovsky 用 AI 检查后说，验证代码能跑通，命题写法看起来也没问题。作者自己标明这是研究草稿，等待别人独立审查。",
+      "text_en": "The existence of a Berkeley cardinal in ZF appears to have been ruled out today.",
+      "url": "https://mathoverflow.net/a/520013",
+      "time": "2026-12-26T14:31:28Z",
+      "time_source": "接口",
+      "numbers": "从“最多一个”到“一个都没有”，当天就推进完",
+      "conflict_zh": "数学家认真研究的一种无穷大，被宣布本身就自相矛盾",
+      "id": "58ccc3a4219d",
+      "hours": 48,
+      "person_title": "GitHub 用户，真实姓名未核"
+    },
     {
       "type": "stance",
       "person": "John Baez",
@@ -5204,80 +5239,11 @@
       "person_title": "普渡大学"
     },
     {
-      "type": "stance",
-      "person": "Terence Tao",
-      "platform": "博客评论",
-      "title_zh": "菲尔兹奖得主陶哲轩：不妨把一大部分用 AI 攻难题的力气，转去把已有的证明讲明白",
-      "summary_zh": "他说，讲解类工作不太需要抢先：两本微积分教材可以并存，各有读者。他也希望，证明变得极其便宜之后，学界对“谁最先”的执着会慢慢减弱。",
-      "text_en": "I would not object if a significant fraction of the current efforts to use AI to solve open problems were redirected to instead provide motivated explanations for results that were already proven.",
-      "url": "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/comment-page-1/#comment-700718",
-      "time": "2026-12-19T15:08:54Z",
-      "time_source": "接口",
-      "id": "2668d97f26f7",
-      "conflict_zh": "大家抢着攻难题，他劝人去讲明白旧证明",
-      "missing": {
-        "硬数字": "原文没有给出关键数字"
-      },
-      "person_title": "菲尔兹奖得主（2006）",
-      "star": "表态",
-      "fields": true
-    },
-    {
-      "type": "stance",
-      "person": "David Madore（Gro-Tsen）",
-      "platform": "MathOverflow",
-      "title_zh": "Madore：千禧年大奖助长了抢先之争；这笔钱不如拿去设博士后，专门把 AI 证明改写成人话",
-      "summary_zh": "他认为，把数学难题当成奖杯悬赏，是造成眼下“有毒的优先权竞赛”的原因之一。",
-      "text_en": "this whole concept of putting up awards on mathematical problems like they are some kind of trophy to be hunted is part of what got us in the present noxious race for priority",
-      "url": "https://mathoverflow.net/posts/comments/1357357",
-      "time": "2026-12-19T14:57:42Z",
-      "time_source": "接口",
-      "id": "ddd55397e04f",
-      "conflict_zh": "百万大奖本想鼓励数学，他说反而助长抢先",
-      "missing": {
-        "硬数字": "原文没有给出关键数字",
-        "头衔": "原文页没写单位或头衔"
-      }
-    },
-    {
-      "type": "proof",
-      "person": "Luis Dieulefait, Nuno Freitas",
-      "platform": "Hexagon",
-      "title_zh": "Dieulefait 与 Freitas 借助 ChatGPT 回答表示论难题：潜在晶体表示都是潜在可对角化的",
-      "summary_zh": "问题由 Barnet-Lamb、Gee、Geraghty 和 Taylor 提出。若成立，朗兰兹纲领里常用的自守提升定理可以换成更容易检验的条件。论文主要由 AI 写成，作者称理解部分内容。",
-      "text_en": "This answers a question of Barnet-Lamb, Gee, Geraghty and Taylor.",
-      "url": "https://hexagonmath.org/2612.04350",
-      "time": "2026-12-19T14:08:47Z",
-      "time_source": "接口",
-      "verify": "claimed",
-      "id": "6c85eac70da2",
-      "conflict_zh": "难题答了，作者只理解部分内容",
-      "missing": {
-        "硬数字": "原文没有给出关键数字",
-        "头衔": "原文页没写单位或头衔"
-      }
-    },
-    {
-      "type": "stance",
-      "person": "加藤文元（Fumiharu Kato）",
-      "platform": "博客",
-      "title_zh": "加藤文元：到 2027 年底，今天的主要未解难题可能大多被解决；数学会迎来一次“死与再生”",
-      "summary_zh": "他说的“死”，是指旧的研究方式走到尽头，不是数学消失。他最担心博士生和年轻人：成果越来越多，培养人的位置却可能越来越少。他呼吁资深数学家马上去筹计算资源的钱，并支撑年轻人慢慢成长的时间。",
-      "text_en": "2027年末までには、今我々が主要な未解決問題だと思っているものは、あらかた解かれてしまっていてもおかしくはない。",
-      "url": "https://note.com/katobungen/n/n28db2f5f4b15",
-      "time": "2026-12-19T13:34:06Z",
-      "time_source": "接口",
-      "id": "3cbb699745a8",
-      "numbers": "2027 年底",
-      "conflict_zh": "成果越来越多，培养年轻人的位置却可能越来越少",
-      "person_title": "ZEN 大学教授，东京工业大学名誉教授"
-    },
-    {
       "type": "trouble",
       "person": "David Baker",
       "platform": "媒体采访",
       "title_zh": "诺贝尔化学奖得主贝克道歉：自查 200 多篇论文，又找出 3 篇有疑点，“我承担全部责任”",
-      "summary_zh": "一家公司用 AI 扫了一百多万篇论文，点出 500 篇有问题，其中一篇是贝克今年 5 月的《自然》论文：两张图里的数字像是电脑随机生成的。贝克 12 月 12 日道歉，17 日公布自查结果，又多出 3 篇。他还没解释这些数字怎么进了论文。报道也说明，现有发现分不清是失误还是造假。",
+      "summary_zh": "一家公司用 AI 扫了一百多万篇论文，点出 500 篇有问题，其中一篇是贝克今年 5 月的《自然》论文：两张图里的数字像是电脑随机生成的。贝克 12 月 12 日道歉，17 日公布自查结果，又多出 3 篇。《自然》12 月 21 日在论文页加了说明，正在调查数据是否可靠（第一财经 12 月 22 日报道）。他还没解释这些数字怎么进了论文。报道也说明，现有发现分不清是失误还是造假。",
       "text_en": "As senior author I take full responsibility for these inaccuracies.",
       "url": "https://www.geekwire.com/2026/uw-nobel-laureate-david-baker-identifies-3-additional-papers-with-potentially-concerning-data/",
       "time": "2026-12-19T03:58:50Z",
