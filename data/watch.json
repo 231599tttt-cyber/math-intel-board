@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-25T23:25:56Z",
+ "checked_at": "2026-12-26T03:19:08Z",
  "hours": 72,
  "sources": 24,
  "errors": [
-  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
+  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
   {
@@ -193,24 +193,6 @@
    "author": "Proofs Prompts",
    "title": "Who turned mathematics into a benchmark?",
    "url": "https://proofsandprompts.com/2026/12/23/who-turned-mathematics-into-a-benchmark/",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Constant-thin perfect matchings",
-   "url": "https://anonymath.ai/papers/BAQA0FGD4FQG",
-   "first_seen": "2026-12-23T20:01:16Z"
-  },
-  {
-   "time": "2026-12-23",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Logarithmic distortion for ordinal matching",
-   "url": "https://anonymath.ai/papers/EFD6MAE9N651",
    "first_seen": "2026-12-23T20:01:16Z"
   }
  ]
