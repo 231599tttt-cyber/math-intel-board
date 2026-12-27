@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T23:48:14Z",
+ "checked_at": "2026-12-27T02:55:22Z",
  "hours": 72,
  "sources": 22,
  "errors": [
@@ -148,24 +148,6 @@
    "author": "",
    "title": "数学の摩天楼とAIの道具箱――ブリコラージュ数学の創造性",
    "url": "https://note.com/katobungen/n/n860a7e4a27cb",
-   "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Sharp Bounds for Approximate Locally Decodable Codes via Gaussian Estimation",
-   "url": "https://anonymath.ai/papers/DWZ3J0NEYZFS",
-   "first_seen": "2026-12-24T14:09:37Z"
-  },
-  {
-   "time": "2026-12-24",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "The Degree of Generalized Verschiebung in Arbitrary Rank and Genus",
-   "url": "https://anonymath.ai/papers/ZFXBVAAANW2A",
    "first_seen": "2026-12-24T14:09:37Z"
   }
  ]
