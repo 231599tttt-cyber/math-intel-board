@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T16:54:59Z",
+ "checked_at": "2026-12-27T21:23:00Z",
  "hours": 72,
  "sources": 22,
  "errors": [
@@ -7,58 +7,85 @@
  ],
  "items": [
   {
-   "time": "2026-12-27T09:11:01Z",
+   "time": "2026-12-27T20:49:32Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "MAINTENANCE: #1076 (43a) answered the 24 Dec request; registration verified here",
-   "url": "https://github.com/teorth/optimizationproblems/commit/3a1c46523fec3fe3985b1258975117cf6cc8ba9e",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "author": "Terence Tao",
+   "title": "MAINTENANCE: record 27 Dec decisions on #1076 (merged unmarked) and 113a/113b (assigned as filed)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/cf8f9a10cc317af6b0da7387edc5b7a068c6388b",
+   "first_seen": "2026-12-27T21:23:00Z"
   },
   {
-   "time": "2026-12-27T09:09:11Z",
+   "time": "2026-12-27T20:49:15Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "MAINTENANCE: record the 27 Dec scheduled pass",
-   "url": "https://github.com/teorth/optimizationproblems/commit/136546f22de7cbc3c3bec2155112bc833de01814",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "author": "Terence Tao",
+   "title": "Merge #1542: 113b three-dimensional random Euclidean minimum matching constant (new page)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/da105119c26fbb5a66a5e941943fd84dcb088794",
+   "first_seen": "2026-12-27T21:23:00Z"
   },
   {
-   "time": "2026-12-27T09:05:52Z",
+   "time": "2026-12-27T20:48:59Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "Merge #1570: 116a upper bound < 1.450787584121* ([Col2026-116a])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/57ba1167b443e45f28a266d6eec8f9d638dd11cb",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "author": "Terence Tao",
+   "title": "Merge #1565: 113a planar random Euclidean minimum matching constant (new page)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/d2f778486ee3ea80992316265ca18ad24ccd2128",
+   "first_seen": "2026-12-27T21:23:00Z"
   },
   {
-   "time": "2026-12-27T09:04:25Z",
+   "time": "2026-12-27T20:48:24Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Theo Coleman",
-   "title": "Improve C_116a Lieb-Oxford upper bound to < 1.450787584121* [Col2026-116a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/2b67ae7e4eb190171575073c2f923c530fda3240",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "author": "Terence Tao",
+   "title": "Merge #1076: Merge #1076: 43a lower bound sqrt(3)/2 [Bar2026-43a], marker cleared",
+   "url": "https://github.com/teorth/optimizationproblems/commit/c2a8c8f8ede474fc29179250d7f0b7771fc50591",
+   "first_seen": "2026-12-27T21:23:00Z"
   },
   {
-   "time": "2026-12-27T09:00:05Z",
+   "time": "2026-12-27T20:44:28Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "progress.md: restore newest-first order at the head after 21 merges",
-   "url": "https://github.com/teorth/optimizationproblems/commit/81eed0a42cb89b62c30a4f3711a2b7225d2bd43a",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "author": "Terence Tao",
+   "title": "110a: record T. Raso's independent replay of S(7) >= 6 [Roe26HC] (#1423); marker kept",
+   "url": "https://github.com/teorth/optimizationproblems/commit/079e879731010d4499027f8b971628afe5587557",
+   "first_seen": "2026-12-27T21:23:00Z"
   },
   {
-   "time": "2026-12-27T08:58:17Z",
+   "time": "2026-12-27T20:42:03Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "Merge #1569: 22c certified upper row 32.7429346244* ([Back2026-22c])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/e80348040bec1d1740738bf68bfb129f2e526be0",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "author": "Terence Tao",
+   "title": "Merge #1581: 41a 250-digit lower bound 2.219531668871...* [Pin2026-41a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/51cbe1604ac27f9520e4b6f80f481bb08caccbc9",
+   "first_seen": "2026-12-27T21:23:00Z"
+  },
+  {
+   "time": "2026-12-27T20:40:39Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "data: 738 Lean (formal-conjectures links PALOMAR-2026-12-19-000233)",
+   "url": "https://github.com/teorth/erdosproblems/commit/fac8a9364436832f5be0871e15c2ae942b1214ac",
+   "first_seen": "2026-12-27T21:23:00Z"
+  },
+  {
+   "time": "2026-12-27T17:40:37Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Aleksei Voskresenskii",
+   "title": "Problem 161: note Palomar-registered Lean 4 formalization of part (ii) and t != 3",
+   "url": "https://github.com/teorth/erdosproblems/commit/65c4a1b22a862551c5ea83d72159811a9a7fea14",
+   "first_seen": "2026-12-27T21:23:00Z"
+  },
+  {
+   "time": "2026-12-27T15:31:29Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Stackcalw",
+   "title": "Link Erdős problem 358 to OEIS A054845",
+   "url": "https://github.com/teorth/erdosproblems/commit/f805829f4b0fce53aac6f2944ebbc0c0efafdb19",
+   "first_seen": "2026-12-27T21:23:00Z"
   },
   {
    "time": "2026-12-27T06:53:23Z",
@@ -68,6 +95,15 @@
    "title": "Add December 25 mathematics manuscripts and Lean formalizations",
    "url": "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
    "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27T03:28:05Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdős problem 813 to OEIS A404139",
+   "url": "https://github.com/teorth/erdosproblems/commit/a91f35d50f88f77ef2fd698968a0141858cd9a8d",
+   "first_seen": "2026-12-27T21:23:00Z"
   },
   {
    "time": "2026-12-27",
@@ -142,33 +178,6 @@
    "first_seen": "2026-12-26T20:21:08Z"
   },
   {
-   "time": "2026-12-25T19:43:23Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Juan Rusakiewicz Serna",
-   "title": "Problem 1176: record Lean 4 formalization (PALOMAR-2026-12-25-000081 v2)",
-   "url": "https://github.com/teorth/erdosproblems/commit/fe73bac168835928bd0ac88272b984c2cb83a0af",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-25T15:53:12Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Sangyoon Kwon",
-   "title": "Problem 1002: record Palomar-registered Lean 4 formalization",
-   "url": "https://github.com/teorth/erdosproblems/commit/a11148ca9dd5bf91f57496b25a6b058c1dee13b2",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-25T15:48:01Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "jmepitt84",
-   "title": "Problem 434: link A002620, A130518, A130519, A130520",
-   "url": "https://github.com/teorth/erdosproblems/commit/89b3f42e717ef50a0b7757592398e7dc59bb4987",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
    "time": "2026-12-25T11:08:07Z",
    "platform": "博客",
    "source": "加藤文元（note）",
@@ -176,15 +185,6 @@
    "title": "IUT理論はいかにしてabc予想を証明しようとしているか（5）楕円曲線の退化をqで測る",
    "url": "https://note.com/katobungen/n/n66b021488a51",
    "first_seen": "2026-12-25T12:41:45Z"
-  },
-  {
-   "time": "2026-12-25T09:07:37Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Taksh Kothari",
-   "title": "Keep the current page when an invalid page size is committed",
-   "url": "https://github.com/teorth/erdosproblems/commit/4b1c1952048b5c7cd9bd248fdf1c278b9ed2d9e6",
-   "first_seen": "2026-12-26T20:21:08Z"
   }
  ]
 }
