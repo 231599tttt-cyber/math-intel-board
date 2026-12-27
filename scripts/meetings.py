@@ -5,18 +5,18 @@
   calendars 机构自己的日历接口，自动读。只认“主讲人”栏或标题里的主讲人全名；简介里提到名字不算，列进 leads 等人看。
   podcasts  播客自己的 RSS，标题写明嘉宾是谁才算。
   watch     人工打开过主办方页面、核实过的活动。脚本每次重新打开原页，checks 里的字还都在才保留。
-窗口：未来 30 天 + 结束不到 48 小时。时间一律带时区；主办方没写钟点的只写日期。"""
+窗口：未来 30 天 + 近 4 天刚结束的；人工核实过的日本场次（要提前登记）提前 70 天就列。在日本办的标 japan。时间一律带时区；主办方没写钟点的只写日期。"""
 import argparse, concurrent.futures as cf, datetime as dt, hashlib, html, json, pathlib, re, sys, time
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import fetch_candidates as f
 
 SRC = json.loads((f.DATA / "meeting_sources.json").read_text(encoding="utf-8"))
-NOW = dt.datetime.now(f.UTC); AHEAD, BACK = dt.timedelta(days=30), dt.timedelta(hours=48)
+NOW = dt.datetime.now(f.UTC); AHEAD, BACK, JPAHEAD = dt.timedelta(days=30), dt.timedelta(days=4), dt.timedelta(days=70)
 D0, D1 = (NOW - BACK).date().isoformat(), (NOW + AHEAD + dt.timedelta(days=1)).date().isoformat()
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36"}
 
 # ---- 认人：必须是全名。只写姓的不算（“Mumford”多半是数学概念）
-P = {p["name"]: p for p in f.PEOPLE if p.get("star")}
+P = {p["name"]: p for p in f.PEOPLE if p.get("star") and not (p.get("tier") == 2 and p.get("q"))}
 for x in SRC["people"]: P[x["name"]] = {**next((p for p in f.PEOPLE if p["name"] == x["name"]), {}), **x}
 NAMES = {n.lower(): p for p in P.values() for n in [p["name"], p.get("zh"), *p.get("alias", [])] if n and (not n.isascii() or " " in n)}
 def norm(s):
@@ -29,7 +29,7 @@ def who(names, context=""):
     out = []
     for n in names:
         for part in re.split(r"[;、]| and | & |,(?=\s*\w+\s+\w)", n):
-            p = NAMES.get(norm(part)) or NAMES.get(norm(n))
+            p = NAMES.get(norm(part)) or NAMES.get(norm(n)) or (None if part.isascii() else NAMES.get(re.sub(r"\s|先生|教授|氏$", "", norm(part))))  # “大栗 博司 教授”
             if p and p not in out and (p["name"] not in AMBIG or re.search(AMBIG[p["name"]], context, re.I)): out.append(p)
     return out
 FULL = re.compile("|".join(rf"\b{re.escape(n)}\b" if n.isascii() else re.escape(n) for n in sorted(NAMES, key=len, reverse=True)), re.I)
@@ -42,6 +42,7 @@ def in_title(s, context=""):
         out.append(m[0])
     return who(out, context)
 
+JAPAN = re.compile(r"日本|東京|东京|京都|大阪|名古屋|仙台|札幌|福岡|福冈|筑波|つくば|横浜|横滨|神戸|神户|広島|广岛|冲绳|沖縄|和光|軽井沢|\b(?:Japan|Tokyo|Kyoto|Osaka|Nagoya|Sendai|Tsukuba|Okinawa|Kashiwa|Hongo|Komaba|RIKEN|OIST|KEK|IPMU)\b", re.I)
 KIND = [("播客访谈", r"podcast|interview|播客|访谈"), ("圆桌对谈", r"panel|round ?table|conversation|fireside|dialog|圆桌|对谈"), ("获奖/纪念讲座", r"prize lecture|memorial|award|inaugural|leçon inaugurale|gibbs|noether|abel lecture|获奖|纪念|就职"),
         ("公开演讲", r"public (?:lecture|talk)|公开|grand public"), ("暑期/冬季学校", r"school|école|学校"), ("研讨会/工作坊", r"workshop|conference|symposium|congress|colloque|meeting|会议|论坛"), ("讲座/报告", r"")]
 kind = lambda s: next(k for k, rx in KIND if re.search(rx, s, re.I))
@@ -134,7 +135,7 @@ def t_of(s, last=False): d = f.parse(s); return d + dt.timedelta(days=1) if last
 def finish(r):
     """统一成网页用的字段；不在时间窗里的返回 None。"""
     a = t_of(r["start"]); b = t_of(r["end"], True) if r.get("end") else (a + dt.timedelta(days=1) if DAY.fullmatch(r["start"]) else a + dt.timedelta(hours=0 if r.get("released") else 1.5))
-    if a > NOW + AHEAD or b < NOW - BACK: return None
+    if a > NOW + (JPAHEAD if r.get("japan") else AHEAD) or b < NOW - BACK: return None
     ps = r["people"]; hay = r["title"] + " " + r.get("text", "")
     lab = lambda p: (p.get("zh") or p["name"]); why = r.get("why_zh") or f"{'、'.join(lab(p) for p in ps)}本人{'做客' if r.get('released') else '主讲'}。" + "；".join(p["title"] for p in ps)
     out = dict(type="meeting", kind=r.get("kind") or kind(r["title"]), title=r["title"], title_zh=r.get("title_zh", ""), person=", ".join(p["name"] for p in ps),
@@ -144,6 +145,8 @@ def finish(r):
     for a_, b_ in (("evidence", "time_evidence"), ("access", "access"), ("series", "series"), ("recheck", "recheck")):
         if r.get(a_): out[b_] = r[a_]
     if any("fields" in p for p in ps): out["fields"] = True
+    if any(p.get("jp") for p in ps): out["jp"] = True
+    if r.get("japan") or out["tz"] == "Asia/Tokyo" and "线上" not in out["place"][:2] or JAPAN.search(out["place"] + " " + out["org"]): out["japan"] = True
     if any("prize" in p for p in ps): out["prize"] = True
     out["id"] = hashlib.sha1(f"meeting|{r['url']}|{r['start']}".encode()).hexdigest()[:12]; return out
 def dedupe(L):

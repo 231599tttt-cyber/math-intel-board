@@ -1,5 +1,5 @@
 """按 data/sources.json 逐个来源抓取近 N 小时的候选内容（仅标准库）。
-用法: python scripts/fetch_candidates.py --hours 24 --out candidates.json
+用法: python scripts/fetch_candidates.py --hours 48 --out candidates.json
       同时写出 <out 同名>.md：已去掉旧条目和杂讯、重点人物排最前的精简清单，先读它
       python scripts/fetch_candidates.py --check        只测接口，不输出候选
 只采用平台自带的发布时间。结果是待筛选候选，不改动 data/feed.json。
@@ -24,10 +24,12 @@ WORDS = '(disagrees OR criticizes OR wrong OR "not intelligence" OR surrender OR
 # 大佬出事：论文被查、道歉、撤稿、被调查、辞职、被起诉、抢发。和 WORDS2 配套
 TROUBLE = re.compile(r"apolog|\bsorry\b|retract|withdr[ae]w|misconduct|plagiari|fabricat|falsif|fak(?:e|ed|ing)\b|manipulat|PubPeer|sleuth|investigat|\bprobe|allegation|alleged|accus|under fire|scrutin|scandal|controvers|backlash|resign|steps? down|stepping down|ousted|fired|sacked|suspend|lawsuit|\bsue[sd]?\b|stripped|scoop|beat(?:en)? to|credit dispute|priority dispute|道歉|致歉|撤稿|造假|不端|抄袭|被查|调查|辞职|起诉|抢先|抢发|争议|謝罪|撤回|捏造|改ざん|盗用|辞任|疑惑", re.I)
 WORDS2 = '(apologizes OR apology OR retraction OR retracted OR misconduct OR plagiarism OR fabricated OR investigation OR accused OR resigns OR lawsuit OR scooped)'
+# 日本媒体的综合订阅源：科学、学者、学术规范、AI 研究才留，社会新闻不要
+JPSCI = re.compile(r"数学|物理学|科学者|研究者|研究チーム|研究グループ|教授|学者|博士|ノーベル|フィールズ|文化勲章|予想|定理|素数|円周率|量子|宇宙|素粒子|ブラックホール|論文|Nature|Science誌|捏造|改ざん|研究不正|撤回|人工知能|ＡＩ|(?<![A-Za-z])AI(?![A-Za-z])|世界初|発見|解明", re.I)
 class Any:  # 几条规则命中一条就留
     def __init__(s, *rx): s.rx = rx
     def search(s, t): return next((m for x in s.rx if (m := x.search(t))), None)
-FILTERS = {"ai": AI, "research": Any(AI, MATH, INTEG, GENAI), True: MATH, "clash": Any(CLASH, INTEG, CONFLICT), "trouble": TROUBLE}  # research：跟 AI 有关，或跟数学、学术规范有关，满足一个就留
+FILTERS = {"ai": AI, "research": Any(AI, MATH, INTEG, GENAI), True: MATH, "clash": Any(CLASH, INTEG, CONFLICT), "trouble": TROUBLE, "jp": JPSCI}  # research：跟 AI 有关，或跟数学、学术规范有关，满足一个就留
 
 PEOPLE = json.loads((DATA / "people.json").read_text(encoding="utf-8"))
 NAMES = {n.lower(): p for p in PEOPLE for n in [p["name"], *p.get("alias", [])]}
@@ -38,12 +40,14 @@ STARS = [p for p in PEOPLE if p.get("star")]
 COMMON = set("Marcus Mitchell Russell Pearl Bender Wang Deng Zhang Li Cox Church Baker Chu Clarke Brown Cook Greene Green Carroll Gross Sutton Kaplan Nurse Ono Hales Huh Yau Thompson Sullivan Meyer Freedman Nagel Randall Smirnov Lions Werner Topol Thorne Aspect Deutsch Franklin Barish Kim Avila Regev".split())
 def star_names(p):
     out = [n for n in [p["name"], p.get("zh"), *p.get("alias", [])] if n]; last = p["name"].split()[-1]
-    return out + ([last] if " " in p["name"] and last not in COMMON and len(last) > 2 else [])
+    return out + ([last] if " " in p["name"] and p.get("tier") != 2 and not p.get("jp") and last not in COMMON and len(last) > 2 else [])
 STAR = [(re.compile("|".join((rf"\b{re.escape(n)}\b" if n.isascii() else re.escape(n) + ("(?!成)" if n == "天野浩" else "")) for n in star_names(p))), p) for p in STARS]
-def stars_in(s): return [p for rx, p in STAR if rx.search(s)]
+# 同名多的人（标 q）：标题里还要有科学味的词才认，免得把 David Baker 大道、棒球选手石井裕算进来
+SCIW = re.compile(r"nobel|scien|physic|math|professor|\bprof\b|protein|quantum|laureate|fields medal|research|university|\bAI\b|cosmo|biolog|chemis|theor|MIT|教授|学者|研究|数学|物理|ＡＩ", re.I)
+def stars_in(s): return [p for rx, p in STAR if (m := rx.search(s)) and (not p.get("q") or SCIW.search(s.replace(m[0], " ")))]
 FULL = {n.lower(): p for p in STARS if not p.get("q") for n in [p["name"], *p.get("alias", [])]}  # 同名多的不按名字认论文
 # 物理论文常只写名字缩写，如 R. Genzel；常见姓不这样认
-FULL.update({f"{p['name'][0]}. {p['name'].split()[-1]}".lower(): p for p in STARS if p["name"].isascii() and not p.get("q") and p["name"].split()[-1] not in COMMON})
+FULL.update({f"{p['name'][0]}. {p['name'].split()[-1]}".lower(): p for p in STARS if p["name"].isascii() and not p.get("q") and p.get("tier") != 2 and p["name"].split()[-1] not in COMMON})
 def known(s): return next((NAMES[x.strip()] for x in re.split(r"[（(,，]", s.lower().strip()) if x.strip() in NAMES), None)
 
 DAY = re.compile(r"\d{4}-\d\d-\d\d")
@@ -141,27 +145,26 @@ def arxiv(q, since):
     root = ET.fromstring(get("https://export.arxiv.org/api/query?sortBy=submittedDate&sortOrder=descending&max_results=60&search_query=" + up.quote(q), 90)); n = {"a": "http://www.w3.org/2005/Atom"}
     return [item(", ".join(x.text for x in e.findall("a:author/a:name", n)), clean(e.find("a:title", n).text), clean(e.find("a:summary", n).text), e.find("a:id", n).text.replace("http:", "https:"), e.find("a:published", n).text) for e in root.findall("a:entry", n)]
 def arxiv_rss(cat, since):  # 公告日；周末为空是正常的
-    time.sleep(3); return [i for i in rss("https://rss.arxiv.org/rss/" + cat, since) if AI.search(i["title"] + i["text"]) or FIELDS.search(i["author"]) or JP.search(i["author"])]
+    time.sleep(3); return [i for i in rss("https://rss.arxiv.org/rss/" + cat, since) if AI.search(i["title"] + i["text"]) or CONJ.search(i["title"]) or FIELDS.search(i["author"]) or JP.search(i["author"])]
 def arxiv_star(cat, since):  # 公告里作者全名与重点名单一致才留
     time.sleep(3); out = []
     for i in rss("https://rss.arxiv.org/rss/" + cat, since):
         hit = [FULL[a.strip().lower()]["name"] for a in re.split(r",| and ", i["author"]) if a.strip().lower() in FULL]
         if hit: i["stars"] = hit; out.append(i)
+        elif CLASH.search(i["title"]) or INTEG.search(i["title"]) or (CONFLICT.search(i["title"]) and AI.search(i["title"])): i["conflict"] = True; out.append(i)  # 冲突类预印本，作者不在名单里也列
     return out
 def people_clash(area, since):
     """同一批人名再加冲突关键词主动搜，不等源头更新。命中的词可能只在正文里，标题未必点名。"""
-    return people_news(area, since, " " + WORDS, 8)
+    return people_news(area, since, " " + WORDS, 10)
 def people_trouble(area, since):
     """同一批人名加“出事”关键词：道歉、撤稿、被调查、辞职、抢发。"""
-    return people_news(area, since, " " + WORDS2, 8)
-def people_news(area, since, extra="", size=5):
-    """用 people.json 里的名字搜英文新闻。同名多的人单独搜并加限定词。链接是 Google 跳转，收录前要找到报道原址。"""
-    L = [p for p in STARS if p.get("area") == area and not (p.get("jp") and not p["name"].isascii())]; plain = [p for p in L if not p.get("q")]
-    qs = [" OR ".join(f'"{p["name"]}"' for p in plain[k:k + size]) for k in range(0, len(plain), size)] + [f'"{p["name"]}" {p["q"]}' for p in L if p.get("q")]
+    return people_news(area, since, " " + WORDS2, 10)
+def gsearch(qs, since, loc, when, label):
+    """一批搜索词逐条搜谷歌新闻，合并去重。时间条件必须放最前，放后面时词一多谷歌就不认。"""
     out, bad = {}, 0
     def one(q):
         for again in (2, 1, 0):
-            try: return rss("https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=" + up.quote(("when:3d " if extra else "when:2d ") + (f"({q}){extra}" if extra else q)), since)  # 时间条件必须放最前，放后面时词一多谷歌就不认
+            try: return rss(f"https://news.google.com/rss/search?{loc}&q=" + up.quote(f"when:{when} {q}"), since)
             except Exception as e:
                 if not again or isinstance(e, RuntimeError): return None
                 time.sleep(3)
@@ -169,15 +172,31 @@ def people_news(area, since, extra="", size=5):
         if r is None: bad += 1; continue
         for i in r: out[i["url"]] = i
     if bad and bad == len(qs): raise OSError("新闻搜索全部被拒")
-    if bad: print(f"注意  {area}：{len(qs)} 组人名里有 {bad} 组没搜成")
+    if bad: print(f"注意  {label}：{len(qs)} 组搜索词里有 {bad} 组没搜成")
     for i in out.values(): i["text"] = ""
     return list(out.values())
+JA, EN = "hl=ja&gl=JP&ceid=JP:ja", "hl=en-US&gl=US&ceid=US:en"
+kanji = lambda p: next((n for n in [*p.get("alias", []), p["name"]] if not n.isascii()), None)
+def people_jp(_, since, size=16):
+    """日本学者全部用日文原名搜日文新闻，每次都搜一遍，最优先。"""
+    L = [k for p in PEOPLE if p.get("jp") and (k := kanji(p))]
+    return gsearch([" OR ".join(f'"{n}"' for n in L[k:k + size]) for k in range(0, len(L), size)], since, JA, "2d", "日本学者")
+def people_more(_, since, size=10):
+    """第二梯队的海外大奖得主，分三批，每天换一批，搜近 3 天，三天正好轮完一遍，不漏日子。"""
+    n = dt.datetime.now(UTC).toordinal() % 3; L = [p for p in PEOPLE if p.get("tier") == 2][n::3]; plain = [p["name"] for p in L if not p.get("q")]
+    return gsearch([" OR ".join(f'"{x}"' for x in plain[k:k + size]) for k in range(0, len(plain), size)] + [f'"{p["name"]}" {p["q"]}' for p in L if p.get("q")], since, EN, "3d", "海外大奖得主")
+def people_news(area, since, extra="", size=6):
+    """用 people.json 里的名字搜英文新闻。同名多的人单独搜并加限定词。链接是 Google 跳转，收录前要找到报道原址。"""
+    L = [p for p in STARS if p.get("area") == area and not p.get("jp") and p.get("tier") != 2]; plain = [p for p in L if not p.get("q")]
+    if extra: plain = L  # 带了冲突词，同名多的人不必再单独搜
+    qs = [" OR ".join(f'"{p["name"]}"' for p in plain[k:k + size]) for k in range(0, len(plain), size)] + [f'"{p["name"]}" {p["q"]}' for p in L if p.get("q") and not extra]
+    return gsearch([f"({q}){extra}" for q in qs] if extra else qs, since, EN, "3d" if extra else "2d", area)
 def podcast(names, since):
     """苹果播客目录的公开搜索接口，给出每集的发布日期。只留标题或简介里点到本人的；书评朗读类的批量节目去掉。"""
     out = {}
     for n in names.split("|"):
         time.sleep(3)  # 接口限每分钟约 20 次
-        for x in js("https://itunes.apple.com/search?media=podcast&entity=podcastEpisode&limit=200&term=" + up.quote(n), t=30)["results"]:
+        for x in js("https://itunes.apple.com/search?media=podcast&entity=podcastEpisode&limit=200" + ("" if n.isascii() else "&country=jp") + "&term=" + up.quote(n), t=30)["results"]:
             t = clean(x.get("description") or x.get("shortDescription"))
             if "9Natree" in x.get("collectionName", "") or parse(x["releaseDate"]).timestamp() < since or n.split()[-1].lower() not in (x["trackName"] + t).lower(): continue
             out[x["trackViewUrl"]] = item(x.get("collectionName", ""), x["trackName"], t, x["trackViewUrl"], x["releaseDate"], about=n)
@@ -244,11 +263,17 @@ def sutherland(u, since):
         r = ur.urlopen(ur.Request(u + p, headers=UA), timeout=30)
         return (item("Andrew Sutherland", "核验页 " + p, clean(re.sub(r"<(script|style).*?</\1>", "", r.read().decode("utf-8", "replace"), flags=re.S)), u + p, None, note="网页最后修改于 " + (r.headers.get("Last-Modified") or "未知") + "，这不是发布时间，要从正文里找"))
     return list(cf.ThreadPoolExecutor(8).map(one, dict.fromkeys(re.findall(r'href="([a-z0-9-]+/)"', get(u).decode("utf-8", "replace")))))
-KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, mo_user, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, crossref, proofs, physics, illposed, sutherland, dated, zmc, people_news, people_clash, people_trouble, podcast, arxiv_star)}
-SERIAL = {"podcast": "pod", "people_clash": "pclash", "people_trouble": "ptrouble", "arxiv": "ax", "arxiv_rss": "ax", "arxiv_star": "ax", "people_news": "pnews", "stackexchange": "se", "mo_user": "se", "github": "gh", "github_search": "gh", "crossref": "cr"}  # 同站限速，逐个请求
+KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, mo_user, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, crossref, proofs, physics, illposed, sutherland, dated, zmc, people_news, people_jp, people_more, people_clash, people_trouble, podcast, arxiv_star)}
+SERIAL = {"podcast": "pod", "people_clash": "pclash", "people_trouble": "ptrouble", "arxiv": "ax", "arxiv_rss": "ax", "arxiv_star": "ax", "people_news": "pnews", "people_jp": "pjp", "people_more": "pnews", "stackexchange": "se", "mo_user": "se", "github": "gh", "github_search": "gh", "crossref": "cr"}  # 同站限速，逐个请求
 LIMIT = {"youtube": 3, "bluesky": 4, "bluesky_search": 4, "mastodon": 5, "hn": 3}  # 同站最多几路并发，太多会被断开连接
 
 CONJ = re.compile(r"conjectur|open problem|disprov|counterexample|Erd[őo]s|hypothesis|猜想", re.I)
+LAUREATE = lambda p: "fields" in p or "诺贝尔" in p["title"]
+def wanted(s, i):
+    """来源的筛选规则。《自然》《科学》正刊全留；日本媒体点到重点人物的、期刊里有重点作者的也留。"""
+    if FILTERS[s["filter"]].search(i["title"] if s.get("title_only") else i["title"] + " " + i["text"]) or i.get("journal") in ("Nature", "Science"): return True
+    if i.get("journal"): i["stars"] = [FULL[a.strip().lower()]["name"] for a in i["author"].split(",") if a.strip().lower() in FULL]; return bool(i["stars"])
+    return s["filter"] == "jp" and bool(stars_in(i["title"]))
 def source_person(i):
     """作者名不全时用来源名补。评论区没署名的是匿名网友，绝不能算成博主。"""
     a = i["author"].strip()
@@ -259,37 +284,66 @@ def brief(items, undated):
     """给人（或 AI）先读的精简清单：重点人物在前，论文只留与猜想有关的，已收录的不再列。"""
     same = lambda u: u.replace("https://www.nature.com/articles/", "https://doi.org/10.1038/")  # 同一篇两种网址
     old = {same(i["url"]) for i in json.loads((DATA / "feed.json").read_text(encoding="utf-8"))["items"]}
-    G = {k: [] for k in ("大佬出事：道歉、撤稿、被查、辞职、抢发，最先看", "出事搜索：标题没点名", "冲突表态：具名人物，最先看", "大佬动向", "冲突搜索：标题没点名", "访谈与播客", "菲尔兹奖得主", "重点人物", "冲突与反常", "期刊论文与学术规范", "期刊论文：其余 AI 论文，只列题目", "AI 进展与争论", "三个 AI 讨论站", "MathOverflow：具名、汇总、命名", "本人动态（不谈数学也列）", "其他具名作者", "AI 与猜想：论文", "AI 与猜想：仓库", "媒体与搜索", "生物学")}; per = {}
+    if (DATA / "history.json").exists(): old |= {same(i["url"]) for i in json.loads((DATA / "history.json").read_text(encoding="utf-8"))}  # 已过期但报过的
+    LAU, JPN = "一、诺贝尔奖、菲尔兹奖得主：表态、冲突、出事", "二、日本科学大佬"
+    G = {k: [] for k in (LAU, JPN, "三、出事：其他具名人物", "三、冲突表态：其他具名人物", "三、出事搜索：标题没点名", "三、冲突搜索：标题没点名", "三、冲突与反常", "旧话印证与流传片段", "访谈与播客", "其他重点人物：本人发言", "其他重点人物：动向", "日本媒体：科学与学术", "四、猜想宣称与 AI 论文", "四、猜想：仓库", "三个 AI 讨论站", "MathOverflow：具名、汇总、命名", "本人动态（不谈数学也列）", "其他具名作者", "期刊论文与学术规范", "五、《自然》《科学》正刊：全部题目", "五、科技进展", "AI 进展与争论", "期刊论文：其余 AI 论文，只列题目", "媒体与搜索", "生物学")}; per = {}
+    OLDNAME = {"冲突与反常": "三、冲突与反常", "出事搜索：标题没点名": "三、出事搜索：标题没点名", "冲突搜索：标题没点名": "三、冲突搜索：标题没点名", "科技进展": "五、科技进展"}
+    mark = lambda t: "【出事】" if TROUBLE.search(t) else "【冲突】" if CONFLICT.search(t) else ""
+    def top(i, hit, text=""):
+        """诺奖菲奖得主、日本大佬单独成组，同一人最多 4 条，带冲突的放宽到 7 条。"""
+        if i["platform"] in ("LessWrong", "Hacker News") and any(NAMES.get(n.lower(), {}).get("q") for n in hit): return False  # 论坛上的同名用户
+        P = [NAMES[n.lower()] for n in hit if n.lower() in NAMES]; k = LAU if any(map(LAUREATE, P)) else JPN if any(p.get("jp") for p in P) else None
+        if not k: return False
+        m = mark(i["title"]); n = per["^" + hit[0]] = per.get("^" + hit[0], 0) + 1
+        if n <= (7 if m else 4): G[k].append(f"[{i['time'][5:16]}] {m}{'、'.join(h + ('（日）' if NAMES[h.lower()].get('jp') else '') for h in hit[:4])} | {i['platform']} | {i['title'][:160]} | {i['url']}" + ("\n    " + text[:300].replace("\n", " ") if text else ""))
+        return True
+    seen = set()
     for i in items:
-        if same(i["url"]) in old or "Hamzah Equation" in i["title"]: continue  # 后者是 Zenodo 上批量刷出来的自动论文
+        if same(i["url"]) in old or "Hamzah Equation" in i["title"] or i["title"].endswith(("Howl.link", "山陽新聞", "ウォーカープラス")) or re.match(r"(?:Show|Ask|Tell|Launch) HN", i["title"]) or (i["platform"] == "LessWrong" and not MATH.search(i["title"]) and not known(i["author"])): continue  # 批量论文、搬运站，以及旧稿老被谷歌标成新时间的站
+        k = re.sub(r"\W+", "", re.sub(r" - [^-]{2,40}$", "", i["title"])).lower()[:60]
+        if len(k) > 14 and i["platform"] in ("媒体采访", "日本媒体", "科学媒体"):
+            if k in seen: continue  # 同一篇被多家转载，只列一次
+            seen.add(k)
         if i["platform"] == "Bluesky" and not known(i["source"]) and (i.get("score") or 0) < 3: continue
         if i.get("star"):  # 按人名找来的：标题里点到名字的才列，同一人最多 4 条
             hit = i.get("stars") or [p["name"] for p in stars_in(i["title"])]
+            if i.get("conflict"): G["三、冲突与反常"].append(f"[{i['time'][5:16]}] {i['author'][:60]} | {i['title'][:150]} | {i['url']}\n    " + i["text"][:260]); continue
+            if hit and top(i, hit, i["text"]): continue
             if TROUBLE.search(i["title"]) and i["platform"] != "arXiv" and (hit or i.get("group")):
-                k = "大佬出事：道歉、撤稿、被查、辞职、抢发，最先看" if hit else "出事搜索：标题没点名"; per["出事" + "".join(hit[:1])] = per.get("出事" + "".join(hit[:1]), 0) + 1
+                k = "三、出事：其他具名人物" if hit else "三、出事搜索：标题没点名"; per["出事" + "".join(hit[:1])] = per.get("出事" + "".join(hit[:1]), 0) + 1
                 if per["出事" + "".join(hit[:1])] <= (6 if hit else 80): G[k].append(f"[{i['time'][5:16]}] {'、'.join(hit[:4])} | {i['title'][:170]} | {i['url']}")
                 continue
             if CONFLICT.search(i["title"]) and i["platform"] != "arXiv":  # 冲突优先：点到名的排最前，没点名的另列
-                k = "冲突表态：具名人物，最先看" if hit else "冲突搜索：标题没点名"; per[k + "".join(hit[:1])] = per.get(k + "".join(hit[:1]), 0) + 1
+                k = "三、冲突表态：其他具名人物" if hit else "三、冲突搜索：标题没点名"; per[k + "".join(hit[:1])] = per.get(k + "".join(hit[:1]), 0) + 1
                 if per[k + "".join(hit[:1])] <= (6 if hit else 60) and (hit or FILTERS["research"].search(i["title"])): G[k].append(f"[{i['time'][5:16]}] {'、'.join(hit[:4])} | {i['title'][:170]} | {i['url']}")
                 continue
             if hit and per.get("*" + hit[0], 0) < 4:
                 per["*" + hit[0]] = per.get("*" + hit[0], 0) + 1
-                G["大佬动向"].append(f"[{i['time'][5:16]}] {'、'.join(hit[:4])} | {i['platform']} | {i['title'][:150]} | {i['url']}" + ("\n    " + i["text"][:300] if i["text"] else ""))
+                G["其他重点人物：动向"].append(f"[{i['time'][5:16]}] {'、'.join(hit[:4])} | {i['platform']} | {i['title'][:150]} | {i['url']}" + ("\n    " + i["text"][:300] if i["text"] else ""))
             continue
         if i.get("field") == "bio":  # 生物学来源单独一组，不走数学的筛选
-            G["生物学"].append(f"[{i['time'][5:16]}] {i['source'][:40]} | {i['author'][:40]} | {i['title'][:130]} | {i['url']}\n    " + i["text"][:250].replace("\n", " ")); continue
-        t = i["title"] + " " + i["text"]; p = known(i["author"]) or known(source_person(i)); pf = i["platform"]
+            G["生物学"].append(f"[{i['time'][5:16]}] {i['source'][:40]} | {i['author'][:40]} | {i['title'][:130]} | {i['url']}\n    " + i["text"][:140].replace("\n", " ")); continue
+        t = i["title"] + " " + i["text"]; pf = i["platform"]; p = known(i["author"]) or known(source_person(i))
+        if p and p.get("q") and pf in ("LessWrong", "Hacker News", "GitHub", "Zenodo", "论文库"): p = None  # 同名用户
         line = f"[{i['time'][5:16]}] {i['author'][:60]}" + (f"（{p['title']}）" if p else "") + f" | {i['title'][:130]} | {i['url']}"
         if p and pf != "arXiv":
             per[p["name"]] = per.get(p["name"], 0) + 1
             if per[p["name"]] > 12: continue  # 一个人最多列 12 条，最新的在前；其余在 json 里
         if p and pf not in ("GitHub", "arXiv", "Hexagon", "论文库", "MathOverflow") and re.search(r"apologi[sz]|scooped|misconduct|plagiari|fabricated|PubPeer|retract(?:ed|ion)|step(?:ping)? down|resign", t, re.I):
-            G["大佬出事：道歉、撤稿、被查、辞职、抢发，最先看"].append(line + "\n    " + i["text"][:600]); continue
+            G[LAU if LAUREATE(p) else JPN if p.get("jp") else "三、出事：其他具名人物"].append("【出事】" + line + "\n    " + i["text"][:600]); continue
         if p and pf not in ("GitHub", "arXiv", "Hexagon", "论文库") and len(t) > 60 and CONFLICT.search(t) and (AI.search(t) or MATH.search(t) or GENAI.search(t) or INTEG.search(t)):
-            G["冲突表态：具名人物，最先看"].append(line + "\n    " + i["text"][:600]); continue
+            G[LAU if LAUREATE(p) else JPN if p.get("jp") else "三、冲突表态：其他具名人物"].append("【冲突】" + line + "\n    " + i["text"][:600]); continue
+        if i.get("stars") and top(i, i["stars"], i["text"]): continue
+        if i.get("group") and pf != "arXiv":  # 媒体标题里点到诺奖得主或日本大佬的，提到最前
+            hit = [p["name"] for p in stars_in(i["title"])]
+            if hit and top(i, hit, i["text"]): continue
+        if i.get("journal") in ("Nature", "Science") and not INTEG.search(t) and not MATH.search(i["title"]): G["五、《自然》《科学》正刊：全部题目"].append(f"[{i['time'][5:16]}] {i['journal']} | {i['title'][:150]} | {i['author'][:40]} | {i['url']}"); continue
+        if i.get("group") in ("科技进展", "日本媒体：科学与学术"):  # 量大，只列题目；同一家最多 45 条
+            per["~" + i["source"]] = per.get("~" + i["source"], 0) + 1
+            if per["~" + i["source"]] <= 45: G[OLDNAME.get(i["group"], i["group"])].append(f"[{i['time'][5:16]}] {mark(i['title'])}{i['source'][:14]} | {i['title'][:120]} | {i['url']}")
+            continue
         if i.get("journal") and not (INTEG.search(t) or MATH.search(i["title"]) or i["journal"] in ("Nature", "Science")): G["期刊论文：其余 AI 论文，只列题目"].append(f"[{i['time'][5:16]}] {i['journal']} | {i['title'][:120]} | {i['url']}"); continue
-        if i.get("group"): G[i["group"]].append(line + (f" | {i['journal']}" if i.get("journal") else "") + (f" | {i['role'][:160]}" if i.get("role") else "") + "\n    " + i["text"][:260]); continue
+        if i.get("group"): G[OLDNAME.get(i["group"], i["group"])].append(line + (f" | {i['journal']}" if i.get("journal") else "") + (f" | {i['role'][:160]}" if i.get("role") else "") + "\n    " + i["text"][:260]); continue
         clash = CLASH.search(t) or INTEG.search(t)
         if pf == "MathOverflow" and not p:
             tag = {"big-list", "terminology", "soft-question", "ho.history-overview", "journals", "mathematics-education", "computer-assisted-proofs", "open-problems"} & set(i.get("tags") or [])
@@ -297,23 +351,27 @@ def brief(items, undated):
                 G["MathOverflow：具名、汇总、命名"].append(line + f" | 赞 {i.get('score')} 声望 {i.get('rep')} {'、'.join(sorted(tag))}\n    " + i["text"][:240])
             continue
         topic = AI.search(t) or MATH.search(t) or GENAI.search(t) or pf == "官方主页"
-        if p and pf not in ("GitHub", "arXiv", "Hexagon") and (len(t) > 60 or pf == "官方主页") and ("fields" in p or topic or clash): G["菲尔兹奖得主" if "fields" in p else "重点人物"].append(line + "\n    " + i["text"][:600])
+        if p and pf not in ("GitHub", "arXiv", "Hexagon") and (len(t) > 60 or pf == "官方主页") and ("fields" in p or topic or clash): G[LAU if LAUREATE(p) else JPN if p.get("jp") else "其他重点人物：本人发言"].append(line + "\n    " + i["text"][:600])
         elif p and pf in ("Bluesky", "Mathstodon", "博客") and len(t) > 40: G["本人动态（不谈数学也列）"].append(line + " " + i["text"][:200].replace("\n", " "))
         elif pf in ("arXiv", "Hexagon", "Anonymath", "论文库"):
-            if FIELDS.search(i["author"]): G["菲尔兹奖得主"].append(line + "\n    " + i["text"][:300])
-            elif JP.search(i["author"]) and not known(i["author"]) or p: G["重点人物"].append(line + "\n    " + i["text"][:300])
-            elif CONJ.search(i["title"]) or pf in ("arXiv", "Anonymath"): G["AI 与猜想：论文"].append(line + (f" | 人类理解：{i['human_understanding']}" if i.get("human_understanding") else "") + "\n    " + i["text"][:220])
+            if FIELDS.search(i["author"]): G[LAU].append(line + "\n    " + i["text"][:300])
+            elif JP.search(i["author"]) and not known(i["author"]) or p: G[JPN if not p or p.get("jp") else "其他重点人物：本人发言"].append(line + "\n    " + i["text"][:300])
+            elif CONJ.search(i["title"]) or pf in ("arXiv", "Anonymath"): G["四、猜想宣称与 AI 论文"].append(line + (f" | 人类理解：{i['human_understanding']}" if i.get("human_understanding") else "") + "\n    " + i["text"][:220])
         elif pf == "GitHub":
-            if i["source"].startswith("新仓库") or re.search(r"solved|disprov|prove|counterex", i["title"], re.I): G["AI 与猜想：仓库"].append(line + " " + i["text"][:130].replace("\n", " "))
+            if i["source"].startswith("新仓库") or re.search(r"solved|disprov|prove|counterex", i["title"], re.I): G["四、猜想：仓库"].append(line + " " + i["text"][:130].replace("\n", " "))
         elif "搜索" in i["source"] or "话题" in i["source"] or pf in ("媒体采访", "官方主页", "Nature", "YouTube", "Hacker News", "LessWrong", "AI 公司"):
             if "Fields" in i["source"] or "菲尔兹" in i["source"] or "フィールズ" in i["source"] or pf not in ("Bluesky", "Mathstodon", "Hacker News") or (i.get("score") or 0) >= 10: G["媒体与搜索"].append(line + (" " + i["text"][:150] if pf != "媒体采访" else ""))
-        elif clash and len(i["text"]) > 80 and " " in i["author"].strip() and "Anonymous" not in i["author"] and (topic or pf in ("Mathstodon", "博客", "博客评论", "Substack")): G["冲突与反常"].append(line + "\n    " + i["text"][:350])
+        elif clash and len(i["text"]) > 80 and " " in i["author"].strip() and "Anonymous" not in i["author"] and (topic or pf in ("Mathstodon", "博客", "博客评论", "Substack")): G["三、冲突与反常"].append(line + "\n    " + i["text"][:350])
         elif topic and len(i["text"]) > 80 and " " in i["author"].strip() and "Anonymous" not in i["author"] and (pf != "MathOverflow" or AI.search(t)): G["其他具名作者"].append(line + "\n    " + i["text"][:200])
-    return "\n".join(f"\n# {k}（{len(v)}）\n" + "\n".join(v) for k, v in G.items()) + f"\n\n# 无日期，需打开原文（{len(undated)}）\n" + "\n".join(f"{i['title']} | {i['url']}" for i in undated) + "\n"
+    num = {i["url"]: n for n, i in enumerate(items)}
+    short = lambda v: re.sub(r"https://news\.google\.com/\S+", lambda m: f"候选{num.get(m[0], '?')}", v)  # 编号是候选 json 里 items 的下标
+    G["四、猜想：仓库"] = G["四、猜想：仓库"][:60]
+    return "\n".join(f"\n# {k}（{len(v)}）\n" + "\n".join(map(short, v)) for k, v in G.items()) + f"\n\n# 无日期，需打开原文（{len(undated)}）\n" + "\n".join(f"{i['title']} | {i['url']}" for i in undated) + "\n"
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser(); ap.add_argument("--hours", type=float, default=24); ap.add_argument("--out", default="candidates.json"); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--rebrief", help="不重抓，只用已有的 candidates.json 重写精简清单"); ap.add_argument("--hours", type=float, default=48); ap.add_argument("--out", default="candidates.json"); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    if a.rebrief: r = pathlib.Path(a.rebrief); d = json.loads(r.read_text(encoding="utf-8")); return r.with_suffix(".md").write_text(brief(d["items"], d["undated"]), encoding="utf-8")
     t0 = time.time(); now = dt.datetime.now(UTC); cut = now - dt.timedelta(hours=a.hours); since = cut.timestamp()
     src = json.loads((DATA / "sources.json").read_text(encoding="utf-8"))
     def run(s):
@@ -335,9 +393,9 @@ def main():
         key = f"{s['platform']}/{s['name']}"; n = 0; times = []; H = max(a.hours, s.get("hours", 0)); cut = now - dt.timedelta(hours=H)
         for it in items:
             t = parse(it["time"]); it.update(platform=s["platform"], source=s["name"], **{k: s[k] for k in ("field", "star", "group", "hours") if s.get(k)})
-            if s.get("filter") and not FILTERS[s["filter"]].search(it["title"] + " " + it["text"]): t and times.append(t); continue
+            if s.get("filter") and not wanted(s, it): t and times.append(t); continue
             if not t:
-                if not s.get("filter") or FILTERS[s["filter"]].search(it["title"] + " " + it["text"]): undated.append(it)
+                if not s.get("filter") or wanted(s, it): undated.append(it)
                 continue
             times.append(t); day = bool(s.get("day_only") or DAY.fullmatch(it["time"].strip()))
             if it["url"] in seen or t > now or (t.date() < cut.date() if day else t < cut): continue

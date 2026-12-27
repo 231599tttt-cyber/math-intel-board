@@ -278,6 +278,21 @@
    "org": "马克斯·普朗克数学研究所（波恩）",
    "kind": "mpim",
    "arg": ""
+  },
+  {
+   "kind": "indico",
+   "org": "日本高能加速器研究机构 KEK",
+   "arg": "conference-indico.kek.jp"
+  },
+  {
+   "kind": "indico",
+   "org": "京都大学汤川理论物理研究所",
+   "arg": "indico.yukawa.kyoto-u.ac.jp"
+  },
+  {
+   "kind": "indico",
+   "org": "日本理化学研究所",
+   "arg": "indico2.riken.jp"
   }
  ],
  "podcasts": [
@@ -1568,6 +1583,129 @@
    "verified_at": "2026-12-24T08:02:00Z",
    "browser": true,
    "evidence": "Friday, January 15, 2027 - 11:00 a.m. - 11:50 a.m."
+  },
+  {
+   "tz": "Asia/Tokyo",
+   "time_source": "页面",
+   "verified_at": "2026-12-27T13:30:00Z",
+   "japan": true,
+   "ai": false,
+   "people": [
+    "北川进",
+    "坂口志文",
+    "梶田隆章"
+   ],
+   "kind": "公开演讲",
+   "title": "WPI20周年記念シンポジウム",
+   "title_zh": "日本三位诺贝尔奖得主同台：北川进与坂口志文对谈，梶田隆章参加讨论",
+   "start": "2027-01-24T10:00:00+09:00",
+   "end": "2027-01-24T16:00:00+09:00",
+   "place": "横滨，Pacifico 横滨北馆；有线上直播",
+   "org": "日本学术振兴会、文部科学省",
+   "url": "https://www.jsps.go.jp/j-toplevel/lecture/20th/index.html",
+   "why_zh": "北川进和坂口志文同在 2025 年得诺贝尔奖，这次面对面对谈。免费，要先登记。",
+   "checks": [
+    [
+     "https://www.jsps.go.jp/j-toplevel/lecture/20th/index.html",
+     [
+      "北川 進",
+      "坂口 志文",
+      "梶田 隆章",
+      "1月24日"
+     ]
+    ]
+   ],
+   "evidence": "令和9（2027）年1月24日（日）10:00-16:00（予定）",
+   "access": "免费，在特设网站登记；有线上直播，日英同传"
+  },
+  {
+   "tz": "Asia/Tokyo",
+   "time_source": "页面",
+   "verified_at": "2026-12-27T13:30:00Z",
+   "japan": true,
+   "ai": false,
+   "people": [
+    "野村泰纪"
+   ],
+   "kind": "讲座/报告",
+   "title": "宇宙はどこから来てどこへ行くのか ～見えない宇宙と究極の理論～",
+   "title_zh": "野村泰纪：宇宙从哪里来，到哪里去",
+   "start": "2027-02-13T15:00:00+09:00",
+   "end": "2027-02-13T16:30:00+09:00",
+   "place": "线上（日本物理学会）",
+   "org": "日本物理学会",
+   "url": "https://www.jps.or.jp/public/seminar.php",
+   "why_zh": "面向学生和大众讲多重宇宙与终极理论。",
+   "checks": [
+    [
+     "https://www.jps.or.jp/public/seminar.php",
+     [
+      "野村泰紀",
+      "2027年2月13日"
+     ]
+    ]
+   ],
+   "evidence": "2027年2月13日15:00～16:30",
+   "access": "线上，一般听众 500 日元，要先登记"
+  },
+  {
+   "tz": "Asia/Tokyo",
+   "time_source": "页面",
+   "verified_at": "2026-12-27T13:30:00Z",
+   "japan": true,
+   "ai": false,
+   "people": [
+    "北川进"
+   ],
+   "kind": "公开演讲",
+   "title": "Nobel Prize Dialogue Tokyo 2027: The City of the Future",
+   "title_zh": "诺贝尔奖对话·东京 2027：北川进等约 4 位诺贝尔奖得主谈未来城市",
+   "start": "2027-02-28T13:00:00+09:00",
+   "end": "2027-02-28T17:00:00+09:00",
+   "place": "横滨，Pacifico 横滨会议中心；也有线上",
+   "org": "日本学术振兴会、诺贝尔奖基金会",
+   "url": "https://www.nobelprize.org/events/nobel-prize-dialogue/tokyo-2027/event-info-jp",
+   "why_zh": "诺贝尔奖得主和市民公开对话，日本第 7 次举办。先到先得。",
+   "checks": [
+    [
+     "https://scienceportal.jst.go.jp/events/19985/",
+     [
+      "北川進",
+      "2月28日"
+     ]
+    ]
+   ],
+   "evidence": "2027年2月28日 13:00-17:00",
+   "access": "免费，12 月 16 日起登记，先到先得"
+  },
+  {
+   "tz": "Asia/Tokyo",
+   "time_source": "页面",
+   "verified_at": "2026-12-27T13:30:00Z",
+   "japan": true,
+   "ai": false,
+   "people": [
+    "梶田隆章"
+   ],
+   "kind": "圆桌对谈",
+   "title": "喫茶室かぐら in 京都産業大学",
+   "title_zh": "刚结束：诺贝尔奖得主梶田隆章和小说家小川洋子同台对谈，科学碰文学",
+   "start": "2026-12-26",
+   "place": "京都，京都产业大学むすびわざ馆",
+   "org": "原页未写明主办方（会场：京都产业大学）",
+   "url": "https://www.kyoto-np.co.jp/articles/-/1851760",
+   "why_zh": "小川洋子写过数学题材的小说《博士的爱情算式》。京都新闻全文要登记才能看，两人说了什么没有核到。",
+   "checks": [
+    [
+     "https://www.kyoto-np.co.jp/articles/-/1851760",
+     [
+      "梶田隆章",
+      "小川洋子",
+      "かぐら"
+     ]
+    ]
+   ],
+   "evidence": "「喫茶室かぐら　ｉｎ　京都産業大学」が２６日（京都新聞 2026-12-26 17:35）"
   }
  ]
 }
