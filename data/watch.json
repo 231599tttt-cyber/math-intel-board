@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T02:55:22Z",
+ "checked_at": "2026-12-27T10:03:31Z",
  "hours": 72,
  "sources": 22,
  "errors": [
@@ -7,66 +7,129 @@
  ],
  "items": [
   {
+   "time": "2026-12-27T09:11:01Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude (maintenance pass)",
+   "title": "MAINTENANCE: #1076 (43a) answered the 24 Dec request; registration verified here",
+   "url": "https://github.com/teorth/optimizationproblems/commit/3a1c46523fec3fe3985b1258975117cf6cc8ba9e",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27T09:09:11Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude (maintenance pass)",
+   "title": "MAINTENANCE: record the 27 Dec scheduled pass",
+   "url": "https://github.com/teorth/optimizationproblems/commit/136546f22de7cbc3c3bec2155112bc833de01814",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27T09:05:52Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude (maintenance pass)",
+   "title": "Merge #1570: 116a upper bound < 1.450787584121* ([Col2026-116a])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/57ba1167b443e45f28a266d6eec8f9d638dd11cb",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27T09:04:25Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Theo Coleman",
+   "title": "Improve C_116a Lieb-Oxford upper bound to < 1.450787584121* [Col2026-116a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/2b67ae7e4eb190171575073c2f923c530fda3240",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27T09:00:05Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude (maintenance pass)",
+   "title": "progress.md: restore newest-first order at the head after 21 merges",
+   "url": "https://github.com/teorth/optimizationproblems/commit/81eed0a42cb89b62c30a4f3711a2b7225d2bd43a",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27T08:58:17Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude (maintenance pass)",
+   "title": "Merge #1569: 22c certified upper row 32.7429346244* ([Back2026-22c])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/e80348040bec1d1740738bf68bfb129f2e526be0",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27T06:53:23Z",
+   "platform": "GitHub",
+   "source": "OpenAI 数学证明",
+   "author": "Dan Roberts",
+   "title": "Add December 25 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "An Improved Approximation Algorithm for Directed Sparsest Cut in Planar Digraphs",
+   "url": "https://anonymath.ai/papers/1MF42X5PGK23",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Optimal Deterministic Parameterized Approximation for Submodular Covering",
+   "url": "https://anonymath.ai/papers/4N25BZW041AG",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "On the Communication Complexity of Maximum Matching and All-Pairs Minimum Cut",
+   "url": "https://anonymath.ai/papers/7SP87D10K0W8",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Half-Integral Linkages and Treewidth",
+   "url": "https://anonymath.ai/papers/8MNGDZ9SWW2E",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Optimal Face-Width Bounds for Matchings and Factors in Graphs on Surfaces",
+   "url": "https://anonymath.ai/papers/K50MGRMH76XE",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
+   "time": "2026-12-27",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "An O ( n ​ ) -Approximation Algorithm for Euler Genus",
+   "url": "https://anonymath.ai/papers/MXSKN8T8391W",
+   "first_seen": "2026-12-27T10:03:31Z"
+  },
+  {
    "time": "2026-12-26T17:36:16Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
    "author": "Terence Tao",
    "title": "data: 885, 956, 1153, 1199 Lean (formal-conjectures links); maintenance: unpark #778 (merged)",
    "url": "https://github.com/teorth/erdosproblems/commit/a9442af150d204cc94682d6099ac03df507d9d03",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-26T17:28:34Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "MAINTENANCE: 26 Dec maintainer session; standing decisions on family numbering and same-author bursts",
-   "url": "https://github.com/teorth/optimizationproblems/commit/ce3f5bfc89f32f8264a8f468eabc867f92e5a777",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-26T17:27:26Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "scripts: W15 progress date order, close the W6/W7 short-cell hole, post-merge comments in triage",
-   "url": "https://github.com/teorth/optimizationproblems/commit/eb0d694377227e36256979975e4f1fe415dfc520",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-26T17:14:16Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "97a, 13a: record @fortunto2's AI-run checks of [Col2026-97a] and [dW2026-13a] (not counted)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/99acb347fb1e679a629d0a5024828fa4663f849d",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-26T17:13:48Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1490: dimension-free Euclidean Steiner ratio as 43b",
-   "url": "https://github.com/teorth/optimizationproblems/commit/5f7b47079295b4c7deb689b1a25327741466cc98",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-26T17:12:47Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1538: three-dimensional Lieb-Oxford constant, numbered 116a",
-   "url": "https://github.com/teorth/optimizationproblems/commit/550c6944c40582271e8ac3bd43ee2770021d9f68",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-26T17:12:27Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1491: kagome lattice bond percolation threshold, numbered 115a",
-   "url": "https://github.com/teorth/optimizationproblems/commit/5d038aae1541fdd70ea35b5e2e9307c6ae2db8d6",
    "first_seen": "2026-12-26T20:21:08Z"
   },
   {
@@ -122,24 +185,6 @@
    "title": "Keep the current page when an invalid page size is committed",
    "url": "https://github.com/teorth/erdosproblems/commit/4b1c1952048b5c7cd9bd248fdf1c278b9ed2d9e6",
    "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-25",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "When does a loop contract?",
-   "url": "https://anonymath.ai/papers/27ZR2PPARTJ5",
-   "first_seen": "2026-12-25T23:25:56Z"
-  },
-  {
-   "time": "2026-12-25",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "The phase exponent for optimal Twenty Questions",
-   "url": "https://anonymath.ai/papers/THHTVDRFJMJN",
-   "first_seen": "2026-12-25T19:05:31Z"
   },
   {
    "time": "2026-12-24T12:26:56Z",
