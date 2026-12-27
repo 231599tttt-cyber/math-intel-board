@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T10:03:31Z",
+ "checked_at": "2026-12-27T16:54:59Z",
  "hours": 72,
  "sources": 22,
  "errors": [
@@ -110,18 +110,18 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "Optimal Face-Width Bounds for Matchings and Factors in Graphs on Surfaces",
-   "url": "https://anonymath.ai/papers/K50MGRMH76XE",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "title": "Freeness Is Undecidable for Strictly Positive 2 × 2 Integer Matrices",
+   "url": "https://anonymath.ai/papers/CHARBPV1622Y",
+   "first_seen": "2026-12-27T16:54:59Z"
   },
   {
    "time": "2026-12-27",
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "An O ( n ​ ) -Approximation Algorithm for Euler Genus",
-   "url": "https://anonymath.ai/papers/MXSKN8T8391W",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "title": "Quantitative Structure of Graph Immersions: Coloring, Packing, and Covering",
+   "url": "https://anonymath.ai/papers/HKPNJ3VPQ6GH",
+   "first_seen": "2026-12-27T16:54:59Z"
   },
   {
    "time": "2026-12-26T17:36:16Z",
@@ -185,15 +185,6 @@
    "title": "Keep the current page when an invalid page size is committed",
    "url": "https://github.com/teorth/erdosproblems/commit/4b1c1952048b5c7cd9bd248fdf1c278b9ed2d9e6",
    "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-24T12:26:56Z",
-   "platform": "博客",
-   "source": "加藤文元（note）",
-   "author": "",
-   "title": "数学の摩天楼とAIの道具箱――ブリコラージュ数学の創造性",
-   "url": "https://note.com/katobungen/n/n860a7e4a27cb",
-   "first_seen": "2026-12-24T14:09:37Z"
   }
  ]
 }
