@@ -1,4 +1,9 @@
 [
+ {"time": "2026-12-27T14:53:04Z", "person": "Jiaxiang Yang, Yulai Ma", "title_zh": "科齐格 1973 年留下的循环赛问题，53 年后有人宣布解决", "url": "https://hexagonmath.org/2612.09376"},
+ {"time": "2026-12-27T13:48:00Z", "person": "Joshua Zelinsky", "title_zh": "数论学者泽林斯基：本来就知道人类数学不是顶点，但没想到离顶点这么远", "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n5nrb57ke22g"},
+ {"time": "2026-12-27T12:23:17Z", "person": "Mack Grenfell, Wilhelm Klopp, Leo Ubbiali, Dave Askey, James Robert Brisbourne, Josh McStay, Johann Klopp, Lorenz Köbis, Lukas Koebis", "title_zh": "“幸福结局问题”又往前推：平面上 58 个点里必有凸七边形，两天前还是 67", "url": "https://hexagonmath.org/2612.09275"},
+ {"time": "2026-12-27T12:13:09Z", "person": "Qiyue Tang", "title_zh": "希尔伯特第十二问题的一个版本，AI 用 47 分钟宣布证出；快写完才发现，12 天前已有人宣布过", "url": "https://hexagonmath.org/2612.09271"},
+ {"time": "2026-12-27T12:00:03Z", "person": "John Baez", "title_zh": "贝兹公布第三道“后千禧年难题”：完成格罗滕迪克没做完的梦", "url": "https://johncarlosbaez.wordpress.com/2026/12/27/post-millennium-problem-3/"},
  {"time": "2026-12-27T10:45:24Z", "person": "Abhishek Saha", "title_zh": "数学教授萨哈：从弱版到强版 BSD 猜想，OpenAI 只用了 6 天，像是 AI 在自己改进自己", "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"},
  {"time": "2026-12-27T10:14:54Z", "person": "Geoffrey Hinton", "title_zh": "诺贝尔奖得主辛顿：我们很可能先出一场大灾难，政客也许才会认真起来", "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111"},
  {"time": "2026-12-27T09:46:36Z", "person": "Azat Miftakhov", "title_zh": "关在北极圈监狱的数学家米夫塔霍夫：没有书、没有网，每天一个半小时，证出了一道没人解开的题", "url": "https://www.democrata.es/fr/actualite/azat-miftakhov-le-mathematicien-russe-qui-continue-de-resoudre-des-problemes-depuis-la-prison/"},
@@ -38,6 +43,7 @@
  {"time": "2026-12-26T03:38:55Z", "person": "C. M. Hong", "title_zh": "陶哲轩 2015 年攻下的埃尔德什偏差问题，有人给出短得多的证明，并通过了 Lean", "url": "https://hexagonmath.org/2612.08112"},
  {"time": "2026-12-26T01:52:47Z", "person": "加藤文元", "title_zh": "日本数学家加藤文元：过去那套数学会先“死”一次，然后重生", "url": "https://ledge.ai/articles/kato_prof_interview_2026"},
  {"time": "2026-12-26T01:05:59Z", "person": "袁新意", "title_zh": "数论学家袁新意：我花了大量时间的三个猜想，全被 AI 攻破了", "url": "https://www.thepaper.cn/newsDetail_forward_34786225"},
+ {"time": "2026-12-26T01:00:00Z", "person": "藤原正彦", "title_zh": "日本数学家藤原正彦口述：战时破译美军密码的，是数学家；他们追踪到了那架投原子弹的飞机", "url": "https://www.sankei.com/article/20261226-2AEZZX5DBBKSPDEATE5LGJUXDY/"},
  {"time": "2026-12-26T00:32:49Z", "person": "André Henriques", "title_zh": "数学家 Henriques 在问答站当场点名：这回答像 AI 写的，里面的 0.021 人类绝不会写，请删掉", "url": "https://mathoverflow.net/posts/comments/1357873"},
  {"time": "2026-12-26T00:03:30Z", "person": "Daron Acemoglu", "title_zh": "诺贝尔奖得主阿西莫格鲁：AI 放手让它干，会做出很多意想不到的事；十年内只有约 5% 的工作任务值得交给它", "url": "https://web.matrixnews.in/news/oagdgqsasxsu6/nobel-economist-warns-ai-can-act-unpredictably-in-many-jobs"},
  {"time": "2026-12-25T22:38:14Z", "person": "Oliver Biggar, Christos Papadimitriou", "title_zh": "一个 3×3 的小游戏推翻博弈论猜想：两人明明都更喜欢另一个结局，却稳稳停在原地", "url": "https://hexagonmath.org/2612.07971"},
