@@ -1,10 +1,8 @@
 {
- "checked_at": "2026-12-28T01:25:11Z",
+ "checked_at": "2026-12-28T08:47:56Z",
  "hours": 72,
  "sources": 22,
- "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "items": [
   {
    "time": "2026-12-28",
@@ -77,6 +75,15 @@
    "title": "data: 738 Lean (formal-conjectures links PALOMAR-2026-12-19-000233)",
    "url": "https://github.com/teorth/erdosproblems/commit/fac8a9364436832f5be0871e15c2ae942b1214ac",
    "first_seen": "2026-12-27T21:23:00Z"
+  },
+  {
+   "time": "2026-12-27T19:44:43Z",
+   "platform": "博客",
+   "source": "生物学·Eric Topol（Ground Truths）",
+   "author": "Eric Topol",
+   "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
+   "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
+   "first_seen": "2026-12-28T08:47:56Z"
   },
   {
    "time": "2026-12-27T17:40:37Z",
