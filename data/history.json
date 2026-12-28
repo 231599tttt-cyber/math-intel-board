@@ -1,4 +1,12 @@
 [
+ {"time": "2026-12-28T01:53:35Z", "person": "Roger Schlafly", "title_zh": "当年要靠一个团队多年核对的开普勒猜想，现在一台电脑不到三小时核完", "url": "https://hexagonmath.org/2612.09820"},
+ {"time": "2026-12-28T00:13:37Z", "person": "C. M. Hong", "title_zh": "高斯亲口说“整个研究里最重要的定理”，186 年后被宣布不成立", "url": "https://hexagonmath.org/2612.09730"},
+ {"time": "2026-12-28T00:09:48Z", "person": "C. M. Hong", "title_zh": "陶哲轩等七人的一个猜想被宣布推翻：推导里有个正负号反了", "url": "https://hexagonmath.org/2612.09727"},
+ {"time": "2026-12-28T00:08:24Z", "person": "C. M. Hong", "title_zh": "《美丽心灵》主角纳什晚年的一个模型，被证明根本没有他说的那种“均衡”", "url": "https://hexagonmath.org/2612.09724"},
+ {"time": "2026-12-27T23:43:45Z", "person": "Terence Tao", "title_zh": "菲尔兹奖得主陶哲轩的“认知肥胖”刷屏了：AI 给的是“垃圾答案”，以后得去“数学健身房”练脑子", "url": "https://tech.ifeng.com/c/8zDRUJbBKIf"},
+ {"time": "2026-12-27T20:30:33Z", "person": "Izabella Łaba", "title_zh": "数学教授拉巴：不，我不会帮你检查 AI 写的论文。那叫合著，不叫帮忙", "url": "https://bsky.app/profile/ijlaba.bsky.social/post/3n5ohqwocys2z"},
+ {"time": "2026-12-27T20:30:00Z", "person": "Peter Woit", "title_zh": "沃特听完肖尔策的新访谈：面对 AI，他明显也在艰难地找答案，现在这行里人人如此", "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16084&cpage=1#comment-254911"},
+ {"time": "2026-12-27T19:13:51Z", "person": "Ziyuan Zhao, Jie Ma, Yanmohan Wang, Tianyue Dai", "title_zh": "图论名题埃尔德什–豪伊瑙尔猜想被宣布推翻：证明由 GPT 做出，四位作者说自己独立核过", "url": "https://hexagonmath.org/2612.09547"},
  {"time": "2026-12-27T14:53:04Z", "person": "Jiaxiang Yang, Yulai Ma", "title_zh": "科齐格 1973 年留下的循环赛问题，53 年后有人宣布解决", "url": "https://hexagonmath.org/2612.09376"},
  {"time": "2026-12-27T13:48:00Z", "person": "Joshua Zelinsky", "title_zh": "数论学者泽林斯基：本来就知道人类数学不是顶点，但没想到离顶点这么远", "url": "https://bsky.app/profile/joshuazelinsky.bsky.social/post/3n5nrb57ke22g"},
  {"time": "2026-12-27T12:23:17Z", "person": "Mack Grenfell, Wilhelm Klopp, Leo Ubbiali, Dave Askey, James Robert Brisbourne, Josh McStay, Johann Klopp, Lorenz Köbis, Lukas Koebis", "title_zh": "“幸福结局问题”又往前推：平面上 58 个点里必有凸七边形，两天前还是 67", "url": "https://hexagonmath.org/2612.09275"},
