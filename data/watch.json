@@ -1,11 +1,20 @@
 {
- "checked_at": "2026-12-27T21:23:00Z",
+ "checked_at": "2026-12-28T01:25:11Z",
  "hours": 72,
  "sources": 22,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-28",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Tight hardness for scheduling with a uniform communication delay",
+   "url": "https://anonymath.ai/papers/1D61Z1K3JYSW",
+   "first_seen": "2026-12-28T01:25:11Z"
+  },
   {
    "time": "2026-12-27T20:49:32Z",
    "platform": "GitHub",
@@ -110,6 +119,24 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
+   "title": "Deterministic gap amplification for maximum biclique",
+   "url": "https://anonymath.ai/papers/0YPSAK0QTK49",
+   "first_seen": "2026-12-28T01:25:11Z"
+  },
+  {
+   "time": "2026-12-27",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "A Laguerre bound for the largest root of a mixed characteristic polynomial",
+   "url": "https://anonymath.ai/papers/14HD8G2ZSZ6J",
+   "first_seen": "2026-12-28T01:25:11Z"
+  },
+  {
+   "time": "2026-12-27",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
    "title": "An Improved Approximation Algorithm for Directed Sparsest Cut in Planar Digraphs",
    "url": "https://anonymath.ai/papers/1MF42X5PGK23",
    "first_seen": "2026-12-27T10:03:31Z"
@@ -128,36 +155,9 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "On the Communication Complexity of Maximum Matching and All-Pairs Minimum Cut",
-   "url": "https://anonymath.ai/papers/7SP87D10K0W8",
-   "first_seen": "2026-12-27T10:03:31Z"
-  },
-  {
-   "time": "2026-12-27",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Half-Integral Linkages and Treewidth",
-   "url": "https://anonymath.ai/papers/8MNGDZ9SWW2E",
-   "first_seen": "2026-12-27T10:03:31Z"
-  },
-  {
-   "time": "2026-12-27",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Freeness Is Undecidable for Strictly Positive 2 × 2 Integer Matrices",
-   "url": "https://anonymath.ai/papers/CHARBPV1622Y",
-   "first_seen": "2026-12-27T16:54:59Z"
-  },
-  {
-   "time": "2026-12-27",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Quantitative Structure of Graph Immersions: Coloring, Packing, and Covering",
-   "url": "https://anonymath.ai/papers/HKPNJ3VPQ6GH",
-   "first_seen": "2026-12-27T16:54:59Z"
+   "title": "Proof Search and Disjoint Contradictions in Bounded-Depth Frege",
+   "url": "https://anonymath.ai/papers/5E3TQ4HAR6P0",
+   "first_seen": "2026-12-28T01:25:11Z"
   },
   {
    "time": "2026-12-26T17:36:16Z",
@@ -178,6 +178,24 @@
    "first_seen": "2026-12-26T20:21:08Z"
   },
   {
+   "time": "2026-12-26",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "The Perrin-Rindone preimage-rank conjecture for syntactic groups of finite codes",
+   "url": "https://vibemathed.com/problem/perrin-rindone-s-preimage-rank-conjecture-for-syntactic-groups-of-finite-codes",
+   "first_seen": "2026-12-28T01:25:11Z"
+  },
+  {
+   "time": "2026-12-26",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Two questions on groups of finite codes: the local degree bound and Frobenius groups of maximal prefix codes",
+   "url": "https://vibemathed.com/problem/permutation-groups-of-finite-codes-sharp-local-degree-bound-and-frobenius-exclus",
+   "first_seen": "2026-12-28T01:25:11Z"
+  },
+  {
    "time": "2026-12-25T11:08:07Z",
    "platform": "博客",
    "source": "加藤文元（note）",
@@ -185,6 +203,33 @@
    "title": "IUT理論はいかにしてabc予想を証明しようとしているか（5）楕円曲線の退化をqで測る",
    "url": "https://note.com/katobungen/n/n66b021488a51",
    "first_seen": "2026-12-25T12:41:45Z"
+  },
+  {
+   "time": "2026-12-25",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Friedlander and Iwaniec's question on primes a^2+b^6: is their number of the expected order?",
+   "url": "https://vibemathed.com/problem/friedlander-iwaniec-conjecture-on-primes-of-the-form-a-2-b-6",
+   "first_seen": "2026-12-28T01:25:11Z"
+  },
+  {
+   "time": "2026-12-25",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "How fast does the number of homotopy types of simplicial complexes on n vertices grow?",
+   "url": "https://vibemathed.com/problem/growth-of-the-number-of-homotopy-types-of-simplicial-complexes-on-n-vertices",
+   "first_seen": "2026-12-28T01:25:11Z"
+  },
+  {
+   "time": "2026-12-25",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "The full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+   "url": "https://vibemathed.com/problem/full-birch-swinnerton-dyer-conjecture-elliptic-curves-over-q-and-abelian-varieti",
+   "first_seen": "2026-12-28T01:25:11Z"
   }
  ]
 }
