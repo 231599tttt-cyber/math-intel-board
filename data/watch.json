@@ -1,9 +1,65 @@
 {
- "checked_at": "2026-12-28T08:47:56Z",
+ "checked_at": "2026-12-28T19:28:59Z",
  "hours": 72,
- "sources": 22,
- "errors": [],
+ "sources": 23,
+ "errors": [
+  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+ ],
  "items": [
+  {
+   "time": "2026-12-28T09:12:48Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the 28 Dec pass, and correct the #803 reading that froze seven branches",
+   "url": "https://github.com/teorth/optimizationproblems/commit/0a990b535e383cc3220d76bac04589ca287f1093",
+   "first_seen": "2026-12-28T19:28:59Z"
+  },
+  {
+   "time": "2026-12-28T09:10:21Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "progress.md: add the entries #1599 and #1600 did not carry (22a, 84b)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/5de369e72011f0cb55b1ca743b25cdbace244b09",
+   "first_seen": "2026-12-28T19:28:59Z"
+  },
+  {
+   "time": "2026-12-28T09:04:26Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "110a, 110b: record H. Moriceau's independent replay from issue #1498; markers kept",
+   "url": "https://github.com/teorth/optimizationproblems/commit/e28a2cc8c34a1a5a96f35e8428790256e067384d",
+   "first_seen": "2026-12-28T19:28:59Z"
+  },
+  {
+   "time": "2026-12-28T08:59:58Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "progress.md: restore date order at the head of the list",
+   "url": "https://github.com/teorth/optimizationproblems/commit/cf99fa2ae99a5d1d1832fcf12a498475590b26eb",
+   "first_seen": "2026-12-28T19:28:59Z"
+  },
+  {
+   "time": "2026-12-28T08:58:08Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1613: 109b 0.643111* and 112b 0.435732* [Haz2026-109b112b], carrying [Eri2026-109b]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/41fce17c00b4f3e3aeda37fc5d7819e86c3a3419",
+   "first_seen": "2026-12-28T19:28:59Z"
+  },
+  {
+   "time": "2026-12-28T08:57:37Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1612: 31b upper bound < 676635618136/10^12 = 0.676635618136* [Son2026-kary-repeats]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/6c557ffee1113704f8271d53de65a3823ab6d812",
+   "first_seen": "2026-12-28T19:28:59Z"
+  },
   {
    "time": "2026-12-28",
    "platform": "Anonymath",
@@ -14,60 +70,6 @@
    "first_seen": "2026-12-28T01:25:11Z"
   },
   {
-   "time": "2026-12-27T20:49:32Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "MAINTENANCE: record 27 Dec decisions on #1076 (merged unmarked) and 113a/113b (assigned as filed)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/cf8f9a10cc317af6b0da7387edc5b7a068c6388b",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27T20:49:15Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1542: 113b three-dimensional random Euclidean minimum matching constant (new page)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/da105119c26fbb5a66a5e941943fd84dcb088794",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27T20:48:59Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1565: 113a planar random Euclidean minimum matching constant (new page)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/d2f778486ee3ea80992316265ca18ad24ccd2128",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27T20:48:24Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1076: Merge #1076: 43a lower bound sqrt(3)/2 [Bar2026-43a], marker cleared",
-   "url": "https://github.com/teorth/optimizationproblems/commit/c2a8c8f8ede474fc29179250d7f0b7771fc50591",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27T20:44:28Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "110a: record T. Raso's independent replay of S(7) >= 6 [Roe26HC] (#1423); marker kept",
-   "url": "https://github.com/teorth/optimizationproblems/commit/079e879731010d4499027f8b971628afe5587557",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27T20:42:03Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1581: 41a 250-digit lower bound 2.219531668871...* [Pin2026-41a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/51cbe1604ac27f9520e4b6f80f481bb08caccbc9",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
    "time": "2026-12-27T20:40:39Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
@@ -75,15 +77,6 @@
    "title": "data: 738 Lean (formal-conjectures links PALOMAR-2026-12-19-000233)",
    "url": "https://github.com/teorth/erdosproblems/commit/fac8a9364436832f5be0871e15c2ae942b1214ac",
    "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27T19:44:43Z",
-   "platform": "博客",
-   "source": "生物学·Eric Topol（Ground Truths）",
-   "author": "Eric Topol",
-   "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
-   "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
-   "first_seen": "2026-12-28T08:47:56Z"
   },
   {
    "time": "2026-12-27T17:40:37Z",
@@ -102,6 +95,15 @@
    "title": "Link Erdős problem 358 to OEIS A054845",
    "url": "https://github.com/teorth/erdosproblems/commit/f805829f4b0fce53aac6f2944ebbc0c0efafdb19",
    "first_seen": "2026-12-27T21:23:00Z"
+  },
+  {
+   "time": "2026-12-27T15:00:11Z",
+   "platform": "YouTube",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "Reading the solution to Rokhlin's problem on strong mixing: part IV",
+   "url": "https://www.youtube.com/watch?v=n63wR7typW0",
+   "first_seen": "2026-12-28T19:28:59Z"
   },
   {
    "time": "2026-12-27T06:53:23Z",
@@ -167,6 +169,15 @@
    "first_seen": "2026-12-28T01:25:11Z"
   },
   {
+   "time": "2026-12-27",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Knudsen-Weinberger conjecture: do analog and distributional category and topological complexity coincide on metrizable spaces?",
+   "url": "https://vibemathed.com/problem/knudsen-weinberger-conjecture-on-analog-and-distributional-category-and-topologi",
+   "first_seen": "2026-12-28T19:28:59Z"
+  },
+  {
    "time": "2026-12-26T17:36:16Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
@@ -189,6 +200,15 @@
    "platform": "证明核验",
    "source": "Vibemathed：AI 解题目录",
    "author": "",
+   "title": "Do the projections in M_3(Z[1/6]) have a Kochen-Specker coloring?",
+   "url": "https://vibemathed.com/problem/kochen-specker-colorability-of-projections-over-mathbb-z-1-6-in-dimension-three",
+   "first_seen": "2026-12-28T19:28:59Z"
+  },
+  {
+   "time": "2026-12-26",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
    "title": "The Perrin-Rindone preimage-rank conjecture for syntactic groups of finite codes",
    "url": "https://vibemathed.com/problem/perrin-rindone-s-preimage-rank-conjecture-for-syntactic-groups-of-finite-codes",
    "first_seen": "2026-12-28T01:25:11Z"
@@ -200,42 +220,6 @@
    "author": "",
    "title": "Two questions on groups of finite codes: the local degree bound and Frobenius groups of maximal prefix codes",
    "url": "https://vibemathed.com/problem/permutation-groups-of-finite-codes-sharp-local-degree-bound-and-frobenius-exclus",
-   "first_seen": "2026-12-28T01:25:11Z"
-  },
-  {
-   "time": "2026-12-25T11:08:07Z",
-   "platform": "博客",
-   "source": "加藤文元（note）",
-   "author": "",
-   "title": "IUT理論はいかにしてabc予想を証明しようとしているか（5）楕円曲線の退化をqで測る",
-   "url": "https://note.com/katobungen/n/n66b021488a51",
-   "first_seen": "2026-12-25T12:41:45Z"
-  },
-  {
-   "time": "2026-12-25",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Friedlander and Iwaniec's question on primes a^2+b^6: is their number of the expected order?",
-   "url": "https://vibemathed.com/problem/friedlander-iwaniec-conjecture-on-primes-of-the-form-a-2-b-6",
-   "first_seen": "2026-12-28T01:25:11Z"
-  },
-  {
-   "time": "2026-12-25",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "How fast does the number of homotopy types of simplicial complexes on n vertices grow?",
-   "url": "https://vibemathed.com/problem/growth-of-the-number-of-homotopy-types-of-simplicial-complexes-on-n-vertices",
-   "first_seen": "2026-12-28T01:25:11Z"
-  },
-  {
-   "time": "2026-12-25",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "The full Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
-   "url": "https://vibemathed.com/problem/full-birch-swinnerton-dyer-conjecture-elliptic-curves-over-q-and-abelian-varieti",
    "first_seen": "2026-12-28T01:25:11Z"
   }
  ]
