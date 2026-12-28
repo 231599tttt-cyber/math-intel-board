@@ -388,6 +388,12 @@ def main():
     slow = []
     def timed(g): t = time.time(); r = [run(s) for s in g]; slow.append((round(time.time() - t), g[0]["name"], len(g))); return r
     with cf.ThreadPoolExecutor(24) as ex: done = [r for g in ex.map(timed, groups.values()) for r in g]
+    for _ in range(4):  # YouTube 经常成批 503，过一会儿就好：全部抓完后把失败的频道再抓几轮，排在前面的重点人物先抓
+        bad = [n for n, (s, _, err) in enumerate(done) if err and s["kind"] == "youtube"]
+        if not bad: break
+        time.sleep(3)
+        with cf.ThreadPoolExecutor(3) as ex:
+            for n, r in zip(bad, ex.map(lambda n: run(done[n][0]), bad)): done[n] = r
     seen, res, undated, status = set(), [], [], {}
     for s, items, err in done:
         key = f"{s['platform']}/{s['name']}"; n = 0; times = []; H = max(a.hours, s.get("hours", 0)); cut = now - dt.timedelta(hours=H)

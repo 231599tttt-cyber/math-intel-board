@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:23:54Z",
+  "updated_at": "2026-12-28T09:53:13Z",
   "items": [
     {
       "type": "proof",
@@ -289,6 +289,29 @@
       "time_source": "接口",
       "id": "9b1945a2f4dc",
       "rank": 4
+    },
+    {
+      "type": "stance",
+      "person": "Terence Tao",
+      "platform": "YouTube",
+      "title_zh": "菲尔兹奖得主陶哲轩公开啃 AI 写的 40 页论文，读到一半直说：抢着第一个证明，现在是个“有毒的目标”",
+      "summary_zh": "陶哲轩 12 月 27 日在自己的频道更新了第四集读论文视频。论文是 OpenAI 9 月公布的，回答了罗赫林 1949 年提出的混合问题。他 15 年前就想给这道题造反例，没成功，写了篇博客就放下了。第一集里他承认当年判断错了：“事实证明我错了。”这一集他说，AI 公司只顾尽快发布，牺牲了论文的可读性。他还没读完，也没有宣布论文正确。",
+      "text_en": "just you know being the racing to be the first to prove something. I mean that's such a toxic uh goal at this point",
+      "quote_checked": "YouTube 视频自动字幕 57:52 起，未经人工校对",
+      "numbers": "论文 40 页；四集共约 4 小时 6 分钟还没读完；他让 AI 压缩成约 14 页的简化版再读",
+      "conflict_zh": "AI 公司抢着宣布解题，最懂这道题的人花几个小时还没读懂；他说积压的论文“历史上第一次”多到没人读",
+      "event": {
+        "label": "第一集发布于",
+        "date": "2026-12-21"
+      },
+      "url": "https://www.youtube.com/watch?v=n63wR7typW0",
+      "time": "2026-12-27T15:00:11Z",
+      "time_source": "接口",
+      "id": "1978df8e3709",
+      "rank": 1,
+      "person_title": "菲尔兹奖得主（2006）",
+      "star": "表态",
+      "fields": true
     },
     {
       "type": "proof",
@@ -956,102 +979,6 @@
       "person_title": "诺贝尔物理学奖得主（2020）",
       "star": "表态",
       "prize": true
-    },
-    {
-      "type": "proof",
-      "verify": "claimed",
-      "person": "Eren Ercan",
-      "role": "论文投稿人，单位未查到",
-      "platform": "Hexagon",
-      "title_zh": "60 年前的麦基恩熵猜想被宣布不成立：从第三阶开始，每一阶都错",
-      "summary_zh": "1966 年，麦基恩猜想某一串量总在“钟形曲线”那里最小，并证明了前两阶。新论文说，从第三阶起全部不成立，而且只有两个取值的简单例子就能推翻。论文用了 AI，作者说自己只核对并看懂了一部分。",
-      "text_en": "We show that the inequality is false for every",
-      "url": "https://hexagonmath.org/2612.08289",
-      "time": "2026-12-26T09:23:33Z",
-      "time_source": "接口",
-      "quote_checked": "Hexagon 摘要页",
-      "numbers": "1966 年提出；前 2 阶成立，第 3 阶起全错",
-      "conflict_zh": "猜了 60 年的规律，被一个只有两个取值的例子推翻",
-      "id": "734ef960793a",
-      "rank": 4,
-      "person_title": "论文投稿人，单位未查到"
-    },
-    {
-      "type": "ai",
-      "person": "Dave Goel",
-      "role": "论文投稿人，单位未查到",
-      "platform": "Hexagon",
-      "title_zh": "一个人一天放出 33 篇 AI 论文，还包括宣称证明 BSD 秩猜想的一大类情形；每一篇都标着：没有任何部分经人理解",
-      "summary_zh": "按投稿网站的记录统计，这 33 篇集中在不到 24 小时里，从数论、几何到磁铁和海啸都有。投稿人说，工作绝大部分由 Claude、ChatGPT 和 Gemini 完成，自己对正确性负全责，并打算给每篇配上电脑验证。目前都只是作者自己的说法。",
-      "text_en": "We prove the Birch and Swinnerton-Dyer rank conjecture in every dimension for two broad families of abelian varieties",
-      "url": "https://hexagonmath.org/2612.08080",
-      "time": "2026-12-26T09:04:06Z",
-      "time_source": "接口",
-      "numbers": "不到 24 小时 33 篇；33 篇全部标注“没有任何部分经人理解”",
-      "conflict_zh": "宣布的成果多到惊人，投稿人却标明没有一处被人看懂",
-      "id": "dffec9c22d35",
-      "rank": 4,
-      "person_title": "论文投稿人，单位未查到"
-    },
-    {
-      "type": "proof",
-      "person": "TianSha",
-      "platform": "GitHub",
-      "title_zh": "康威“每两条边恰好碰一次”猜想，用电脑一路查到 17 个点：没有反例",
-      "summary_zh": "猜想说边数不会超过点数。仓库把 17 个点的情形归结为 49 种，逐一排除。它建立在此前 16 个点的结果上，猜想的一般情形仍没解决。",
-      "text_en": "Computer-assisted verification of Conway's thrackle conjecture through 17 vertices",
-      "url": "https://github.com/TianSha-JS/conway-thrackle-research",
-      "time": "2026-12-26T06:39:42Z",
-      "time_source": "接口",
-      "conflict_zh": "查到 17 个点都对，离证明仍然很远",
-      "numbers": "17 个点；49 种情形",
-      "verify": "lean",
-      "missing": {
-        "头衔": "仓库页没写真实姓名和单位"
-      },
-      "id": "2aaf5d2fdc2b",
-      "rank": 4
-    },
-    {
-      "type": "stance",
-      "person": "Barbara Fantechi",
-      "platform": "Bluesky",
-      "title_zh": "代数几何学家 Fantechi：别老采访用 AI 的菲尔兹奖得主，肖尔策同样是领军人物",
-      "summary_zh": "有人在写关于 AI 的书，她劝对方也写写不用 AI 的数学家，并说这样的人不少。“肖尔策不用 AI”是她的说法，不是肖尔策本人的表态。",
-      "text_en": "Scholze is a leader as much as the combinatorics Field medalists",
-      "url": "https://bsky.app/profile/barbarafantechi.bsky.social/post/3n5kiole6n22i",
-      "time": "2026-12-26T06:36:28Z",
-      "time_source": "接口",
-      "conflict_zh": "镜头总对着用 AI 的得奖者，不用的人没人问",
-      "clash": {
-        "who": "代数几何学家 Fantechi",
-        "whom": "只采访 AI 支持者的媒体和作者",
-        "claim_zh": "她描述的现状：做组合数学的菲尔兹奖得主隔天就被采访一次"
-      },
-      "missing": {
-        "硬数字": "原文没有给数字"
-      },
-      "id": "e5c0a07b1d07",
-      "rank": 3,
-      "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
-    },
-    {
-      "type": "stance",
-      "person": "Barbara Fantechi",
-      "platform": "Bluesky",
-      "title_zh": "代数几何学家 Fantechi：我听到的博士生，有人爱上 AI，有人课题被 AI 抢先，有人被导师逼着用",
-      "summary_zh": "Fantechi 说自己不直接用，但经常和同行、学生聊，所以知道大家的真实处境。帖子没有点名具体是谁。",
-      "text_en": "I also hear from PhD students in love with it, those scooped by it, those pressured to use it by their advisor.",
-      "url": "https://bsky.app/profile/barbarafantechi.bsky.social/post/3n5ki2n4nvk2i",
-      "time": "2026-12-26T06:25:19Z",
-      "time_source": "接口",
-      "conflict_zh": "同样是博士生，有人受益，有人课题被抢，有人被迫使用",
-      "missing": {
-        "硬数字": "原帖没有数字"
-      },
-      "id": "ccd48415710c",
-      "rank": 3,
-      "person_title": "意大利国际高等研究院（SISSA）教授，代数几何"
     }
   ],
   "meetings_updated_at": "2026-12-28T08:47:02Z",
