@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T17:53:34Z",
+ "checked_at": "2026-12-29T23:26:47Z",
  "hours": 72,
  "sources": 23,
  "errors": [
@@ -137,6 +137,15 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
+   "title": "Minimal Fields Are Algebraically Closed",
+   "url": "https://anonymath.ai/papers/99YEVVTZ56GG",
+   "first_seen": "2026-12-29T23:26:47Z"
+  },
+  {
+   "time": "2026-12-29",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
    "title": "Weighted Matroid Intersection in n 1 + o ( 1 ) r ​ lo g ( W ) Independence Queries",
    "url": "https://anonymath.ai/papers/V6BBTMJY8N4W",
    "first_seen": "2026-12-29T02:35:31Z"
@@ -167,15 +176,6 @@
    "title": "Problem 1103: add OEIS A392165",
    "url": "https://github.com/teorth/erdosproblems/commit/b9083f0060cd9636c2d515b5a64b3b54cd3bb4cb",
    "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-28",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Tight hardness for scheduling with a uniform communication delay",
-   "url": "https://anonymath.ai/papers/1D61Z1K3JYSW",
-   "first_seen": "2026-12-28T01:25:11Z"
   },
   {
    "time": "2026-12-27T15:00:11Z",
