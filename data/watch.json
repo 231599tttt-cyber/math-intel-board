@@ -1,11 +1,99 @@
 {
- "checked_at": "2026-12-29T02:35:31Z",
+ "checked_at": "2026-12-29T09:58:56Z",
  "hours": 72,
  "sources": 23,
- "errors": [
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "items": [
+  {
+   "time": "2026-12-29T09:03:07Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: record the hexagon identifier checked for #1639's 22g row",
+   "url": "https://github.com/teorth/optimizationproblems/commit/493c2489c7ae6dd56f355bd0479dca263d648c72",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29T09:02:21Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: deferred queue for the 29 December scheduled pass",
+   "url": "https://github.com/teorth/optimizationproblems/commit/8c3995a034e5c65d0bfcab787da96df1d3571fb1",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29T08:55:11Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1644: 89e: asterisked upper bound 0.612541344340 * 2^-27 ([Kin2026b-89e])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/1a3125d8876da613ee4c2b2b0dd29849b97f5800",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29T08:54:49Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1643: 22a: asterisked upper bound < 8.568830824320 ([Sch2026-22a])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/a6a4bce379c7bb8e75392ce153ec070489fadd39",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29T08:54:01Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1642: 22b: asterisked bounds 1.81846 and 6.961982326570 for alternating knots",
+   "url": "https://github.com/teorth/optimizationproblems/commit/8d3e1d283d8a90d5e6c58e711ef3fbd1c262912c",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29T08:43:12Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "King AI",
+   "title": "89e: improve upper bound to 0.6125413444 * 2^-27* ([Kin2026b-89e])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/9e6ced8d99ea04e6b5e9e240dbfb07018c99924d",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29T03:35:16Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "stochastic-parrot-ftw",
+   "title": "392: mark the factorial factorisation sequences as in progress",
+   "url": "https://github.com/teorth/erdosproblems/commit/4b19a4a56a6c607cc00652d4966808eca6b7783f",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29T03:10:23Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "AIandLabor",
+   "title": "Add Lean proof links for problems 389, 396, 727",
+   "url": "https://github.com/teorth/erdosproblems/commit/0a40dfda4b59ae0708d20284e8e54836ca20a26e",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29T00:02:05Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdős problem 789 to OEIS A404152",
+   "url": "https://github.com/teorth/erdosproblems/commit/4b252965af758a1a25c9807fedfa595ef8dca5db",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
+  {
+   "time": "2026-12-29",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "A countable chain of hyperdegrees with no minimal upper bound",
+   "url": "https://anonymath.ai/papers/3P8WFTM20FVE",
+   "first_seen": "2026-12-29T09:58:56Z"
+  },
   {
    "time": "2026-12-29",
    "platform": "Anonymath",
@@ -14,6 +102,15 @@
    "title": "Mixing time and cutoff for Glauber dynamics on lozenge tilings of the hexagon",
    "url": "https://anonymath.ai/papers/58VSPJ0AZHZY",
    "first_seen": "2026-12-29T02:35:31Z"
+  },
+  {
+   "time": "2026-12-29",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "The Sharp Three-Quarters Bound for the Vickrey Auction with Duplicates",
+   "url": "https://anonymath.ai/papers/6N3DGJ8V71HQ",
+   "first_seen": "2026-12-29T09:58:56Z"
   },
   {
    "time": "2026-12-29",
@@ -34,58 +131,31 @@
    "first_seen": "2026-12-29T02:35:31Z"
   },
   {
-   "time": "2026-12-28T09:12:48Z",
+   "time": "2026-12-28T23:41:16Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the 28 Dec pass, and correct the #803 reading that froze seven branches",
-   "url": "https://github.com/teorth/optimizationproblems/commit/0a990b535e383cc3220d76bac04589ca287f1093",
-   "first_seen": "2026-12-28T19:28:59Z"
+   "source": "Erdős 问题数据库",
+   "author": "JennWick",
+   "title": "Problem 943: add OEIS A085254",
+   "url": "https://github.com/teorth/erdosproblems/commit/7deb92b5cefb8b4447fd837f5bf956412dffe1d6",
+   "first_seen": "2026-12-29T09:58:56Z"
   },
   {
-   "time": "2026-12-28T09:10:21Z",
+   "time": "2026-12-28T23:38:49Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "progress.md: add the entries #1599 and #1600 did not carry (22a, 84b)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/5de369e72011f0cb55b1ca743b25cdbace244b09",
-   "first_seen": "2026-12-28T19:28:59Z"
+   "source": "Erdős 问题数据库",
+   "author": "JennWick",
+   "title": "Problem 1103: add OEIS A392165",
+   "url": "https://github.com/teorth/erdosproblems/commit/b9083f0060cd9636c2d515b5a64b3b54cd3bb4cb",
+   "first_seen": "2026-12-29T09:58:56Z"
   },
   {
-   "time": "2026-12-28T09:04:26Z",
+   "time": "2026-12-28T23:07:41Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "110a, 110b: record H. Moriceau's independent replay from issue #1498; markers kept",
-   "url": "https://github.com/teorth/optimizationproblems/commit/e28a2cc8c34a1a5a96f35e8428790256e067384d",
-   "first_seen": "2026-12-28T19:28:59Z"
-  },
-  {
-   "time": "2026-12-28T08:59:58Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "progress.md: restore date order at the head of the list",
-   "url": "https://github.com/teorth/optimizationproblems/commit/cf99fa2ae99a5d1d1832fcf12a498475590b26eb",
-   "first_seen": "2026-12-28T19:28:59Z"
-  },
-  {
-   "time": "2026-12-28T08:58:08Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1613: 109b 0.643111* and 112b 0.435732* [Haz2026-109b112b], carrying [Eri2026-109b]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/41fce17c00b4f3e3aeda37fc5d7819e86c3a3419",
-   "first_seen": "2026-12-28T19:28:59Z"
-  },
-  {
-   "time": "2026-12-28T08:57:37Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1612: 31b upper bound < 676635618136/10^12 = 0.676635618136* [Son2026-kary-repeats]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/6c557ffee1113704f8271d53de65a3823ab6d812",
-   "first_seen": "2026-12-28T19:28:59Z"
+   "source": "Erdős 问题数据库",
+   "author": "manman4",
+   "title": "Link Erdős problem 863 to OEIS A402328",
+   "url": "https://github.com/teorth/erdosproblems/commit/62ee2f437ad75cddef641c766a219b16b4c420f5",
+   "first_seen": "2026-12-29T09:58:56Z"
   },
   {
    "time": "2026-12-28",
@@ -97,31 +167,13 @@
    "first_seen": "2026-12-28T01:25:11Z"
   },
   {
-   "time": "2026-12-27T20:40:39Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Terence Tao",
-   "title": "data: 738 Lean (formal-conjectures links PALOMAR-2026-12-19-000233)",
-   "url": "https://github.com/teorth/erdosproblems/commit/fac8a9364436832f5be0871e15c2ae942b1214ac",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27T17:40:37Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Aleksei Voskresenskii",
-   "title": "Problem 161: note Palomar-registered Lean 4 formalization of part (ii) and t != 3",
-   "url": "https://github.com/teorth/erdosproblems/commit/65c4a1b22a862551c5ea83d72159811a9a7fea14",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27T15:31:29Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Stackcalw",
-   "title": "Link Erdős problem 358 to OEIS A054845",
-   "url": "https://github.com/teorth/erdosproblems/commit/f805829f4b0fce53aac6f2944ebbc0c0efafdb19",
-   "first_seen": "2026-12-27T21:23:00Z"
+   "time": "2026-12-27T19:44:43Z",
+   "platform": "博客",
+   "source": "生物学·Eric Topol（Ground Truths）",
+   "author": "Eric Topol",
+   "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
+   "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
+   "first_seen": "2026-12-29T09:58:56Z"
   },
   {
    "time": "2026-12-27T15:00:11Z",
@@ -142,33 +194,6 @@
    "first_seen": "2026-12-27T10:03:31Z"
   },
   {
-   "time": "2026-12-27T03:28:05Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "manman4",
-   "title": "Link Erdős problem 813 to OEIS A404139",
-   "url": "https://github.com/teorth/erdosproblems/commit/a91f35d50f88f77ef2fd698968a0141858cd9a8d",
-   "first_seen": "2026-12-27T21:23:00Z"
-  },
-  {
-   "time": "2026-12-27",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Deterministic gap amplification for maximum biclique",
-   "url": "https://anonymath.ai/papers/0YPSAK0QTK49",
-   "first_seen": "2026-12-28T01:25:11Z"
-  },
-  {
-   "time": "2026-12-27",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "A Laguerre bound for the largest root of a mixed characteristic polynomial",
-   "url": "https://anonymath.ai/papers/14HD8G2ZSZ6J",
-   "first_seen": "2026-12-28T01:25:11Z"
-  },
-  {
    "time": "2026-12-27",
    "platform": "证明核验",
    "source": "Vibemathed：AI 解题目录",
@@ -176,15 +201,6 @@
    "title": "Knudsen-Weinberger conjecture: do analog and distributional category and topological complexity coincide on metrizable spaces?",
    "url": "https://vibemathed.com/problem/knudsen-weinberger-conjecture-on-analog-and-distributional-category-and-topologi",
    "first_seen": "2026-12-28T19:28:59Z"
-  },
-  {
-   "time": "2026-12-26T17:36:16Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "Terence Tao",
-   "title": "data: 885, 956, 1153, 1199 Lean (formal-conjectures links); maintenance: unpark #778 (merged)",
-   "url": "https://github.com/teorth/erdosproblems/commit/a9442af150d204cc94682d6099ac03df507d9d03",
-   "first_seen": "2026-12-26T20:21:08Z"
   },
   {
    "time": "2026-12-26",
