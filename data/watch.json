@@ -1,62 +1,82 @@
 {
- "checked_at": "2026-12-29T09:58:56Z",
+ "checked_at": "2026-12-29T17:53:34Z",
  "hours": 72,
  "sources": 23,
- "errors": [],
+ "errors": [
+  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+ ],
  "items": [
   {
-   "time": "2026-12-29T09:03:07Z",
+   "time": "2026-12-29T17:41:15Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: record the hexagon identifier checked for #1639's 22g row",
-   "url": "https://github.com/teorth/optimizationproblems/commit/493c2489c7ae6dd56f355bd0479dca263d648c72",
-   "first_seen": "2026-12-29T09:58:56Z"
+   "author": "Terence Tao",
+   "title": "Merge #1658: 89g: improve upper bound to 0.5911913258 * 2^-35* ([Bus2026-89g])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/65f2920919ad45b18dd35ab8c6c2d719f1ac4641",
+   "first_seen": "2026-12-29T17:53:34Z"
   },
   {
-   "time": "2026-12-29T09:02:21Z",
+   "time": "2026-12-29T17:40:25Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: deferred queue for the 29 December scheduled pass",
-   "url": "https://github.com/teorth/optimizationproblems/commit/8c3995a034e5c65d0bfcab787da96df1d3571fb1",
-   "first_seen": "2026-12-29T09:58:56Z"
+   "author": "Terence Tao",
+   "title": "Merge #1660: 30a: 11.000001* <= C_30 <= 11.999*, with a Lean proof",
+   "url": "https://github.com/teorth/optimizationproblems/commit/059c5c4205400316224ed30441c99f84a9f399be",
+   "first_seen": "2026-12-29T17:53:34Z"
   },
   {
-   "time": "2026-12-29T08:55:11Z",
+   "time": "2026-12-29T17:40:13Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1644: 89e: asterisked upper bound 0.612541344340 * 2^-27 ([Kin2026b-89e])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/1a3125d8876da613ee4c2b2b0dd29849b97f5800",
-   "first_seen": "2026-12-29T09:58:56Z"
+   "author": "Terence Tao",
+   "title": "Merge #1652: 30a: lower the Stanley–Wilf upper bound for 1324 to 12.477359*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/18e9562bece6eb4b91257c780f4bf89acd60e903",
+   "first_seen": "2026-12-29T17:53:34Z"
   },
   {
-   "time": "2026-12-29T08:54:49Z",
+   "time": "2026-12-29T17:40:02Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1643: 22a: asterisked upper bound < 8.568830824320 ([Sch2026-22a])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/a6a4bce379c7bb8e75392ce153ec070489fadd39",
-   "first_seen": "2026-12-29T09:58:56Z"
+   "author": "Terence Tao",
+   "title": "Merge #1662: 109a, 112a: proposed lower bounds 0.644813217842* and 0.558424627*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/cea866bf33dc2a14fb510e72067ae1896e5f5e5b",
+   "first_seen": "2026-12-29T17:53:34Z"
   },
   {
-   "time": "2026-12-29T08:54:01Z",
+   "time": "2026-12-29T17:39:51Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1642: 22b: asterisked bounds 1.81846 and 6.961982326570 for alternating knots",
-   "url": "https://github.com/teorth/optimizationproblems/commit/8d3e1d283d8a90d5e6c58e711ef3fbd1c262912c",
-   "first_seen": "2026-12-29T09:58:56Z"
+   "author": "Terence Tao",
+   "title": "Merge #1651: 109a, 112a: lower bounds >0.64350573* and >0.5572923*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/6f6c35389c9eb6f74d74dbe799abc5294587159c",
+   "first_seen": "2026-12-29T17:53:34Z"
   },
   {
-   "time": "2026-12-29T08:43:12Z",
+   "time": "2026-12-29T17:39:25Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "King AI",
-   "title": "89e: improve upper bound to 0.6125413444 * 2^-27* ([Kin2026b-89e])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/9e6ced8d99ea04e6b5e9e240dbfb07018c99924d",
-   "first_seen": "2026-12-29T09:58:56Z"
+   "author": "Terence Tao",
+   "title": "Merge #1646: 22c: add a note on figure-eight ropelength bounds (unverified)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/af55615c43b9ccec6c5ea3f0018f19ec61337ca4",
+   "first_seen": "2026-12-29T17:53:34Z"
+  },
+  {
+   "time": "2026-12-29T15:00:35Z",
+   "platform": "YouTube",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "Reading the solution to Rokhlin's problem on strong mixing: part V",
+   "url": "https://www.youtube.com/watch?v=kPuP91LrJyE",
+   "first_seen": "2026-12-29T17:53:34Z"
+  },
+  {
+   "time": "2026-12-29T08:56:00Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "AIandLabor",
+   "title": "Add proof links for 238 problems already marked Lean",
+   "url": "https://github.com/teorth/erdosproblems/commit/02918ddfa8207bfb4b25e2c4996e88bb5050199f",
+   "first_seen": "2026-12-29T17:53:34Z"
   },
   {
    "time": "2026-12-29T03:35:16Z",
@@ -149,15 +169,6 @@
    "first_seen": "2026-12-29T09:58:56Z"
   },
   {
-   "time": "2026-12-28T23:07:41Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "manman4",
-   "title": "Link Erdős problem 863 to OEIS A402328",
-   "url": "https://github.com/teorth/erdosproblems/commit/62ee2f437ad75cddef641c766a219b16b4c420f5",
-   "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
    "time": "2026-12-28",
    "platform": "Anonymath",
    "source": "最新论文",
@@ -165,15 +176,6 @@
    "title": "Tight hardness for scheduling with a uniform communication delay",
    "url": "https://anonymath.ai/papers/1D61Z1K3JYSW",
    "first_seen": "2026-12-28T01:25:11Z"
-  },
-  {
-   "time": "2026-12-27T19:44:43Z",
-   "platform": "博客",
-   "source": "生物学·Eric Topol（Ground Truths）",
-   "author": "Eric Topol",
-   "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
-   "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
-   "first_seen": "2026-12-29T09:58:56Z"
   },
   {
    "time": "2026-12-27T15:00:11Z",
@@ -201,33 +203,6 @@
    "title": "Knudsen-Weinberger conjecture: do analog and distributional category and topological complexity coincide on metrizable spaces?",
    "url": "https://vibemathed.com/problem/knudsen-weinberger-conjecture-on-analog-and-distributional-category-and-topologi",
    "first_seen": "2026-12-28T19:28:59Z"
-  },
-  {
-   "time": "2026-12-26",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Do the projections in M_3(Z[1/6]) have a Kochen-Specker coloring?",
-   "url": "https://vibemathed.com/problem/kochen-specker-colorability-of-projections-over-mathbb-z-1-6-in-dimension-three",
-   "first_seen": "2026-12-28T19:28:59Z"
-  },
-  {
-   "time": "2026-12-26",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "The Perrin-Rindone preimage-rank conjecture for syntactic groups of finite codes",
-   "url": "https://vibemathed.com/problem/perrin-rindone-s-preimage-rank-conjecture-for-syntactic-groups-of-finite-codes",
-   "first_seen": "2026-12-28T01:25:11Z"
-  },
-  {
-   "time": "2026-12-26",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Two questions on groups of finite codes: the local degree bound and Frobenius groups of maximal prefix codes",
-   "url": "https://vibemathed.com/problem/permutation-groups-of-finite-codes-sharp-local-degree-bound-and-frobenius-exclus",
-   "first_seen": "2026-12-28T01:25:11Z"
   }
  ]
 }
