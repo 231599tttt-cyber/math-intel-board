@@ -1,11 +1,38 @@
 {
- "checked_at": "2026-12-28T19:28:59Z",
+ "checked_at": "2026-12-29T02:35:31Z",
  "hours": 72,
  "sources": 23,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-29",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Mixing time and cutoff for Glauber dynamics on lozenge tilings of the hexagon",
+   "url": "https://anonymath.ai/papers/58VSPJ0AZHZY",
+   "first_seen": "2026-12-29T02:35:31Z"
+  },
+  {
+   "time": "2026-12-29",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Weighted Matroid Intersection in n 1 + o ( 1 ) r ​ lo g ( W ) Independence Queries",
+   "url": "https://anonymath.ai/papers/V6BBTMJY8N4W",
+   "first_seen": "2026-12-29T02:35:31Z"
+  },
+  {
+   "time": "2026-12-29",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "A Lower Bound for the Triangulation Walk",
+   "url": "https://anonymath.ai/papers/Y1RRFYAQQSS9",
+   "first_seen": "2026-12-29T02:35:31Z"
+  },
   {
    "time": "2026-12-28T09:12:48Z",
    "platform": "GitHub",
@@ -143,33 +170,6 @@
   },
   {
    "time": "2026-12-27",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "An Improved Approximation Algorithm for Directed Sparsest Cut in Planar Digraphs",
-   "url": "https://anonymath.ai/papers/1MF42X5PGK23",
-   "first_seen": "2026-12-27T10:03:31Z"
-  },
-  {
-   "time": "2026-12-27",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Optimal Deterministic Parameterized Approximation for Submodular Covering",
-   "url": "https://anonymath.ai/papers/4N25BZW041AG",
-   "first_seen": "2026-12-27T10:03:31Z"
-  },
-  {
-   "time": "2026-12-27",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Proof Search and Disjoint Contradictions in Bounded-Depth Frege",
-   "url": "https://anonymath.ai/papers/5E3TQ4HAR6P0",
-   "first_seen": "2026-12-28T01:25:11Z"
-  },
-  {
-   "time": "2026-12-27",
    "platform": "证明核验",
    "source": "Vibemathed：AI 解题目录",
    "author": "",
@@ -184,15 +184,6 @@
    "author": "Terence Tao",
    "title": "data: 885, 956, 1153, 1199 Lean (formal-conjectures links); maintenance: unpark #778 (merged)",
    "url": "https://github.com/teorth/erdosproblems/commit/a9442af150d204cc94682d6099ac03df507d9d03",
-   "first_seen": "2026-12-26T20:21:08Z"
-  },
-  {
-   "time": "2026-12-26T01:25:45Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "rexhaxyz",
-   "title": "Change formal status to 'Lean' in problems.yaml",
-   "url": "https://github.com/teorth/erdosproblems/commit/219a9d56a7e1675fadea4234d322ab966c19768c",
    "first_seen": "2026-12-26T20:21:08Z"
   },
   {
