@@ -1,64 +1,71 @@
 {
- "checked_at": "2026-12-30T11:22:00Z",
+ "checked_at": "2026-12-30T18:35:29Z",
  "hours": 72,
  "sources": 23,
- "errors": [
-  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
- ],
+ "errors": [],
  "items": [
   {
-   "time": "2026-12-30T09:24:23Z",
+   "time": "2026-12-30T16:30:01Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "MAINTENANCE: deferred queue for the 30 December scheduled pass",
-   "url": "https://github.com/teorth/optimizationproblems/commit/01774fdaf99fade1b619d682229c19ad25a75e71",
-   "first_seen": "2026-12-30T11:22:00Z"
+   "author": "Terence Tao",
+   "title": "Merge #1708: 117a: improve lower bound to 1.145209* ([Tit2026-117a])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/fb28f7ffa7eb629918cc98826977ccc184fffd47",
+   "first_seen": "2026-12-30T18:35:29Z"
   },
   {
-   "time": "2026-12-30T09:12:59Z",
+   "time": "2026-12-30T16:29:53Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "41b: record the NIGHTFALL independent review of the single-Z deduction, marker kept",
-   "url": "https://github.com/teorth/optimizationproblems/commit/1941097f94379e636c5d8f1111532215e5a53481",
-   "first_seen": "2026-12-30T11:22:00Z"
+   "author": "Terence Tao",
+   "title": "Merge #1707: 89e: improve upper bound to 0.6125377816 * 2^-27* ([Kin2026c-89e])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/35c2eab76cd3f2c1ab81675c82e4b978cdd5ea7e",
+   "first_seen": "2026-12-30T18:35:29Z"
   },
   {
-   "time": "2026-12-30T09:06:33Z",
+   "time": "2026-12-30T16:29:45Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1696: 87a: improve upper bound to 524.757662* via three-break Witt-vector dyadic quotients [Col2026-87a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/5c26399b1aa8ffa104c938bc4c4fc1db9b1300e4",
-   "first_seen": "2026-12-30T11:22:00Z"
+   "author": "Terence Tao",
+   "title": "Merge #1706: 84a: improve lower bound to 1.048048066* [Col2026-84a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/7ab824db3ec6c0e589330bb4f98ce00aace6cd8c",
+   "first_seen": "2026-12-30T18:35:29Z"
   },
   {
-   "time": "2026-12-30T09:05:01Z",
+   "time": "2026-12-30T16:29:37Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1676 (updated head): 36a: add Zenodo DOI 10.5281/zenodo.25785568",
-   "url": "https://github.com/teorth/optimizationproblems/commit/e1b34cd1bb0873d03c3c6a1a23b2ad3c304fb060",
-   "first_seen": "2026-12-30T11:22:00Z"
+   "author": "Terence Tao",
+   "title": "Merge #1705: 109a: raise the proposed planar Euclidean MST lower bound to 0.644851684142758830*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/2ea808bcfd78616c33d314e7194492ff3249f395",
+   "first_seen": "2026-12-30T18:35:29Z"
   },
   {
-   "time": "2026-12-30T09:03:27Z",
+   "time": "2026-12-30T16:29:30Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1695: 6a: improve lower bound to 2807169/6944650 (~0.4042203710*, rho = 7.00e-5)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/daa545994f54aa46c3d9b9215d215ab3dccbb6b5",
-   "first_seen": "2026-12-30T11:22:00Z"
+   "author": "Terence Tao",
+   "title": "Merge #1704: 1c: upper bound 0.410742* via signed arc masses and an annular term [Xu2026-1c]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/7ced466c321979639419883f0869379278194db4",
+   "first_seen": "2026-12-30T18:35:29Z"
   },
   {
-   "time": "2026-12-30T09:03:11Z",
+   "time": "2026-12-30T16:29:22Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude",
-   "title": "Merge #1694: 33a: improve lower bound to 720575940379279350/2016437848047353773* ([Col2026-33a])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/f95935d74d4b28071fe0aa6d2a1af6699f1b7a02",
-   "first_seen": "2026-12-30T11:22:00Z"
+   "author": "Terence Tao",
+   "title": "Merge #1703: 89g: improve upper bound to 0.5911683728 * 2^-35* ([Tit2026-89g])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/dd90e923c8dafc67e801f58d6cc5e30b226c8144",
+   "first_seen": "2026-12-30T18:35:29Z"
+  },
+  {
+   "time": "2026-12-30",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Reducing Planted Dense Subgraph Recovery to Imbalanced SBM Detection",
+   "url": "https://anonymath.ai/papers/4R08VF4K12E0",
+   "first_seen": "2026-12-30T18:35:29Z"
   },
   {
    "time": "2026-12-30",
@@ -77,6 +84,15 @@
    "title": "1.034 Hardness for Metric TSP",
    "url": "https://anonymath.ai/papers/CVKY9CPQ2JNM",
    "first_seen": "2026-12-30T03:43:22Z"
+  },
+  {
+   "time": "2026-12-30",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Finitely Axiomatizable ω-Categorical Supersimple Theories from Alternating Forms",
+   "url": "https://anonymath.ai/papers/JMVPDMB1VR2B",
+   "first_seen": "2026-12-30T18:35:29Z"
   },
   {
    "time": "2026-12-29T15:00:35Z",
@@ -142,24 +158,6 @@
    "first_seen": "2026-12-29T02:35:31Z"
   },
   {
-   "time": "2026-12-29",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "The Sharp Three-Quarters Bound for the Vickrey Auction with Duplicates",
-   "url": "https://anonymath.ai/papers/6N3DGJ8V71HQ",
-   "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-29",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Minimal Fields Are Algebraically Closed",
-   "url": "https://anonymath.ai/papers/99YEVVTZ56GG",
-   "first_seen": "2026-12-29T23:26:47Z"
-  },
-  {
    "time": "2026-12-28T23:41:16Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
@@ -185,24 +183,6 @@
    "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
    "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
    "first_seen": "2026-12-30T11:22:00Z"
-  },
-  {
-   "time": "2026-12-27T15:00:11Z",
-   "platform": "YouTube",
-   "source": "Terence Tao（陶哲轩）",
-   "author": "Terence Tao",
-   "title": "Reading the solution to Rokhlin's problem on strong mixing: part IV",
-   "url": "https://www.youtube.com/watch?v=n63wR7typW0",
-   "first_seen": "2026-12-30T11:22:00Z"
-  },
-  {
-   "time": "2026-12-27",
-   "platform": "证明核验",
-   "source": "Vibemathed：AI 解题目录",
-   "author": "",
-   "title": "Knudsen-Weinberger conjecture: do analog and distributional category and topological complexity coincide on metrizable spaces?",
-   "url": "https://vibemathed.com/problem/knudsen-weinberger-conjecture-on-analog-and-distributional-category-and-topologi",
-   "first_seen": "2026-12-28T19:28:59Z"
   }
  ]
 }
