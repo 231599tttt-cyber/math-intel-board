@@ -1,13 +1,74 @@
 {
- "checked_at": "2026-12-30T03:43:22Z",
+ "checked_at": "2026-12-30T11:22:00Z",
  "hours": 72,
  "sources": 23,
  "errors": [
-  "YouTube/Terence Tao（陶哲轩）: HTTPError: HTTP Error 503: Service Unavailable",
-  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
-  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+  "证明核验/Andrew Sutherland 的 Lean 核验页: URLError: <urlopen error timed out>"
  ],
  "items": [
+  {
+   "time": "2026-12-30T09:24:23Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "MAINTENANCE: deferred queue for the 30 December scheduled pass",
+   "url": "https://github.com/teorth/optimizationproblems/commit/01774fdaf99fade1b619d682229c19ad25a75e71",
+   "first_seen": "2026-12-30T11:22:00Z"
+  },
+  {
+   "time": "2026-12-30T09:12:59Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "41b: record the NIGHTFALL independent review of the single-Z deduction, marker kept",
+   "url": "https://github.com/teorth/optimizationproblems/commit/1941097f94379e636c5d8f1111532215e5a53481",
+   "first_seen": "2026-12-30T11:22:00Z"
+  },
+  {
+   "time": "2026-12-30T09:06:33Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1696: 87a: improve upper bound to 524.757662* via three-break Witt-vector dyadic quotients [Col2026-87a]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/5c26399b1aa8ffa104c938bc4c4fc1db9b1300e4",
+   "first_seen": "2026-12-30T11:22:00Z"
+  },
+  {
+   "time": "2026-12-30T09:05:01Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1676 (updated head): 36a: add Zenodo DOI 10.5281/zenodo.25785568",
+   "url": "https://github.com/teorth/optimizationproblems/commit/e1b34cd1bb0873d03c3c6a1a23b2ad3c304fb060",
+   "first_seen": "2026-12-30T11:22:00Z"
+  },
+  {
+   "time": "2026-12-30T09:03:27Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1695: 6a: improve lower bound to 2807169/6944650 (~0.4042203710*, rho = 7.00e-5)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/daa545994f54aa46c3d9b9215d215ab3dccbb6b5",
+   "first_seen": "2026-12-30T11:22:00Z"
+  },
+  {
+   "time": "2026-12-30T09:03:11Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1694: 33a: improve lower bound to 720575940379279350/2016437848047353773* ([Col2026-33a])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/f95935d74d4b28071fe0aa6d2a1af6699f1b7a02",
+   "first_seen": "2026-12-30T11:22:00Z"
+  },
+  {
+   "time": "2026-12-30",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "On Parameterized Inapproximability of k-Biclique Problem",
+   "url": "https://anonymath.ai/papers/6NYGER2YG2CN",
+   "first_seen": "2026-12-30T11:22:00Z"
+  },
   {
    "time": "2026-12-30",
    "platform": "Anonymath",
@@ -18,58 +79,13 @@
    "first_seen": "2026-12-30T03:43:22Z"
   },
   {
-   "time": "2026-12-29T17:41:15Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
+   "time": "2026-12-29T15:00:35Z",
+   "platform": "YouTube",
+   "source": "Terence Tao（陶哲轩）",
    "author": "Terence Tao",
-   "title": "Merge #1658: 89g: improve upper bound to 0.5911913258 * 2^-35* ([Bus2026-89g])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/65f2920919ad45b18dd35ab8c6c2d719f1ac4641",
-   "first_seen": "2026-12-29T17:53:34Z"
-  },
-  {
-   "time": "2026-12-29T17:40:25Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1660: 30a: 11.000001* <= C_30 <= 11.999*, with a Lean proof",
-   "url": "https://github.com/teorth/optimizationproblems/commit/059c5c4205400316224ed30441c99f84a9f399be",
-   "first_seen": "2026-12-29T17:53:34Z"
-  },
-  {
-   "time": "2026-12-29T17:40:13Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1652: 30a: lower the Stanley–Wilf upper bound for 1324 to 12.477359*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/18e9562bece6eb4b91257c780f4bf89acd60e903",
-   "first_seen": "2026-12-29T17:53:34Z"
-  },
-  {
-   "time": "2026-12-29T17:40:02Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1662: 109a, 112a: proposed lower bounds 0.644813217842* and 0.558424627*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/cea866bf33dc2a14fb510e72067ae1896e5f5e5b",
-   "first_seen": "2026-12-29T17:53:34Z"
-  },
-  {
-   "time": "2026-12-29T17:39:51Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1651: 109a, 112a: lower bounds >0.64350573* and >0.5572923*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/6f6c35389c9eb6f74d74dbe799abc5294587159c",
-   "first_seen": "2026-12-29T17:53:34Z"
-  },
-  {
-   "time": "2026-12-29T17:39:25Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1646: 22c: add a note on figure-eight ropelength bounds (unverified)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/af55615c43b9ccec6c5ea3f0018f19ec61337ca4",
-   "first_seen": "2026-12-29T17:53:34Z"
+   "title": "Reading the solution to Rokhlin's problem on strong mixing: part V",
+   "url": "https://www.youtube.com/watch?v=kPuP91LrJyE",
+   "first_seen": "2026-12-30T11:22:00Z"
   },
   {
    "time": "2026-12-29T08:56:00Z",
@@ -144,15 +160,6 @@
    "first_seen": "2026-12-29T23:26:47Z"
   },
   {
-   "time": "2026-12-29",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Weighted Matroid Intersection in n 1 + o ( 1 ) r ​ lo g ( W ) Independence Queries",
-   "url": "https://anonymath.ai/papers/V6BBTMJY8N4W",
-   "first_seen": "2026-12-29T02:35:31Z"
-  },
-  {
    "time": "2026-12-28T23:41:16Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
@@ -171,13 +178,22 @@
    "first_seen": "2026-12-29T09:58:56Z"
   },
   {
-   "time": "2026-12-27T06:53:23Z",
-   "platform": "GitHub",
-   "source": "OpenAI 数学证明",
-   "author": "Dan Roberts",
-   "title": "Add December 25 mathematics manuscripts and Lean formalizations",
-   "url": "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
-   "first_seen": "2026-12-27T10:03:31Z"
+   "time": "2026-12-27T19:44:43Z",
+   "platform": "博客",
+   "source": "生物学·Eric Topol（Ground Truths）",
+   "author": "Eric Topol",
+   "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
+   "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
+   "first_seen": "2026-12-30T11:22:00Z"
+  },
+  {
+   "time": "2026-12-27T15:00:11Z",
+   "platform": "YouTube",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "Reading the solution to Rokhlin's problem on strong mixing: part IV",
+   "url": "https://www.youtube.com/watch?v=n63wR7typW0",
+   "first_seen": "2026-12-30T11:22:00Z"
   },
   {
    "time": "2026-12-27",
