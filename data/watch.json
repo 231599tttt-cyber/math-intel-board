@@ -1,11 +1,22 @@
 {
- "checked_at": "2026-12-29T23:26:47Z",
+ "checked_at": "2026-12-30T03:43:22Z",
  "hours": 72,
  "sources": 23,
  "errors": [
+  "YouTube/Terence Tao（陶哲轩）: HTTPError: HTTP Error 503: Service Unavailable",
+  "YouTube/Quanta Magazine: HTTPError: HTTP Error 503: Service Unavailable",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-30",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "1.034 Hardness for Metric TSP",
+   "url": "https://anonymath.ai/papers/CVKY9CPQ2JNM",
+   "first_seen": "2026-12-30T03:43:22Z"
+  },
   {
    "time": "2026-12-29T17:41:15Z",
    "platform": "GitHub",
@@ -58,15 +69,6 @@
    "author": "Terence Tao",
    "title": "Merge #1646: 22c: add a note on figure-eight ropelength bounds (unverified)",
    "url": "https://github.com/teorth/optimizationproblems/commit/af55615c43b9ccec6c5ea3f0018f19ec61337ca4",
-   "first_seen": "2026-12-29T17:53:34Z"
-  },
-  {
-   "time": "2026-12-29T15:00:35Z",
-   "platform": "YouTube",
-   "source": "Terence Tao（陶哲轩）",
-   "author": "Terence Tao",
-   "title": "Reading the solution to Rokhlin's problem on strong mixing: part V",
-   "url": "https://www.youtube.com/watch?v=kPuP91LrJyE",
    "first_seen": "2026-12-29T17:53:34Z"
   },
   {
@@ -151,15 +153,6 @@
    "first_seen": "2026-12-29T02:35:31Z"
   },
   {
-   "time": "2026-12-29",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "A Lower Bound for the Triangulation Walk",
-   "url": "https://anonymath.ai/papers/Y1RRFYAQQSS9",
-   "first_seen": "2026-12-29T02:35:31Z"
-  },
-  {
    "time": "2026-12-28T23:41:16Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
@@ -176,15 +169,6 @@
    "title": "Problem 1103: add OEIS A392165",
    "url": "https://github.com/teorth/erdosproblems/commit/b9083f0060cd9636c2d515b5a64b3b54cd3bb4cb",
    "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-27T15:00:11Z",
-   "platform": "YouTube",
-   "source": "Terence Tao（陶哲轩）",
-   "author": "Terence Tao",
-   "title": "Reading the solution to Rokhlin's problem on strong mixing: part IV",
-   "url": "https://www.youtube.com/watch?v=n63wR7typW0",
-   "first_seen": "2026-12-28T19:28:59Z"
   },
   {
    "time": "2026-12-27T06:53:23Z",
