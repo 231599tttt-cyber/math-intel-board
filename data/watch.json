@@ -1,8 +1,10 @@
 {
- "checked_at": "2026-12-30T18:35:29Z",
+ "checked_at": "2026-12-30T23:59:22Z",
  "hours": 72,
  "sources": 23,
- "errors": [],
+ "errors": [
+  "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
+ ],
  "items": [
   {
    "time": "2026-12-30T16:30:01Z",
@@ -174,15 +176,6 @@
    "title": "Problem 1103: add OEIS A392165",
    "url": "https://github.com/teorth/erdosproblems/commit/b9083f0060cd9636c2d515b5a64b3b54cd3bb4cb",
    "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-27T19:44:43Z",
-   "platform": "博客",
-   "source": "生物学·Eric Topol（Ground Truths）",
-   "author": "Eric Topol",
-   "title": "How to Make Galleri and Whole-Body MRI Better Tests to Detect Cancer",
-   "url": "https://erictopol.substack.com/p/how-to-make-galleri-and-whole-body",
-   "first_seen": "2026-12-30T11:22:00Z"
   }
  ]
 }
