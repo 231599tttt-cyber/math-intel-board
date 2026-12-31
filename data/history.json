@@ -1,4 +1,10 @@
 [
+ {"time": "2026-12-31T15:08:36Z", "person": "Sven Manthe", "title_zh": "作者在论文里坦白：这些证明技术上我自己也不懂，但我相信它们是对的", "url": "https://hexagonmath.org/2612.13373"},
+ {"time": "2026-12-31T15:00:34Z", "person": "Terence Tao", "title_zh": "菲尔兹奖得主陶哲轩新视频读一篇“人写的”论文：只为刷低纪录的比赛没什么意义，那种活该交给 AI", "url": "https://www.youtube.com/watch?v=kwtfqXM0ujA"},
+ {"time": "2026-12-31T14:53:17Z", "person": "Kevin Bogner", "title_zh": "怎么查数据库，又不让对方知道你查了什么？新论文称把所需流量压到极低，几乎全由 AI 完成", "url": "https://hexagonmath.org/2612.13370"},
+ {"time": "2026-12-31T14:53:03Z", "person": "Lassina Dembélé, Luis Dieulefait, Nuno Freitas, Ariel Pacetti", "title_zh": "四位数论作者称把“塞尔模性猜想”的弱形式推广到更大的数系，页面标明主要由 AI 行文", "url": "https://hexagonmath.org/2612.13362"},
+ {"time": "2026-12-31T14:52:05Z", "person": "Gary Marcus", "title_zh": "马库斯年终总结：2026 年 AI 虎头蛇尾，除了数学进步巨大，最近几个月都很糟", "url": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather"},
+ {"time": "2026-12-31T14:39:29Z", "person": "Tom Gur, Thomas Ranner", "title_zh": "匿名者用 1800 万行代码宣称证出“数学大一统”的一块，剑桥学者：最近两个月过后，什么都不会让我吃惊了", "url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&utm_content=mathematics&utm_medium=RSS&utm_source=NSNS"},
  {"time": "2026-12-31T14:08:37Z", "person": "Toru Tanaka", "title_zh": "一个著名图论猜想被 AI 推翻后，有人想换个条件救回来；新论文说：换了也不行", "url": "https://hexagonmath.org/2612.13334"},
  {"time": "2026-12-31T13:53:23Z", "person": "Daniel Cahill", "title_zh": "经典“夜里过桥”谜题有了新规律：桥上能站几个人都行，人够多以后，最短时间按固定公式增长", "url": "https://hexagonmath.org/2612.13325"},
  {"time": "2026-12-31T13:35:00Z", "person": "James Maynard", "title_zh": "菲尔兹奖得主梅纳德：AI 开始自己造数学理论了，这些理论在我看来“完全陌生”", "url": "https://www.mediaite.com/media/tech/experts-believe-ai-has-created-a-new-kind-of-math-looks-totally-strange-to-me/"},
