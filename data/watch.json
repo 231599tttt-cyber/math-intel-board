@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T14:18:24Z",
+ "checked_at": "2026-12-31T20:58:20Z",
  "hours": 72,
  "sources": 23,
  "errors": [
@@ -7,58 +7,76 @@
  ],
  "items": [
   {
-   "time": "2026-12-31T09:15:04Z",
+   "time": "2026-12-31T17:27:00Z",
    "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "MAINTENANCE.md: record #1728, merged after the triage snapshot",
-   "url": "https://github.com/teorth/optimizationproblems/commit/da7d0d05c5c868af10d973123593a43f70270e17",
-   "first_seen": "2026-12-31T14:18:24Z"
+   "source": "Erdős 问题数据库",
+   "author": "Terence Tao",
+   "title": "data: 212 and 1081 Lean (formal-conjectures links); maintenance: note the 2026-12-29 edit of the 742 page on #570",
+   "url": "https://github.com/teorth/erdosproblems/commit/cbf0bd9560a1b94976026c9faedb7e11b6c38f57",
+   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
-   "time": "2026-12-31T09:14:01Z",
+   "time": "2026-12-31T17:15:42Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "Merge #1728: 13a: lower bound 0.244600* and upper bound 0.2473294827*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/f2d123d8b16889738764088541056cb5dd1e14b7",
-   "first_seen": "2026-12-31T14:18:24Z"
+   "author": "Terence Tao",
+   "title": "MAINTENANCE.md: 31 Dec maintainer decisions; 22h progress entry in the standard form",
+   "url": "https://github.com/teorth/optimizationproblems/commit/7ae97081fe22dddf0032de7b07a399c08e6e44ae",
+   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
-   "time": "2026-12-31T09:13:52Z",
+   "time": "2026-12-31T17:14:48Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "MAINTENANCE.md: unbold #1709 and #1715 so held_numbers() stops parking them",
-   "url": "https://github.com/teorth/optimizationproblems/commit/bb71567a4707a66a16724e800f6d976024f895ab",
-   "first_seen": "2026-12-31T14:18:24Z"
+   "author": "Terence Tao",
+   "title": "Merge #1733: 22h: trefoil pearl number with Klotz's proposal and a lower bound of 14*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/1fab73e2ab7997ba40795c4a208226b919264a8a",
+   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
-   "time": "2026-12-31T09:11:52Z",
+   "time": "2026-12-31T17:13:50Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "MAINTENANCE.md: record the 31 December pass in the deferred queue",
-   "url": "https://github.com/teorth/optimizationproblems/commit/dffb4e7f078241f9d51eebfecf7d2b56fe6d7d91",
-   "first_seen": "2026-12-31T14:18:24Z"
+   "author": "Terence Tao",
+   "title": "Merge #1722: Create 22h: Pearl necklace number of the trefoil knot",
+   "url": "https://github.com/teorth/optimizationproblems/commit/b8edc93802c70c423880d0ad3ead57a46e41091c",
+   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
-   "time": "2026-12-31T09:07:43Z",
+   "time": "2026-12-31T17:13:11Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Joost de Winter",
-   "title": "13a: improved bounds 0.244600* [dW2026-13aL] and 0.2473294827* [dW2026-13aR4]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/9cc81115276afda5bfe784a5b660bcb919d26538",
-   "first_seen": "2026-12-31T14:18:24Z"
+   "author": "Terence Tao",
+   "title": "Merge #1715: 22g: consolidate #1684 and #1692 and propose a 3.34* lower bound",
+   "url": "https://github.com/teorth/optimizationproblems/commit/2901188dc72c34ec52fc39ee39563e7403f039ad",
+   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
-   "time": "2026-12-31T09:00:14Z",
+   "time": "2026-12-31T17:12:03Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Claude (maintenance pass)",
-   "title": "progress.md: restore date order at the head after the 31 Dec merges",
-   "url": "https://github.com/teorth/optimizationproblems/commit/4508b2def0f3065de5cf2d2ffbccbc783d4c52ca",
-   "first_seen": "2026-12-31T14:18:24Z"
+   "author": "Terence Tao",
+   "title": "Merge #1677: 41b: sharp single-Z theorem and matching construction at each sufficiently large fixed gap (Lean, markers retained)",
+   "url": "https://github.com/teorth/optimizationproblems/commit/6eabcea6068fe8687a4db261e4c1bf8ff928041f",
+   "first_seen": "2026-12-31T20:58:20Z"
+  },
+  {
+   "time": "2026-12-31T17:10:54Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Terence Tao",
+   "title": "Merge #1741: 3c: upper bound 391/224 = 7/4 - 1/224 [Hoo2026-3c], Palomar-registered",
+   "url": "https://github.com/teorth/optimizationproblems/commit/0b9b28d116b18c1bb357062439061fabd902c597",
+   "first_seen": "2026-12-31T20:58:20Z"
+  },
+  {
+   "time": "2026-12-31T15:00:34Z",
+   "platform": "YouTube",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "Reading Julia Stadlmann's paper on bounded gaps between primes",
+   "url": "https://www.youtube.com/watch?v=kwtfqXM0ujA",
+   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
    "time": "2026-12-31",
@@ -68,6 +86,42 @@
    "title": "Subquadratic Hardness of Approximating Euclidean Closest Pair under Planted OVH",
    "url": "https://anonymath.ai/papers/59M3FD83AHRV",
    "first_seen": "2026-12-31T14:18:24Z"
+  },
+  {
+   "time": "2026-12-31",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Sharp Bounds and Equality Cases for the Vickrey Auction with Duplicates",
+   "url": "https://anonymath.ai/papers/8CAT91RH4AS4",
+   "first_seen": "2026-12-31T20:58:20Z"
+  },
+  {
+   "time": "2026-12-31",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Halfspaces Are Hard to Learn Properly After a Single Autoregressive Composition",
+   "url": "https://anonymath.ai/papers/CY1RGVPYDY89",
+   "first_seen": "2026-12-31T20:58:20Z"
+  },
+  {
+   "time": "2026-12-31",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "A proposed counterexample to Geller’s conjecture",
+   "url": "https://anonymath.ai/papers/PKWYX6BC90X2",
+   "first_seen": "2026-12-31T20:58:20Z"
+  },
+  {
+   "time": "2026-12-30T06:33:26Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "AIandLabor",
+   "title": "Add Lean proof links for 6 problems",
+   "url": "https://github.com/teorth/erdosproblems/commit/1f82c7a558f2d976584868f534ea7778ed9c8e99",
+   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
    "time": "2026-12-30",
@@ -88,24 +142,6 @@
    "first_seen": "2026-12-30T11:22:00Z"
   },
   {
-   "time": "2026-12-30",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "1.034 Hardness for Metric TSP",
-   "url": "https://anonymath.ai/papers/CVKY9CPQ2JNM",
-   "first_seen": "2026-12-30T03:43:22Z"
-  },
-  {
-   "time": "2026-12-30",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Finitely Axiomatizable ω-Categorical Supersimple Theories from Alternating Forms",
-   "url": "https://anonymath.ai/papers/JMVPDMB1VR2B",
-   "first_seen": "2026-12-30T18:35:29Z"
-  },
-  {
    "time": "2026-12-29T15:00:35Z",
    "platform": "YouTube",
    "source": "Terence Tao（陶哲轩）",
@@ -113,6 +149,24 @@
    "title": "Reading the solution to Rokhlin's problem on strong mixing: part V",
    "url": "https://www.youtube.com/watch?v=kPuP91LrJyE",
    "first_seen": "2026-12-30T11:22:00Z"
+  },
+  {
+   "time": "2026-12-29T09:22:00Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Karnati Praveen",
+   "title": "Problem 690: link A038110/A038111, A342479/A342480, A378720/A378721 (d_k(p) for k = 1, 2, 3)",
+   "url": "https://github.com/teorth/erdosproblems/commit/2ffbae19e6982d56564aa7c0f34e3934ea3d9211",
+   "first_seen": "2026-12-31T20:58:20Z"
+  },
+  {
+   "time": "2026-12-29T09:21:55Z",
+   "platform": "GitHub",
+   "source": "Erdős 问题数据库",
+   "author": "Karnati Praveen",
+   "title": "Problem 415: link A328056, A326817, A078776, A327880 (monotone runs of phi)",
+   "url": "https://github.com/teorth/erdosproblems/commit/e1e5787d741a1908737c89ce8cd640b1c2fc9bb2",
+   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
    "time": "2026-12-29T08:56:00Z",
@@ -130,51 +184,6 @@
    "author": "stochastic-parrot-ftw",
    "title": "392: mark the factorial factorisation sequences as in progress",
    "url": "https://github.com/teorth/erdosproblems/commit/4b19a4a56a6c607cc00652d4966808eca6b7783f",
-   "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-29T03:10:23Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "AIandLabor",
-   "title": "Add Lean proof links for problems 389, 396, 727",
-   "url": "https://github.com/teorth/erdosproblems/commit/0a40dfda4b59ae0708d20284e8e54836ca20a26e",
-   "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-29T00:02:05Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "manman4",
-   "title": "Link Erdős problem 789 to OEIS A404152",
-   "url": "https://github.com/teorth/erdosproblems/commit/4b252965af758a1a25c9807fedfa595ef8dca5db",
-   "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-29",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "A countable chain of hyperdegrees with no minimal upper bound",
-   "url": "https://anonymath.ai/papers/3P8WFTM20FVE",
-   "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-28T23:41:16Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "JennWick",
-   "title": "Problem 943: add OEIS A085254",
-   "url": "https://github.com/teorth/erdosproblems/commit/7deb92b5cefb8b4447fd837f5bf956412dffe1d6",
-   "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-28T23:38:49Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "JennWick",
-   "title": "Problem 1103: add OEIS A392165",
-   "url": "https://github.com/teorth/erdosproblems/commit/b9083f0060cd9636c2d515b5a64b3b54cd3bb4cb",
    "first_seen": "2026-12-29T09:58:56Z"
   }
  ]
