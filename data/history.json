@@ -1,4 +1,13 @@
 [
+ {"time": "2026-12-31T06:33:06Z", "person": "Danny Calegari", "title_zh": "芝加哥大学数学家让 Claude 用他的文风写博客，介绍两个 AI 合作出的 117 页论文", "url": "https://lamington.wordpress.com/2026/12/30/the-scl-spectrum-is-well-ordered-part-1/"},
+ {"time": "2026-12-31T05:54:00Z", "person": "Henry Eckersley", "title_zh": "去投票反而害了自己：只要 8 个选民、6 个候选人，这种怪事就躲不掉", "url": "https://hexagonmath.org/2612.12987"},
+ {"time": "2026-12-31T05:53:31Z", "person": "Yawara Ishida, Kota Takeuchi", "title_zh": "日本学者挂出解决公开问题的论文，却声明：结果不是我们发现的，也不争优先权", "url": "https://hexagonmath.org/2612.12983"},
+ {"time": "2026-12-31T05:09:09Z", "person": "Akram Younso", "title_zh": "有人称推翻了马瑟的可微性猜想：本该光滑的地方，造出了尖角", "url": "https://hexagonmath.org/2612.12956"},
+ {"time": "2026-12-31T04:54:04Z", "person": "Yiheng Fang", "title_zh": "把一张环形渔网压平，线最少要交叉几次？有人称证明了三位图论学者的猜想", "url": "https://hexagonmath.org/2612.12231"},
+ {"time": "2026-12-31T04:53:58Z", "person": "T. daesaka", "title_zh": "把兰顿蚂蚁放到弯曲的棋盘上：回家 11 次，然后一去不返", "url": "https://hexagonmath.org/2612.12949"},
+ {"time": "2026-12-31T12:00:12+09:00", "person": "今井翔太", "title_zh": "今井翔太：砸向数学家的“陨石”，2026 年 9 月已经落下", "url": "https://realsound.jp/tech/2026/12/post-2631734.html#:~:text=隕石は"},
+ {"time": "2026-12-31T12:00:12+09:00", "person": "今井翔太", "title_zh": "今井翔太：黎曼猜想之后轮到 P≠NP，有人说一年内就见分晓", "url": "https://realsound.jp/tech/2026/12/post-2631734.html#:~:text=1年以内には決着"},
+ {"time": "2026-12-31T02:42:13Z", "person": "Omar Antolín", "title_zh": "数学家安托林：我反对 AI，只因承认它有些证明是对的，就被人拉黑", "url": "https://mathstodon.xyz/@oantolin/117878615801013525"},
  {"time": "2026-12-31T01:38:33Z", "person": "ClearSpring3", "title_zh": "康威的“怪乘法表”：猜想说 65538 之前都没事，结果 4007 就破了", "url": "https://mathoverflow.net/a/521128"},
  {"time": "2026-12-31T00:54:00Z", "person": "Science Audit", "title_zh": "AI 查了约 6 万篇论文的原始数据，8421 篇对不上", "url": "https://scienceaudit.ai/"},
  {"time": "2026-12-30T22:13:26Z", "person": "Kaiwen Jin", "title_zh": "用同一种泡泡填满空间，怎样最省膜？有人称解决了开尔文问题的周期版", "url": "https://hexagonmath.org/2612.12634"},
