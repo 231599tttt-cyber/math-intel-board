@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T06:00:29Z",
+ "checked_at": "2026-12-31T14:18:24Z",
  "hours": 72,
  "sources": 23,
  "errors": [
@@ -7,58 +7,67 @@
  ],
  "items": [
   {
-   "time": "2026-12-30T16:30:01Z",
+   "time": "2026-12-31T09:15:04Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1708: 117a: improve lower bound to 1.145209* ([Tit2026-117a])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/fb28f7ffa7eb629918cc98826977ccc184fffd47",
-   "first_seen": "2026-12-30T18:35:29Z"
+   "author": "Claude (maintenance pass)",
+   "title": "MAINTENANCE.md: record #1728, merged after the triage snapshot",
+   "url": "https://github.com/teorth/optimizationproblems/commit/da7d0d05c5c868af10d973123593a43f70270e17",
+   "first_seen": "2026-12-31T14:18:24Z"
   },
   {
-   "time": "2026-12-30T16:29:53Z",
+   "time": "2026-12-31T09:14:01Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1707: 89e: improve upper bound to 0.6125377816 * 2^-27* ([Kin2026c-89e])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/35c2eab76cd3f2c1ab81675c82e4b978cdd5ea7e",
-   "first_seen": "2026-12-30T18:35:29Z"
+   "author": "Claude (maintenance pass)",
+   "title": "Merge #1728: 13a: lower bound 0.244600* and upper bound 0.2473294827*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/f2d123d8b16889738764088541056cb5dd1e14b7",
+   "first_seen": "2026-12-31T14:18:24Z"
   },
   {
-   "time": "2026-12-30T16:29:45Z",
+   "time": "2026-12-31T09:13:52Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1706: 84a: improve lower bound to 1.048048066* [Col2026-84a]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/7ab824db3ec6c0e589330bb4f98ce00aace6cd8c",
-   "first_seen": "2026-12-30T18:35:29Z"
+   "author": "Claude (maintenance pass)",
+   "title": "MAINTENANCE.md: unbold #1709 and #1715 so held_numbers() stops parking them",
+   "url": "https://github.com/teorth/optimizationproblems/commit/bb71567a4707a66a16724e800f6d976024f895ab",
+   "first_seen": "2026-12-31T14:18:24Z"
   },
   {
-   "time": "2026-12-30T16:29:37Z",
+   "time": "2026-12-31T09:11:52Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1705: 109a: raise the proposed planar Euclidean MST lower bound to 0.644851684142758830*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/2ea808bcfd78616c33d314e7194492ff3249f395",
-   "first_seen": "2026-12-30T18:35:29Z"
+   "author": "Claude (maintenance pass)",
+   "title": "MAINTENANCE.md: record the 31 December pass in the deferred queue",
+   "url": "https://github.com/teorth/optimizationproblems/commit/dffb4e7f078241f9d51eebfecf7d2b56fe6d7d91",
+   "first_seen": "2026-12-31T14:18:24Z"
   },
   {
-   "time": "2026-12-30T16:29:30Z",
+   "time": "2026-12-31T09:07:43Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1704: 1c: upper bound 0.410742* via signed arc masses and an annular term [Xu2026-1c]",
-   "url": "https://github.com/teorth/optimizationproblems/commit/7ced466c321979639419883f0869379278194db4",
-   "first_seen": "2026-12-30T18:35:29Z"
+   "author": "Joost de Winter",
+   "title": "13a: improved bounds 0.244600* [dW2026-13aL] and 0.2473294827* [dW2026-13aR4]",
+   "url": "https://github.com/teorth/optimizationproblems/commit/9cc81115276afda5bfe784a5b660bcb919d26538",
+   "first_seen": "2026-12-31T14:18:24Z"
   },
   {
-   "time": "2026-12-30T16:29:22Z",
+   "time": "2026-12-31T09:00:14Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1703: 89g: improve upper bound to 0.5911683728 * 2^-35* ([Tit2026-89g])",
-   "url": "https://github.com/teorth/optimizationproblems/commit/dd90e923c8dafc67e801f58d6cc5e30b226c8144",
-   "first_seen": "2026-12-30T18:35:29Z"
+   "author": "Claude (maintenance pass)",
+   "title": "progress.md: restore date order at the head after the 31 Dec merges",
+   "url": "https://github.com/teorth/optimizationproblems/commit/4508b2def0f3065de5cf2d2ffbccbc783d4c52ca",
+   "first_seen": "2026-12-31T14:18:24Z"
+  },
+  {
+   "time": "2026-12-31",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "Subquadratic Hardness of Approximating Euclidean Closest Pair under Planted OVH",
+   "url": "https://anonymath.ai/papers/59M3FD83AHRV",
+   "first_seen": "2026-12-31T14:18:24Z"
   },
   {
    "time": "2026-12-30",
@@ -149,15 +158,6 @@
    "title": "A countable chain of hyperdegrees with no minimal upper bound",
    "url": "https://anonymath.ai/papers/3P8WFTM20FVE",
    "first_seen": "2026-12-29T09:58:56Z"
-  },
-  {
-   "time": "2026-12-29",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Mixing time and cutoff for Glauber dynamics on lozenge tilings of the hexagon",
-   "url": "https://anonymath.ai/papers/58VSPJ0AZHZY",
-   "first_seen": "2026-12-29T02:35:31Z"
   },
   {
    "time": "2026-12-28T23:41:16Z",
