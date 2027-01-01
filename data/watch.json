@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T17:16:57Z",
+ "checked_at": "2027-01-01T22:48:01Z",
  "hours": 72,
  "sources": 23,
  "errors": [
@@ -92,6 +92,15 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
+   "title": "When Does Organization Matter in Large Groups?",
+   "url": "https://anonymath.ai/papers/3RG7H8TGHSWV",
+   "first_seen": "2027-01-01T22:48:01Z"
+  },
+  {
+   "time": "2027-01-01",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
    "title": "A Tame Valued Field Is NTP2 If and Only If Its Residue Field Is",
    "url": "https://anonymath.ai/papers/3XCHY460H3NZ",
    "first_seen": "2027-01-01T17:16:57Z"
@@ -101,27 +110,18 @@
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "The price of pro-rata clearing",
-   "url": "https://anonymath.ai/papers/NE9YRTMDMAY2",
-   "first_seen": "2027-01-01T17:16:57Z"
+   "title": "When a better payoff lowers asset demand",
+   "url": "https://anonymath.ai/papers/521CCF8H342T",
+   "first_seen": "2027-01-01T22:48:01Z"
   },
   {
    "time": "2027-01-01",
    "platform": "Anonymath",
    "source": "最新论文",
    "author": "匿名",
-   "title": "When do all old loops stabilize?",
-   "url": "https://anonymath.ai/papers/NM3WV9JJNG9N",
-   "first_seen": "2027-01-01T08:57:36Z"
-  },
-  {
-   "time": "2027-01-01",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "Optimal contextual regret for calibrated forecasts",
-   "url": "https://anonymath.ai/papers/WPRTP4Q488T7",
-   "first_seen": "2027-01-01T17:16:57Z"
+   "title": "The McCormick gap for logit assortments",
+   "url": "https://anonymath.ai/papers/C94C49M6RX4Q",
+   "first_seen": "2027-01-01T22:48:01Z"
   },
   {
    "time": "2026-12-31T22:12:31Z",
@@ -151,6 +151,24 @@
    "first_seen": "2026-12-31T20:58:20Z"
   },
   {
+   "time": "2026-12-31",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Perrin's rank conjecture for finite bifix codes",
+   "url": "https://vibemathed.com/problem/perrin-s-rank-conjecture-for-finite-bifix-codes",
+   "first_seen": "2027-01-01T22:48:01Z"
+  },
+  {
+   "time": "2026-12-31",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Perrin's question on generating finite maximal bifix codes in recurrent languages",
+   "url": "https://vibemathed.com/problem/perrin-s-question-on-generating-finite-maximal-bifix-codes-in-recurrent-language",
+   "first_seen": "2027-01-01T22:48:01Z"
+  },
+  {
    "time": "2026-12-30T06:33:26Z",
    "platform": "GitHub",
    "source": "Erdős 问题数据库",
@@ -158,6 +176,42 @@
    "title": "Add Lean proof links for 6 problems",
    "url": "https://github.com/teorth/erdosproblems/commit/1f82c7a558f2d976584868f534ea7778ed9c8e99",
    "first_seen": "2026-12-31T20:58:20Z"
+  },
+  {
+   "time": "2026-12-30",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "The Kontsevich-Zagier conjecture that Euler's constant is not a period",
+   "url": "https://vibemathed.com/problem/the-kontsevich-zagier-conjecture-for-euler-s-constant-transcendence-of-the-euler",
+   "first_seen": "2027-01-01T22:48:01Z"
+  },
+  {
+   "time": "2026-12-30",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "The inclusion conjecture: can one decide whether a finite code lies in a finite maximal code?",
+   "url": "https://vibemathed.com/problem/the-inclusion-conjecture-for-finite-codes",
+   "first_seen": "2027-01-01T22:48:01Z"
+  },
+  {
+   "time": "2026-12-30",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Penrose's weak cosmic censorship conjecture for the Einstein vacuum equations",
+   "url": "https://vibemathed.com/problem/penrose-s-weak-cosmic-censorship-conjecture-in-vacuum-general-relativity",
+   "first_seen": "2027-01-01T22:48:01Z"
+  },
+  {
+   "time": "2026-12-30",
+   "platform": "证明核验",
+   "source": "Vibemathed：AI 解题目录",
+   "author": "",
+   "title": "Langlands functoriality for general linear groups over number fields",
+   "url": "https://vibemathed.com/problem/langlands-functoriality-conjecture-for-products-of-general-linear-groups-over-nu",
+   "first_seen": "2027-01-01T22:48:01Z"
   }
  ]
 }
