@@ -1,11 +1,29 @@
 {
- "checked_at": "2027-01-01T01:52:16Z",
+ "checked_at": "2027-01-01T08:57:36Z",
  "hours": 72,
  "sources": 23,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2027-01-01T08:50:48Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Claude",
+   "title": "Merge #1742: 112a: improve the asterisked lower bound to 0.569144*",
+   "url": "https://github.com/teorth/optimizationproblems/commit/a5a69913ab2d149557927c642ab546f5f6adc1c4",
+   "first_seen": "2027-01-01T08:57:36Z"
+  },
+  {
+   "time": "2027-01-01",
+   "platform": "Anonymath",
+   "source": "最新论文",
+   "author": "匿名",
+   "title": "When do all old loops stabilize?",
+   "url": "https://anonymath.ai/papers/NM3WV9JJNG9N",
+   "first_seen": "2027-01-01T08:57:36Z"
+  },
   {
    "time": "2026-12-31T22:12:31Z",
    "platform": "GitHub",
@@ -14,6 +32,15 @@
    "title": "Add December 31 mathematics manuscripts and Lean formalizations",
    "url": "https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a",
    "first_seen": "2027-01-01T01:52:16Z"
+  },
+  {
+   "time": "2026-12-31T17:41:26Z",
+   "platform": "GitHub",
+   "source": "陶哲轩：优化常数",
+   "author": "Manan Gupta",
+   "title": "112a: improve lower bound to 0.569144",
+   "url": "https://github.com/teorth/optimizationproblems/commit/47c417367c7af52883b33aa6aeeeb23d133cc7ea",
+   "first_seen": "2027-01-01T08:57:36Z"
   },
   {
    "time": "2026-12-31T17:27:00Z",
@@ -58,24 +85,6 @@
    "author": "Terence Tao",
    "title": "Merge #1715: 22g: consolidate #1684 and #1692 and propose a 3.34* lower bound",
    "url": "https://github.com/teorth/optimizationproblems/commit/2901188dc72c34ec52fc39ee39563e7403f039ad",
-   "first_seen": "2026-12-31T20:58:20Z"
-  },
-  {
-   "time": "2026-12-31T17:12:03Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1677: 41b: sharp single-Z theorem and matching construction at each sufficiently large fixed gap (Lean, markers retained)",
-   "url": "https://github.com/teorth/optimizationproblems/commit/6eabcea6068fe8687a4db261e4c1bf8ff928041f",
-   "first_seen": "2026-12-31T20:58:20Z"
-  },
-  {
-   "time": "2026-12-31T17:10:54Z",
-   "platform": "GitHub",
-   "source": "陶哲轩：优化常数",
-   "author": "Terence Tao",
-   "title": "Merge #1741: 3c: upper bound 391/224 = 7/4 - 1/224 [Hoo2026-3c], Palomar-registered",
-   "url": "https://github.com/teorth/optimizationproblems/commit/0b9b28d116b18c1bb357062439061fabd902c597",
    "first_seen": "2026-12-31T20:58:20Z"
   },
   {
@@ -142,15 +151,6 @@
    "first_seen": "2026-12-30T18:35:29Z"
   },
   {
-   "time": "2026-12-30",
-   "platform": "Anonymath",
-   "source": "最新论文",
-   "author": "匿名",
-   "title": "On Parameterized Inapproximability of k-Biclique Problem",
-   "url": "https://anonymath.ai/papers/6NYGER2YG2CN",
-   "first_seen": "2026-12-30T11:22:00Z"
-  },
-  {
    "time": "2026-12-29T15:00:35Z",
    "platform": "YouTube",
    "source": "Terence Tao（陶哲轩）",
@@ -176,24 +176,6 @@
    "title": "Problem 415: link A328056, A326817, A078776, A327880 (monotone runs of phi)",
    "url": "https://github.com/teorth/erdosproblems/commit/e1e5787d741a1908737c89ce8cd640b1c2fc9bb2",
    "first_seen": "2026-12-31T20:58:20Z"
-  },
-  {
-   "time": "2026-12-29T08:56:00Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "AIandLabor",
-   "title": "Add proof links for 238 problems already marked Lean",
-   "url": "https://github.com/teorth/erdosproblems/commit/02918ddfa8207bfb4b25e2c4996e88bb5050199f",
-   "first_seen": "2026-12-29T17:53:34Z"
-  },
-  {
-   "time": "2026-12-29T03:35:16Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "stochastic-parrot-ftw",
-   "title": "392: mark the factorial factorisation sequences as in progress",
-   "url": "https://github.com/teorth/erdosproblems/commit/4b19a4a56a6c607cc00652d4966808eca6b7783f",
-   "first_seen": "2026-12-29T09:58:56Z"
   }
  ]
 }
