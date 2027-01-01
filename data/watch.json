@@ -1,11 +1,20 @@
 {
- "checked_at": "2026-12-31T20:58:20Z",
+ "checked_at": "2027-01-01T01:52:16Z",
  "hours": 72,
  "sources": 23,
  "errors": [
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "time": "2026-12-31T22:12:31Z",
+   "platform": "GitHub",
+   "source": "OpenAI 数学证明",
+   "author": "Dan Roberts",
+   "title": "Add December 31 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a",
+   "first_seen": "2027-01-01T01:52:16Z"
+  },
   {
    "time": "2026-12-31T17:27:00Z",
    "platform": "GitHub",
