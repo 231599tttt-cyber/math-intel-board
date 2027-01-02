@@ -1,65 +1,64 @@
 {
- "checked_at": "2027-01-02T02:57:51Z",
+ "checked_at": "2027-01-02T10:10:30Z",
  "hours": 72,
  "sources": 23,
  "errors": [
-  "YouTube/Terence Tao（陶哲轩）: HTTPError: HTTP Error 503: Service Unavailable",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
   {
-   "time": "2027-01-01T09:22:50Z",
+   "time": "2027-01-02T09:12:05Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Claude",
-   "title": "MAINTENANCE.md: the 1 January 2027 pass, and a triage defect it must not fix",
-   "url": "https://github.com/teorth/optimizationproblems/commit/1516f0c333ab655efde7734b89a9c7a5b7a9d03c",
-   "first_seen": "2027-01-01T17:16:57Z"
+   "title": "MAINTENANCE: the 2 Jan scheduled pass, and the five escalations it leaves",
+   "url": "https://github.com/teorth/optimizationproblems/commit/ff2b17db66513cfab01911092a8382ec22d2f0ff",
+   "first_seen": "2027-01-02T10:10:30Z"
   },
   {
-   "time": "2027-01-01T09:02:29Z",
+   "time": "2027-01-02T08:56:36Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Claude",
-   "title": "progress.md: restore date order at the head of the list",
-   "url": "https://github.com/teorth/optimizationproblems/commit/b655727a02ec033028bd9de417fc0b85ca221c34",
-   "first_seen": "2027-01-01T17:16:57Z"
+   "title": "Merge #1827: 89f: asterisked lower bound 62148/100000 = 0.62148* ([Guo2027-17c])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/bd8bef5d1543a5fc957d39cbce92b3ec4d864dfd",
+   "first_seen": "2027-01-02T10:10:30Z"
   },
   {
-   "time": "2027-01-01T09:01:37Z",
+   "time": "2027-01-02T08:56:04Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Claude",
-   "title": "Merge #1783: 70a: asterisked upper bound < 216899/125000 = 1.735192*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/8ce29ae05cef266f954cc6c10f4f21edaf772a74",
-   "first_seen": "2027-01-01T17:16:57Z"
+   "title": "Merge #1826: 17c: asterisked lower bound 186169/100000 = 1.86169* ([Guo2027-17c])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/c2e8f2e5211b4808f72558a974bb1149d0fef034",
+   "first_seen": "2027-01-02T10:10:30Z"
   },
   {
-   "time": "2027-01-01T09:01:33Z",
+   "time": "2027-01-02T08:55:29Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Claude",
-   "title": "Merge #1782: 10a: asterisked upper bound < 177959611/100000000 = 1.77959611*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/5205e2e7fbdd36b59a516da6925254c1e8ff1991",
-   "first_seen": "2027-01-01T17:16:57Z"
+   "title": "Merge #1824: 113b: asterisked lower bound 0.300257622347* ([Anon2027b-113b])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/dc3e7182bcde27cd2c639d2a7a19cb6c3f7ea4ca",
+   "first_seen": "2027-01-02T10:10:30Z"
   },
   {
-   "time": "2027-01-01T09:01:12Z",
+   "time": "2027-01-02T08:55:01Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Claude",
-   "title": "Merge #1781: 10b: asterisked upper bound 140489573/100000000 = 1.40489573*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/6c236b75cec2568d37481720256a52c8c1d9caac",
-   "first_seen": "2027-01-01T17:16:57Z"
+   "title": "Merge #1823: 89h: asterisked lower bound 392105107/10^40 = 3.92105107e-32* ([Guo2027-89h])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/2f78d89149525d028171ddb2af297567c4feb16f",
+   "first_seen": "2027-01-02T10:10:30Z"
   },
   {
-   "time": "2027-01-01T09:01:08Z",
+   "time": "2027-01-02T08:54:34Z",
    "platform": "GitHub",
    "source": "陶哲轩：优化常数",
    "author": "Claude",
-   "title": "Merge #1779: 96a: asterisked upper bound 1691141/5000000 = 0.3382282*",
-   "url": "https://github.com/teorth/optimizationproblems/commit/1aeae5b054eefed9b9d9558a4164a5b644e1437a",
-   "first_seen": "2027-01-01T17:16:57Z"
+   "title": "Merge #1820: 117a: asterisked upper bound 179/125 = 1.432* ([Guo2027-117a])",
+   "url": "https://github.com/teorth/optimizationproblems/commit/236937a9f21f182825ff4d80cda0f905f5907857",
+   "first_seen": "2027-01-02T10:10:30Z"
   },
   {
    "time": "2027-01-01T08:24:18Z",
@@ -143,6 +142,15 @@
    "first_seen": "2026-12-31T20:58:20Z"
   },
   {
+   "time": "2026-12-31T15:00:34Z",
+   "platform": "YouTube",
+   "source": "Terence Tao（陶哲轩）",
+   "author": "Terence Tao",
+   "title": "Reading Julia Stadlmann's paper on bounded gaps between primes",
+   "url": "https://www.youtube.com/watch?v=kwtfqXM0ujA",
+   "first_seen": "2027-01-02T10:10:30Z"
+  },
+  {
    "time": "2026-12-31",
    "platform": "证明核验",
    "source": "Vibemathed：AI 解题目录",
@@ -159,15 +167,6 @@
    "title": "Perrin's question on generating finite maximal bifix codes in recurrent languages",
    "url": "https://vibemathed.com/problem/perrin-s-question-on-generating-finite-maximal-bifix-codes-in-recurrent-language",
    "first_seen": "2027-01-01T22:48:01Z"
-  },
-  {
-   "time": "2026-12-30T06:33:26Z",
-   "platform": "GitHub",
-   "source": "Erdős 问题数据库",
-   "author": "AIandLabor",
-   "title": "Add Lean proof links for 6 problems",
-   "url": "https://github.com/teorth/erdosproblems/commit/1f82c7a558f2d976584868f534ea7778ed9c8e99",
-   "first_seen": "2026-12-31T20:58:20Z"
   },
   {
    "time": "2026-12-30",
