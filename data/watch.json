@@ -1,8 +1,9 @@
 {
- "checked_at": "2027-01-01T22:48:01Z",
+ "checked_at": "2027-01-02T02:57:51Z",
  "hours": 72,
  "sources": 23,
  "errors": [
+  "YouTube/Terence Tao（陶哲轩）: HTTPError: HTTP Error 503: Service Unavailable",
   "博客/生物学·Eric Topol（Ground Truths）: HTTPError: HTTP Error 403: Forbidden"
  ],
  "items": [
@@ -139,15 +140,6 @@
    "author": "Terence Tao",
    "title": "data: 212 and 1081 Lean (formal-conjectures links); maintenance: note the 2026-12-29 edit of the 742 page on #570",
    "url": "https://github.com/teorth/erdosproblems/commit/cbf0bd9560a1b94976026c9faedb7e11b6c38f57",
-   "first_seen": "2026-12-31T20:58:20Z"
-  },
-  {
-   "time": "2026-12-31T15:00:34Z",
-   "platform": "YouTube",
-   "source": "Terence Tao（陶哲轩）",
-   "author": "Terence Tao",
-   "title": "Reading Julia Stadlmann's paper on bounded gaps between primes",
-   "url": "https://www.youtube.com/watch?v=kwtfqXM0ujA",
    "first_seen": "2026-12-31T20:58:20Z"
   },
   {
