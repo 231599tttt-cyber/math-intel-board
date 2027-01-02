@@ -205,6 +205,7 @@
  {"platform": "Hacker News", "name": "搜索：AI math", "kind": "hn", "arg": "AI math"},
  {"platform": "LessWrong", "name": "最新 100 篇（筛 AI、数学）", "kind": "lesswrong", "arg": "https://www.lesswrong.com/graphql", "filter": "research"},
  {"platform": "官方主页", "name": "望月新一 最新情報", "kind": "dated", "arg": "https://www.kurims.kyoto-u.ac.jp/~motizuki/news-japanese.html", "watch": true},
+ {"platform": "博客", "name": "望月新一 新一の「心の一票」", "kind": "rakuten", "arg": "https://plaza.rakuten.co.jp/shinichi0329/"},
  {"platform": "官方主页", "name": "星裕一郎", "kind": "dated", "arg": "https://www.kurims.kyoto-u.ac.jp/~yuichiro/", "watch": true},
  {"platform": "官方主页", "name": "ZEN 数学中心（加藤文元、LANA 项目）", "kind": "zmc", "arg": "https://zen.ac.jp/zmc/topics", "watch": true},
  {"platform": "Bluesky", "name": "山崎雅人", "kind": "bluesky", "arg": "masahito-yamazaki.bsky.social"},

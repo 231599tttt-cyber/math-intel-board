@@ -256,6 +256,16 @@ def dated(u, since):  # 日本学者的手写主页：日期在前，更新内�
     b = get(u); m = re.search(rb'charset=["\']?([\w-]+)', b[:3000]); t = clean(b.decode(m[1].decode() if m else "utf-8", "replace"))
     parts = re.split(r"(20\d\d)[年/](\d{1,2})[月/](\d{1,2})日?", t); name = "星裕一郎" if "yuichiro" in u else "望月新一"
     return [item(name, parts[k + 3][:120].strip(), parts[k + 3][:800].strip(), f"{u}#{parts[k]}-{int(parts[k+1]):02}-{int(parts[k+2]):02}", f"{parts[k]}-{int(parts[k+1]):02}-{int(parts[k+2]):02}") for k in range(1, min(len(parts) - 3, 80), 4)]
+def rakuten(u, since):  # 楽天ブログ没有订阅源：从列表取最近几篇，逐篇读发布时间
+    def one(k):
+        t = get(f"{u}diary/{k}/").decode("utf-8", "replace"); d = re.search(r'(20\d\d-\d\d-\d\dT[\d:]+\+09:00)', t); h = re.search(r'<title>(.*?)</title>', t, re.S)
+        b = re.sub(r"\s+", " ", clean(re.sub(r"(?s)<(script|style).*?</\1>", "", t))); b = b.split("カテゴリ：", 1)[-1]
+        return item("望月新一", clean(h[1]).split("| 新一")[0].split(" - 楽天")[0].strip(), b[:3000], f"{u}diary/{k}/", d and d[1]) if d and h else None
+    ks = sorted(set(re.findall(r"diary/(20\d{10})/", get(u + "diary/").decode("utf-8", "replace"))), reverse=True)[:5]  # 当天没文章的日期也会出现在日历里
+    def safe(k):
+        try: return one(k)
+        except Exception: return None
+    return [x for x in map(safe, ks) if x]
 def zmc(u, since):
     return [item("ZEN 数学中心", clean(t), "", up.urljoin(u, p), d.replace(".", "-")) for p, t, d in re.findall(r'href="(/zmc/topics/[\w-]+)"(?:(?!</a>).)*?<h2[^>]*>(.*?)</h2><time dateTime="([\d.]+)"', get(u).decode(), re.S)]
 def sutherland(u, since):
@@ -263,7 +273,7 @@ def sutherland(u, since):
         r = ur.urlopen(ur.Request(u + p, headers=UA), timeout=30)
         return (item("Andrew Sutherland", "核验页 " + p, clean(re.sub(r"<(script|style).*?</\1>", "", r.read().decode("utf-8", "replace"), flags=re.S)), u + p, None, note="网页最后修改于 " + (r.headers.get("Last-Modified") or "未知") + "，这不是发布时间，要从正文里找"))
     return list(cf.ThreadPoolExecutor(8).map(one, dict.fromkeys(re.findall(r'href="([a-z0-9-]+/)"', get(u).decode("utf-8", "replace")))))
-KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, mo_user, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, crossref, proofs, physics, illposed, sutherland, dated, zmc, people_news, people_jp, people_more, people_clash, people_trouble, podcast, arxiv_star)}
+KINDS = {f.__name__: f for f in (rss, youtube, wpcom, wpjson, mastodon, mastodon_tag, bluesky, bluesky_search, hn, stackexchange, mo_user, lesswrong, arxiv, arxiv_rss, github, github_search, zenodo, hexagon, anonymath, crossref, proofs, physics, illposed, sutherland, dated, rakuten, zmc, people_news, people_jp, people_more, people_clash, people_trouble, podcast, arxiv_star)}
 SERIAL = {"podcast": "pod", "people_clash": "pclash", "people_trouble": "ptrouble", "arxiv": "ax", "arxiv_rss": "ax", "arxiv_star": "ax", "people_news": "pnews", "people_jp": "pjp", "people_more": "pnews", "stackexchange": "se", "mo_user": "se", "github": "gh", "github_search": "gh", "crossref": "cr"}  # 同站限速，逐个请求
 LIMIT = {"youtube": 3, "bluesky": 4, "bluesky_search": 4, "mastodon": 5, "hn": 3}  # 同站最多几路并发，太多会被断开连接
 
